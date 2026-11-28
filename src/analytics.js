@@ -1,8 +1,8 @@
 import { copy } from './storefront-copy.js';
 import { EGYPT_PRODUCT_PRICES, currencyFor } from './market.js';
 
-const productIds = ['creatine', 'citrulline', 'czinc', 'carnitine', 'b-complex','ashwagandha','nad-plus','men-multivitamin','women-multivitamin','coq10','magnesium-glycinate','vitamin-b','omega-3'];
-const extraNames = {ashwagandha:'Nutriville Ashwagandha KSM-66 600 mg','nad-plus':'Nutriville NAD+ 300 mg','men-multivitamin':'Nutriville Men Multivitamin','women-multivitamin':'Nutriville Women Multivitamin',coq10:'Nutriville CoQ10 100 mg','magnesium-glycinate':'Nutriville Magnesium Glycinate 150 mg','vitamin-b':'Nutriville Vitamin B Complex','omega-3':'Nutriville DHA/EPA Omega 3'};
+const productIds = ['creatine', 'citrulline', 'czinc', 'carnitine', 'b-complex','ashwagandha','nad-plus','men-multivitamin','women-multivitamin','coq10','magnesium-glycinate','vitamin-b','omega-3','creatine-150g'];
+const extraNames = {'creatine-150g':'Creatine Monohydrate (150 g)',ashwagandha:'Nutriville Ashwagandha KSM-66 600 mg','nad-plus':'Nutriville NAD+ 300 mg','men-multivitamin':'Nutriville Men Multivitamin','women-multivitamin':'Nutriville Women Multivitamin',coq10:'Nutriville CoQ10 100 mg','magnesium-glycinate':'Nutriville Magnesium Glycinate 150 mg','vitamin-b':'Nutriville Vitamin B Complex','omega-3':'Nutriville DHA/EPA Omega 3'};
 
 // Send product data only; never include the customer's form or WhatsApp text.
 export function ecommerce(items, market = 'RW') {

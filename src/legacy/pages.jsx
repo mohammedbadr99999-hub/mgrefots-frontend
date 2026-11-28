@@ -30,11 +30,13 @@ function Action({ href, children, outline=false }) {
 function frame(children) { return <div className="container legacy-content">{children}</div>; }
 
 function currentProducts(t, market, lang) {
-  return ids.map((id, i) => ({
+  const products=ids.map((id, i) => ({
     id, name:t.names[i], description:t.descriptions[i], spec:productSpec(id,market,t.specs[i],lang), price:pricesFor(market,t)[i], category:currentCategories[i],
     image:productImage(id,market,lang), sales:t.sales?.[i],
     old: OLD_PRODUCTS.find(p => p.id === oldIds[i]), orderable:true,
   }));
+  if (market==='EG'&&lang==='ar') { products[0].name='كرياتين مونوهيدرات — كيس 300 جم'; products.splice(1,0,{...{"id":"creatine-150g","name":"كرياتين مونوهيدرات — عبوة 150 جم","spec":"١٥٠ جم · ٣٠ حصة · ٥ جم","price":400,"image":"/products/creatine-150g.png","description":"كرياتين مونوهيدرات ميكروني Mesh 200، بنقاء 99.8% وفقًا للملصق، لدعم القوة والأداء الرياضي.","benefits":["يدعم الأداء خلال التمارين عالية الشدة.","يساعد على دعم القوة العضلية مع التدريب.","يوفر 30 حصة، كل حصة 5 جم."],"details":"عبوة 150 جم تحتوي على 30 حصة، كل حصة 5 جم من مسحوق كرياتين مونوهيدرات ميكروني."},category:'power',orderable:true}); }
+  return products;
 }
 function extraProducts(lang) {
   return legacyExtras.map(p => ({
@@ -90,7 +92,7 @@ export function ProductDetailPage({ lang,t,slug,market }) {
   return frame(<><p className="legacy-breadcrumb"><a href="/products">{w.browse}</a> / {product.name}</p>
     <div className="legacy-detail-grid product-detail-layout"><aside className="legacy-detail-photo"><img src={product.image} alt={product.name}/>{product.orderable?<div className="product-buy-box"><div className="legacy-price"><PriceDisplay id={product.id} price={product.price} market={market} lang={lang}/></div><a className="btn btn-gold product-order-cta" href={`/order?product=${product.id}${new URLSearchParams(window.location.search).get('ref')?.toUpperCase() === 'COACH01' ? '&ref=COACH01' : ''}#order-products`}>{w.orderProduct}<ArrowRight size={16}/></a></div>:<span className="coming-soon-label">{lang==='ar'?'قريبًا في مصر':lang==='rw'?'Vuba muri Egiputa':'Coming soon in Egypt'}</span>}</aside>
       <div className="legacy-detail-copy"><p className="section-kicker">MGREFOTS · {product.spec}</p><h1>{product.name}</h1>{product.id==='citrulline'&&market==='EG'&&<strong className="serving-highlight">{lang==='ar'?'٥ جم للحصة':'5 g per serving'}</strong>}
-        <div className="product-rating" aria-label={`${w.rating}: ${rating}`}><span aria-hidden="true">★★★★★</span><strong>{rating}</strong><small>{w.rating}</small></div>
+        {rating&&<div className="product-rating" aria-label={`${w.rating}: ${rating}`}><span aria-hidden="true">★★★★★</span><strong>{rating}</strong><small>{w.rating}</small></div>}
         {product.sales&&<p className="legacy-sales">{product.sales} {w.sold}</p>}
         <p>{education?.summary||product.description}</p>
       </div></div>
