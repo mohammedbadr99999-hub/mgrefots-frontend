@@ -316,3 +316,7 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
   .market-tile strong { font-size: 15px; }
   .market-tile > span:last-child { font-size: 10px; line-height: 1.35; }
 }
+
+
+/* Ensure the two collection choices remain true side-by-side squares. */
+.market-tiles { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
