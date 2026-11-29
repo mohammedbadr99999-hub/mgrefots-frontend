@@ -1,5 +1,5 @@
-import {products} from './catalog.js?v=eva-20261129';
-const enhancements=document.createElement('script');enhancements.type='module';enhancements.src='/beauty/enhancements.js?v=eva-20261129';document.head.append(enhancements);
+import {products} from './catalog.js?v=eva-20261129b';
+const enhancements=document.createElement('script');enhancements.type='module';enhancements.src='/beauty/enhancements.js?v=eva-20261129b';document.head.append(enhancements);
 const $=s=>document.querySelector(s), money=n=>new Intl.NumberFormat('en-EG',{maximumFractionDigits:2}).format(n)+' EGP';
 let en=localStorage.getItem('beauty-language')==='en', category='All',group='All',brand='All',query='',sort='featured',bag={};
 const groupOf=product=>product.brandGroup||'Imported';

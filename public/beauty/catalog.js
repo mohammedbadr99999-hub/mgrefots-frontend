@@ -1,6 +1,6 @@
 import { beautyOfJoseon, vaseline, medicube } from './catalog-three-brands.js';
 import { drAltheaProducts } from './catalog-dr-althea-ibraq.js';
-import { evaProducts } from './catalog-eva.js';
+import { evaProducts } from './eva-catalog-20261129.js';
 
 // Price basis: Imported_Korean_All_Products.xlsx, newest explicit dated entry per exact size.
 // Retail is cost × 1.25 EGP. Private purchasing costs are not published.
