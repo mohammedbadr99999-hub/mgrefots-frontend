@@ -440,3 +440,70 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
   .bundles-page { padding: 32px 14px 64px; }
   .bundle-card h2 { font-size: 19px; }
 }
+
+
+/* EVA collection entry: bundle saving tile appears before the product cards. */
+.bundle-entry-card {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #c5a878;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fff8e9, #f1e0ce 62%, #ead4de);
+  box-shadow: 0 12px 26px #48283e18;
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.bundle-entry-card:hover,
+.bundle-entry-card:focus-visible {
+  transform: translateY(-5px);
+  border-color: #8f6a35;
+  box-shadow: 0 18px 34px #48283e2b;
+}
+.bundle-entry-art {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: end;
+  gap: 3px;
+  min-height: 210px;
+  padding: 16px 14px 8px;
+  background: radial-gradient(circle at 50% 15%, #fffaf0, #f4e9df 72%);
+}
+.bundle-entry-art img {
+  width: 100%;
+  height: 185px;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 10px 9px #48283e2b);
+}
+.bundle-entry-copy {
+  display: grid;
+  align-content: center;
+  gap: 6px;
+  padding: 15px 16px 18px;
+  text-align: center;
+}
+.bundle-entry-kicker {
+  justify-self: center;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: #48283e;
+  color: #f8e6bf;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+.bundle-entry-copy h2 { margin: 2px 0 0; font-size: 22px; line-height: 1.35; }
+.bundle-entry-copy p { margin: 0; color: #66565d; font-size: 13px; line-height: 1.6; }
+.bundle-entry-copy strong { color: #216844; font-size: 14px; }
+@media (max-width: 650px) {
+  .bundle-entry-art { min-height: 150px; padding: 11px 8px 4px; }
+  .bundle-entry-art img { height: 132px; }
+  .bundle-entry-copy { padding: 11px 9px 14px; }
+  .bundle-entry-copy h2 { font-size: 18px; }
+  .bundle-entry-copy p { font-size: 11px; }
+  .bundle-entry-copy strong { font-size: 13px; }
+}
