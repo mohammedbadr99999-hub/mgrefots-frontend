@@ -20,7 +20,7 @@ const capixyRows = [
   id,
   name,
   brand: "Capixy",
-  brandGroup: "Imported",
+  brandGroup: "Egyptian",
   size,
   price,
   category,
