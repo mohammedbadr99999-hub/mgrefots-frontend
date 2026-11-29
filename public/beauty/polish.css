@@ -195,3 +195,124 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
  width:88%; height:88%; max-width:88%; max-height:88%;
  object-fit:contain; object-position:center; padding:0; transform:none;
 }
+
+
+/* Collection chooser: square tiles with clear origin marks. */
+.market-tiles {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.market-tile {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  min-height: 0;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 18px;
+}
+.market-icon {
+  width: 78px;
+  height: 78px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  margin-bottom: 3px;
+}
+.imported-mark {
+  color: #236b79;
+  border: 1px solid #83aeb5;
+  border-radius: 50%;
+  background: #edf8f7;
+  box-shadow: 0 8px 18px #236b7926;
+}
+.imported-mark svg {
+  width: 56px;
+  height: 56px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+.made-egypt-seal {
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #1e1e1e;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 8px 18px #48283e25;
+  color: #111;
+}
+.egypt-flag {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, #ce1126 0 33.33%, #fff 33.33% 66.66%, #000 66.66% 100%);
+  opacity: .9;
+}
+.made-egypt-seal::after {
+  content: "★";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #d6ae4f;
+  font-size: 22px;
+  opacity: .9;
+}
+.made-egypt-copy {
+  position: relative;
+  z-index: 1;
+  color: #111;
+  font-size: 10px;
+  line-height: 1.25;
+  font-weight: 800;
+  text-shadow: 0 1px 2px #fff;
+}
+.made-egypt-copy b { font-size: 9px; }
+.market-tile strong { font-size: 20px; }
+.market-tile > span:last-child { font-size: 12px; line-height: 1.55; }
+.directory-hero .hero-art .bigtype {
+  display: flex !important;
+  z-index: 1;
+}
+.directory-hero .hero-portraits {
+  z-index: 2;
+  pointer-events: none;
+}
+.directory-hero .hero-portraits img {
+  filter: drop-shadow(0 18px 16px #48283e2c);
+  animation: hero-product-float 5.8s ease-in-out infinite;
+}
+.directory-hero .hero-portraits img:nth-child(2) {
+  animation-duration: 6.8s;
+  animation-delay: -1.6s;
+}
+.directory-hero .hero-portraits img:nth-child(3) {
+  animation-duration: 6.2s;
+  animation-delay: -3s;
+}
+@keyframes hero-product-float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -10px; }
+}
+@media (max-width: 650px) {
+  .market-tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .market-tile {
+    padding: 10px 8px;
+    border-radius: 16px;
+  }
+  .market-icon {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 2px;
+  }
+  .imported-mark svg { width: 42px; height: 42px; }
+  .made-egypt-copy { font-size: 8px; }
+  .made-egypt-copy b { font-size: 7px; }
+  .made-egypt-seal::after { font-size: 16px; }
+  .market-tile strong { font-size: 15px; }
+  .market-tile > span:last-child { font-size: 10px; line-height: 1.35; }
+}
