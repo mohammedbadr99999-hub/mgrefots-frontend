@@ -507,3 +507,29 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
   .bundle-entry-copy p { font-size: 11px; }
   .bundle-entry-copy strong { font-size: 13px; }
 }
+
+
+/* EVA bundle entry refinement: larger products and clearer typography. */
+.bundle-entry-card {
+  grid-template-rows: auto auto;
+  align-self: start;
+}
+.bundle-entry-art {
+  min-height: 250px;
+  padding: 18px 16px 8px;
+}
+.bundle-entry-art img { height: 225px; }
+.bundle-entry-copy { gap: 8px; padding: 18px 18px 21px; }
+.bundle-entry-kicker { font-size: 13px; padding: 5px 13px; }
+.bundle-entry-copy h2 { font-size: 28px; }
+.bundle-entry-copy p { font-size: 15px; }
+.bundle-entry-copy strong { font-size: 17px; }
+@media (max-width: 650px) {
+  .bundle-entry-art { min-height: 190px; padding: 13px 10px 5px; }
+  .bundle-entry-art img { height: 165px; }
+  .bundle-entry-copy { gap: 7px; padding: 15px 12px 18px; }
+  .bundle-entry-kicker { font-size: 12px; padding: 5px 12px; }
+  .bundle-entry-copy h2 { font-size: 22px; }
+  .bundle-entry-copy p { font-size: 13px; line-height: 1.6; }
+  .bundle-entry-copy strong { font-size: 15px; }
+}
