@@ -533,3 +533,54 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
   .bundle-entry-copy p { font-size: 13px; line-height: 1.6; }
   .bundle-entry-copy strong { font-size: 15px; }
 }
+
+
+/* Capixy offers are first-class products in the Capixy collection. */
+.bundle-product-card {
+  align-self: start;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #c5a878;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fff8e9, #f1e0ce 62%, #ead4de);
+  box-shadow: 0 12px 26px #48283e18;
+}
+.bundle-product-card .bundle-entry-art {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  min-height: 215px;
+}
+.bundle-product-card .bundle-entry-art img { height: 185px; }
+.bundle-product-card .bundle-entry-copy { text-align: start; }
+.bundle-brand-label { color: #766871; font-size: 13px; }
+.bundle-product-list {
+  display: grid;
+  gap: 4px;
+  margin: 4px 0 8px;
+  padding-inline-start: 20px;
+  color: #66565d;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.bundle-product-prices { display: grid; gap: 4px; margin-top: 4px; }
+.bundle-product-prices strong { color: #216844; font-size: 22px; }
+.bundle-limited { color: #a55e2a; font-size: 13px; font-weight: 700; }
+.bundle-add {
+  width: 100%;
+  border: 1px solid #48283e;
+  border-radius: 4px;
+  background: #48283e;
+  color: #fff;
+  padding: 11px 14px;
+  font-size: 15px;
+  cursor: pointer;
+}
+.bundle-add:hover { background: #68445b; }
+.bundle-card.capixy-bundle-card .bundle-images img { background: transparent; }
+@media (max-width: 650px) {
+  .bundle-product-card .bundle-entry-art { min-height: 155px; padding: 11px 8px 4px; }
+  .bundle-product-card .bundle-entry-art img { height: 132px; }
+  .bundle-product-card .bundle-entry-copy { padding: 13px 11px 16px; }
+  .bundle-product-card .bundle-product-list { font-size: 11px; }
+  .bundle-product-prices strong { font-size: 19px; }
+  .bundle-add { font-size: 14px; padding: 9px 11px; }
+}
