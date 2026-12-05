@@ -624,3 +624,59 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
   .bundle-entry-art img.product-art-capixy-anti-hair-loss-vials,
   .bundle-images img.product-art-capixy-anti-hair-loss-vials { width: 84%; height: 84%; }
 }
+
+/* Final Capixy bundle layout: fixed image stage, no overlap with the offer badge or title. */
+.capixy-bundle-card .bundle-images {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  min-height: 150px;
+  height: 150px;
+  overflow: hidden;
+  padding: 8px;
+}
+.capixy-bundle-card .bundle-images img {
+  width: 100% !important;
+  height: 126px !important;
+  max-width: 100%;
+  max-height: 126px;
+  object-fit: contain;
+  object-position: center;
+  transform: none !important;
+}
+.capixy-bundle-card .bundle-images img.product-art-capixy-anti-dandruff-conditioner,
+.capixy-bundle-card .bundle-images img.product-art-capixy-hair-hydrating-conditioner,
+.capixy-bundle-card .bundle-images img.product-art-capixy-anti-hair-loss-vials,
+.capixy-bundle-card .bundle-images img.product-art-capixy-hair-mask,
+.capixy-bundle-card .bundle-images img.product-art-capixy-advance-repair-leave-in-mask {
+  transform: scale(1.14) !important;
+}
+.bundle-product-card .bundle-entry-art {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  min-height: 200px;
+  height: 200px;
+  overflow: hidden;
+  padding: 12px 10px 6px;
+}
+.bundle-product-card .bundle-entry-art img {
+  width: 100% !important;
+  height: 164px !important;
+  max-width: 100%;
+  max-height: 164px;
+  object-fit: contain;
+  object-position: center;
+  transform: none !important;
+}
+.bundle-product-card .bundle-entry-art img.product-art-capixy-anti-dandruff-conditioner,
+.bundle-product-card .bundle-entry-art img.product-art-capixy-hair-hydrating-conditioner,
+.bundle-product-card .bundle-entry-art img.product-art-capixy-anti-hair-loss-vials,
+.bundle-product-card .bundle-entry-art img.product-art-capixy-hair-mask,
+.bundle-product-card .bundle-entry-art img.product-art-capixy-advance-repair-leave-in-mask {
+  transform: scale(1.12) !important;
+}
+@media (max-width:650px) {
+  .capixy-bundle-card .bundle-images { min-height: 142px; height: 142px; padding: 7px 5px; }
+  .capixy-bundle-card .bundle-images img { height: 116px !important; max-height: 116px; }
+  .bundle-product-card .bundle-entry-art { min-height: 166px; height: 166px; padding: 9px 7px 4px; }
+  .bundle-product-card .bundle-entry-art img { height: 136px !important; max-height: 136px; }
+}
