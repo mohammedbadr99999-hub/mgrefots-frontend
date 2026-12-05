@@ -21,8 +21,18 @@ const normalizePhone = (phone) => {
 const validPhone = (phone) => /^01[0125]\d{8}$/.test(normalizePhone(phone));
 
 async function readCustomer(phone) {
-  const { head } = await import('@vercel/blob');
-  const existing = await head(`refots/customers/${normalizePhone(phone)}.json`);
+  const { head, list } = await import('@vercel/blob');
+  const pathname = `refots/customers/${normalizePhone(phone)}.json`;
+  let existing;
+  try {
+    existing = await head(pathname);
+  } catch (error) {
+    // Some private Blob deployments can fail to resolve `head` even though
+    // the exact file exists. Fall back to the authoritative prefix listing.
+    const result = await list({ prefix: pathname, limit: 10 });
+    existing = result.blobs.find((blob) => blob.pathname === pathname);
+    if (!existing) throw error;
+  }
   const response = await fetch(existing.url);
   return response.ok ? response.json() : null;
 }
@@ -54,12 +64,15 @@ async function handleCustomer(req, res) {
     await put(`refots/customers/${phone}.json`, JSON.stringify(profile), { access: 'private', addRandomSuffix: false, allowOverwrite: true, contentType: 'application/json' });
     if (!existing) {
       const apiKey = process.env.RESEND_API_KEY;
-      if (!apiKey) return res.status(503).json({ message: 'إعداد البريد غير مكتمل.' });
+      if (!apiKey) return res.status(200).json({ user: profile, isNew: true, notificationWarning: 'تم حفظ التسجيل، لكن إعداد البريد غير مكتمل.' });
       const fields = [['الاسم بالكامل', profile.fullName], ['رقم الهاتف', profile.phone], ['المدينة', profile.city], ['المنطقة / القرية', profile.area], ['وقت التسجيل', profile.registeredAt]];
       const text = ['تسجيل عميل جديد في Refots', '', ...fields.map(([label, value]) => `${label}: ${value}`)].join('\n');
       const html = `<div dir="rtl" style="font-family:Arial,sans-serif;line-height:1.8"><h2>تسجيل عميل جديد في Refots</h2><table style="border-collapse:collapse;width:100%">${fields.map(([label, value]) => `<tr><th align="right" style="padding:7px;border-bottom:1px solid #eee">${escapeHtml(label)}</th><td style="padding:7px;border-bottom:1px solid #eee">${escapeHtml(value)}</td></tr>`).join('')}</table></div>`;
       const emailResponse = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ from: process.env.RESEND_FROM_EMAIL || 'MGREFOTS Refots <orders@notifications.mgrefots.com>', to: RECIPIENTS, subject: `تسجيل عميل Refots جديد — ${profile.fullName}`, text, html }) });
-      if (!emailResponse.ok) return res.status(502).json({ message: 'تم حفظ التسجيل لكن تعذر إرسال إشعار البريد.' });
+      if (!emailResponse.ok) {
+        console.error('Resend rejected new Refots customer notification:', emailResponse.status, await emailResponse.text());
+        return res.status(200).json({ user: profile, isNew: true, notificationWarning: 'تم حفظ التسجيل لكن تعذر إرسال إشعار البريد.' });
+      }
     }
     return res.status(200).json({ user: profile, isNew: !existing });
   } catch (error) {
