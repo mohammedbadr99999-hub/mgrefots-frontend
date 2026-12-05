@@ -35,7 +35,8 @@ async function handleCustomer(req, res) {
   try {
     let existing = null;
     try { existing = await readCustomer(phone); } catch (error) {
-      if (error?.statusCode !== 404 && error?.code !== 'blob_not_found') throw error;
+      const missingBlob = error?.statusCode === 404 || error?.code === 'blob_not_found' || error?.name === 'BlobNotFoundError' || String(error?.message || '').includes('requested blob does not exist');
+      if (!missingBlob) throw error;
     }
     if (action === 'login') {
       if (!existing) return res.status(404).json({ message: 'هذا الرقم غير مسجل من قبل.' });
