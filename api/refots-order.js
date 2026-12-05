@@ -23,13 +23,14 @@ const validPhone = (phone) => /^01[0125]\d{8}$/.test(normalizePhone(phone));
 async function readCustomer(phone) {
   const { head, list } = await import('@vercel/blob');
   const pathname = `refots/customers/${normalizePhone(phone)}.json`;
+  const token = process.env.BLOB_READ_WRITE_TOKEN;
   let existing;
   try {
-    existing = await head(pathname);
+    existing = await head(pathname, token ? { token } : undefined);
   } catch (error) {
     // Some private Blob deployments can fail to resolve `head` even though
     // the exact file exists. Fall back to the authoritative prefix listing.
-    const result = await list({ prefix: pathname, limit: 10 });
+    const result = await list({ prefix: pathname, limit: 10, ...(token ? { token } : {}) });
     existing = result.blobs.find((blob) => blob.pathname === pathname);
     if (!existing) throw error;
   }
@@ -61,7 +62,7 @@ async function handleCustomer(req, res) {
     };
     if (!profile.fullName || !profile.city || !profile.area) return res.status(400).json({ message: 'بيانات التسجيل غير مكتملة.' });
     const { put } = await import('@vercel/blob');
-    await put(`refots/customers/${phone}.json`, JSON.stringify(profile), { access: 'private', addRandomSuffix: false, allowOverwrite: true, contentType: 'application/json' });
+    await put(`refots/customers/${phone}.json`, JSON.stringify(profile), { access: 'private', addRandomSuffix: false, allowOverwrite: true, contentType: 'application/json', ...(process.env.BLOB_READ_WRITE_TOKEN ? { token: process.env.BLOB_READ_WRITE_TOKEN } : {}) });
     if (!existing) {
       const apiKey = process.env.RESEND_API_KEY;
       if (!apiKey) return res.status(200).json({ user: profile, isNew: true, notificationWarning: 'تم حفظ التسجيل، لكن إعداد البريد غير مكتمل.' });
