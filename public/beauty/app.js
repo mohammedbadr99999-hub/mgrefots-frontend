@@ -30,7 +30,7 @@ bag=Object.fromEntries(Object.entries(bag).filter(([id,q])=>products.some(p=>p.i
 const t=(ar,eng)=>en?eng:ar;
 const cats={'All':'الكل','Serums':'السيرومات','Moisturizers':'المرطبات','Toners':'التونر والبادز','Cleansers':'الغسول','Mists':'الميست','Sun care':'الحماية من الشمس','Lip care':'العناية بالشفاه','Masks':'الماسكات','Sets':'المجموعات','Essences':'الإيسنس','Eye care':'العناية بالعين','Body care':'العناية بالجسم','Deodorants':'مزيلات العرق','Hair care':'العناية بالشعر','Nail care':'العناية بالأظافر','Scrubs':'المقشرات'};
 const bundles = [
-  {id:"hair-repair", title:"باكدج إصلاح الشعر", productIds:["eva-advanced-care-clinic-moisture-quenching-mask","eva-optimum-nourishing-conditioner-coconut","eva-optimum-nourishing-lotion-coconut"], original:477.75, price:425},
+{id:"hair-repair", title:"باكدج إصلاح الشعر", productIds:["eva-advanced-care-clinic-moisture-quenching-mask","eva-optimum-nourishing-conditioner-coconut","eva-optimum-nourishing-lotion-coconut"], original:477.75, price:425},
   {id:"hair-strength", title:"باكدج تقوية الشعر", productIds:["eva-advanced-care-clinic-nourishing-hair-mask","eva-optimum-strength-booster-conditioner-mocha","eva-optimum-age-defying-lotion-mocha"], original:481.5, price:425},
   {id:"body-lotion-trio", title:"باكدج لوشن الجسم الثلاثي", productIds:["eva-optimum-nourishing-lotion-coconut","eva-optimum-radiance-lotion-marshmallow","eva-optimum-soothing-lotion-vanilla"], original:543.5, price:485},
   {id:"spring-lilies-complete", title:"باكدج Spring Lilies الكامل", productIds:["eva-senses-spring-lilies-roll-on","eva-senses-spring-lilies-body-serum","eva-senses-spring-lilies-mist"], original:460, price:410},
@@ -41,13 +41,13 @@ const bundles = [
   {id:"skin-clinic-intensive", title:"باكدج Skin Clinic المكثف", productIds:["eva-skin-clinic-hyaluronic-micellar-water","eva-skin-clinic-hyaluronic-serum","eva-skin-clinic-vitamin-c-serum"], original:670, price:615},
   {id:"skin-clinic-complete", title:"باكدج Skin Clinic الكامل", productIds:["eva-skin-clinic-hyaluronic-micellar-water","eva-skin-clinic-hyaluronic-serum","eva-skin-clinic-vitamin-c-serum","eva-skin-clinic-collagen-toner"], original:829.1, price:775},
   {id:"summer-complete", title:"باكدج Summer Twist الكامل", productIds:["eva-senses-summer-twist-shower-cream","eva-senses-summer-twist-body-lotion","eva-senses-summer-twist-body-serum","eva-senses-in-the-clouds-roll-on","eva-senses-gold-spell-mist"], original:705, price:650}
-];
   {id:"capixy-anti-dandruff", brand:"Capixy", title:"باكدج علاج القشرة", productIds:["capixy-anti-dandruff-shampoo","capixy-anti-dandruff-conditioner","capixy-anti-dandruff-serum-spray"], cost:731, original:1045, price:931},
   {id:"capixy-hair-loss-start", brand:"Capixy", title:"باكدج بداية علاج التساقط", productIds:["capixy-hair-fertilizer-shampoo","capixy-hair-loss-treatment-cream","capixy-intense-tonic-spray"], cost:707, original:1340, price:907},
   {id:"capixy-hair-loss-intensive", brand:"Capixy", title:"باكدج علاج التساقط المكثف", productIds:["capixy-hair-fertilizer-shampoo","capixy-intense-tonic-spray","capixy-anti-hair-loss-vials"], cost:1167, original:2015, price:1367},
   {id:"capixy-hydration-protection", brand:"Capixy", title:"باكدج الترطيب والحماية", productIds:["capixy-hair-hydrating-conditioner","capixy-hair-oil-elixir","capixy-leave-in-heat-protection-spray"], cost:854, original:1450, price:1054},
   {id:"capixy-damaged-hair-repair", brand:"Capixy", title:"باكدج إصلاح الشعر التالف", productIds:["capixy-advance-repair-shampoo","capixy-advance-repair-conditioner","capixy-advance-repair-leave-in-mask","capixy-hair-mask"], cost:1094, original:1570, price:1294},
-  {id:"capixy-complete-hair-loss", brand:"Capixy", title:"باكدج العلاج الكامل للتساقط", productIds:["capixy-hair-fertilizer-shampoo","capixy-hair-loss-treatment-cream","capixy-intense-tonic-spray","capixy-anti-hair-loss-vials"], cost:1329, original:2335, price:1529}
+  {id:"capixy-complete-hair-loss", brand:"Capixy", title:"باكدج العلاج الكامل للتساقط", productIds:["capixy-hair-fertilizer-shampoo","capixy-hair-loss-treatment-cream","capixy-intense-tonic-spray","capixy-anti-hair-loss-vials"], cost:1329, original:2335, price:1529},
+];
 function bundleItems(bundle){return bundle.productIds.map(id=>products.find(p=>p.id===id)).filter(Boolean)}
 function bundleMessage(bundle,items){return ["Refots Beauty — "+bundle.title,...items.map(p=>p.name),`السعر بعد الخصم: ${money(bundle.price)}`].join("\\n")}
 function bundleImages(bundle,items){return items.slice(0,4).map(p=>`<img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async">`).join("")}
