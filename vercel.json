@@ -23,6 +23,14 @@
   ],
   "rewrites": [
     {
+      "source": "/refots",
+      "destination": "/refots/index.html"
+    },
+    {
+      "source": "/refots/",
+      "destination": "/refots/index.html"
+    },
+    {
       "source": "/beauty",
       "destination": "/beauty/index.html"
     },
