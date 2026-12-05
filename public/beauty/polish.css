@@ -614,3 +614,13 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
   .product-art-capixy-advance-repair-leave-in-mask { transform: scale(1.95); }
   .product-art-capixy-hair-mask { transform: scale(2.05); }
 }
+
+/* Keep the vial composite fully inside bundle art while remaining readable. */
+.bundle-entry-art img.product-art-capixy-anti-hair-loss-vials,
+.bundle-images img.product-art-capixy-anti-hair-loss-vials {
+  width: 78%; height: 78%; justify-self: center; align-self: center; transform: none;
+}
+@media (max-width:650px) {
+  .bundle-entry-art img.product-art-capixy-anti-hair-loss-vials,
+  .bundle-images img.product-art-capixy-anti-hair-loss-vials { width: 84%; height: 84%; }
+}
