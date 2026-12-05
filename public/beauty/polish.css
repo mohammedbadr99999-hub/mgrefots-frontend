@@ -593,9 +593,9 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
 .product-art-capixy-anti-dandruff-shampoo { transform: scale(1.08); }
 .product-art-capixy-anti-dandruff-conditioner { transform: scale(1.32); }
 .product-art-capixy-anti-dandruff-serum-spray { transform: scale(1.08); }
-.product-art-capixy-hair-hydrating-conditioner { transform: scale(1.28); }
+.product-art-capixy-hair-hydrating-conditioner { transform: scale(2.0); }
 .product-art-capixy-hair-loss-treatment-cream { transform: scale(1.72); }
-.product-art-capixy-anti-hair-loss-vials { transform: scale(2.25); }
+.product-art-capixy-anti-hair-loss-vials { transform: scale(3.0); }
 .product-art-capixy-hair-oil-elixir { transform: scale(1.62); }
 .product-art-capixy-hair-serum { transform: scale(1.48); }
 .product-art-capixy-leave-in-heat-protection-spray { transform: scale(1.62); }
@@ -604,9 +604,9 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
 .product-art-capixy-hair-mask { transform: scale(2.2); }
 @media (max-width:650px) {
   .product-art-capixy-anti-dandruff-conditioner { transform: scale(1.42); }
-  .product-art-capixy-hair-hydrating-conditioner { transform: scale(1.38); }
+  .product-art-capixy-hair-hydrating-conditioner { transform: scale(2.2); }
   .product-art-capixy-hair-loss-treatment-cream { transform: scale(1.85); }
-  .product-art-capixy-anti-hair-loss-vials { transform: scale(2.5); }
+  .product-art-capixy-anti-hair-loss-vials { transform: scale(3.2); }
   .product-art-capixy-hair-oil-elixir { transform: scale(1.8); }
   .product-art-capixy-hair-serum { transform: scale(1.62); }
   .product-art-capixy-leave-in-heat-protection-spray { transform: scale(1.82); }
