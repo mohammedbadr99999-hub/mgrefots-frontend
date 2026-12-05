@@ -34,7 +34,7 @@ async function readCustomer(phone) {
     existing = result.blobs.find((blob) => blob.pathname === pathname);
     if (!existing) throw error;
   }
-  const response = await fetch(existing.url);
+  const response = await fetch(existing.url, token ? { headers: { Authorization: `Bearer ${token}` } } : undefined);
   return response.ok ? response.json() : null;
 }
 
