@@ -23,6 +23,14 @@
   ],
   "rewrites": [
     {
+      "source": "/creatine-review",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/api/creatine-reviews",
+      "destination": "/api/market?feature=creatine-reviews"
+    },
+    {
       "source": "/refots",
       "destination": "/refots/index.html"
     },

@@ -1,0 +1,41 @@
+.creatine-details { display:grid; gap:1.25rem; margin-block:1.4rem; }
+.creatine-panel { scroll-margin-top:6rem; border:1px solid #d8e0e8; border-radius:1.25rem; background:#fff; color:#18283b; padding:clamp(1.15rem,4vw,2rem); }
+.creatine-panel h2 { margin:0 0 .5rem; }
+.creatine-panel p { line-height:1.75; margin:.5rem 0; }
+.creatine-panel .section-kicker { color:#745315; }
+.creatine-pack { display:inline-block; border-radius:.6rem; background:#f8f2e2; padding:.35rem .75rem; font-weight:700; }
+.creatine-faq details { border-block-end:1px solid #e3e7ed; padding:.8rem 0; }
+.creatine-faq summary { cursor:pointer; font-weight:700; }
+.creatine-references { margin-top:1rem !important; display:flex; flex-wrap:wrap; gap:.4rem .9rem; font-size:.9rem; }
+.creatine-jumps { display:flex; flex-wrap:wrap; gap:.6rem; margin:1rem 0; }
+.creatine-jumps a, .creatine-google { display:inline-block; color:#173c60; background:#edf4fa; padding:.5rem .85rem; border-radius:.55rem; font-weight:700; }
+.creatine-review-header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.8rem; }
+.creatine-score { background:#f8f2e2; color:#6d4c11; padding:.5rem .8rem; border-radius:.6rem; white-space:nowrap; }
+.creatine-review-form { max-width:44rem; display:grid; gap:.85rem; margin:1.1rem 0; }
+.creatine-review-form fieldset { border:0; margin:0; padding:0; min-inline-size:0; }
+.creatine-review-form legend, .creatine-review-form>label { font-weight:650; }
+.creatine-stars { display:inline-flex; gap:clamp(.2rem,2vw,.5rem); margin:.45rem 0; }
+.creatine-star { position:relative; cursor:pointer; }
+.creatine-star span { min-width:44px; display:grid; justify-items:center; gap:.2rem; padding:.38rem .25rem; border:1px solid #cdd8e3; border-radius:.55rem; color:#63532e; }
+.creatine-star small { font-weight:750; color:#273347; }
+.creatine-star .is-filled { background:#fff4ce; color:#805514; }
+.creatine-star .is-filled svg { fill:#e8b632; }
+.creatine-star input:focus-visible + span { outline:2px solid #145783; outline-offset:2px; }
+.creatine-reactions { display:flex; flex-wrap:wrap; gap:.45rem; margin-top:.35rem; }
+.creatine-reactions button { cursor:pointer; min-height:42px; font:inherit; background:#f7f9fc; color:#1b2a40; border:1px solid #cdd8e3; border-radius:.65rem; padding:.35rem .65rem; }
+.creatine-reactions button[aria-pressed="true"] { background:#fff4ce; border-color:#88611a; }
+.creatine-review-form>label { display:grid; gap:.3rem; }
+.creatine-review-form :is(input[type="text"],textarea) { color:#18283b; background:#fff; font:inherit; min-width:0; padding:.6rem; border:1px solid #b1becb; border-radius:.55rem; resize:vertical; }
+.creatine-status:empty { display:none; }
+.creatine-review-list article { padding:.75rem 0; border-top:1px solid #e3e7ed; overflow-wrap:anywhere; }
+.creatine-review-list article div { display:flex; justify-content:space-between; gap:1rem; }
+.creatine-review-list time { flex-shrink:0; font-size:.85rem; color:#526378; }
+.creatine-review-list article p { white-space:pre-wrap; }
+.creatine-review-rating { display:inline-block; color:#805514; letter-spacing:.1rem; }
+.creatine-review-reaction { margin-inline-start:.5rem; }
+.creatine-google { margin-top:.7rem; }
+.creatine-direct { max-width:57rem; padding-block:clamp(1rem,4vw,2.5rem); display:grid; gap:1rem; }
+.creatine-direct-product { display:grid; grid-template-columns:clamp(78px,24vw,180px) minmax(0,1fr); gap:clamp(.8rem,4vw,1.4rem); align-items:center; }
+.creatine-direct-product img { width:100%; height:auto; aspect-ratio:1; object-fit:contain; border-radius:.75rem; background:#f6f8fb; }
+.creatine-direct-product h1 { font-size:clamp(1.35rem,4vw,2.5rem); line-height:1.4; margin:0; }
+.creatine-direct-product a { color:#173c60; font-weight:700; }

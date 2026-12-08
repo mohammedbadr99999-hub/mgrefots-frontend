@@ -7,6 +7,8 @@ import { SUPPLEMENT_ENCYCLOPEDIA } from './data/supplementEncyclopediaData';
 import { FEATURED_GUIDES, KNOWLEDGE_ARTICLES, KNOWLEDGE_CATEGORIES, KNOWLEDGE_FAQS } from './data/knowledgeCenterData';
 import { faqData } from './data/faqData';
 import { manufacturingStandards, productEducation } from './productEducation';
+import { CreatineDetails, CreatineJumps } from './CreatineDetails.jsx';
+import { creatineGuide } from './creatineGuide';
 import { customerProvidedEducation, customerProvidedEducationEnglish } from './customerProvidedEducation';
 
 const words = {
@@ -85,16 +87,18 @@ export function ProductDetailPage({ lang,t,slug,market }) {
   const w=words[lang], [expanded,setExpanded]=useState(false);
   const product=[...currentProducts(t,market,lang),...extraProducts(lang)].find(p=>p.id===slug||p.old?.id===slug);
   if(!product)return frame(<><Heading title={lang==='ar'?'المنتج غير موجود':'Product not found'} /><Action href="/products">{w.browse}</Action></>);
-  const education=lang==='ar'?customerProvidedEducation[product.id]:lang==='en'?customerProvidedEducationEnglish[product.id]:productEducation[product.id]?.[lang]||productEducation[product.id]?.en;
+  const isCreatine=['creatine','creatine-150g'].includes(product.id);
+  const education=isCreatine ? null : lang==='ar'?customerProvidedEducation[product.id]:lang==='en'?customerProvidedEducationEnglish[product.id]:productEducation[product.id]?.[lang]||productEducation[product.id]?.en;
   const rating=['5.0/5','4.8/5','4.7/5','4.8/5','4.7/5'][ids.indexOf(product.id)];
   const standard=manufacturingStandards[lang]||manufacturingStandards.en;
   const old=product.id==='creatine'?product.old:null;
   return frame(<><p className="legacy-breadcrumb"><a href="/products">{w.browse}</a> / {product.name}</p>
     <div className="legacy-detail-grid product-detail-layout"><aside className="legacy-detail-photo"><img src={product.image} alt={product.name}/>{product.orderable?<div className="product-buy-box"><div className="legacy-price"><PriceDisplay id={product.id} price={product.price} market={market} lang={lang}/></div><a className="btn btn-gold product-order-cta" href={`/order?product=${product.id}${new URLSearchParams(window.location.search).get('ref')?.toUpperCase() === 'COACH01' ? '&ref=COACH01' : ''}#order-products`}>{w.orderProduct}<ArrowRight size={16}/></a></div>:<span className="coming-soon-label">{lang==='ar'?'قريبًا في مصر':lang==='rw'?'Vuba muri Egiputa':'Coming soon in Egypt'}</span>}</aside>
       <div className="legacy-detail-copy"><p className="section-kicker">MGREFOTS · {product.spec}</p><h1>{product.name}</h1>{product.id==='citrulline'&&market==='EG'&&<strong className="serving-highlight">{lang==='ar'?'٥ جم للحصة':'5 g per serving'}</strong>}
-        {rating&&<div className="product-rating" aria-label={`${w.rating}: ${rating}`}><span aria-hidden="true">★★★★★</span><strong>{rating}</strong><small>{w.rating}</small></div>}
+        {!isCreatine&&rating&&<div className="product-rating" aria-label={`${w.rating}: ${rating}`}><span aria-hidden="true">★★★★★</span><strong>{rating}</strong><small>{w.rating}</small></div>}
         {product.sales&&<p className="legacy-sales">{product.sales} {w.sold}</p>}
-        <p>{education?.summary||product.description}</p>
+        <p>{isCreatine ? (creatineGuide[lang]||creatineGuide.en).intro : education?.summary||product.description}</p>
+        {isCreatine&&<CreatineJumps lang={lang}/>}
       </div></div>
     {education&&<section className="product-education">
       <ul className="product-point-list">{education.points.map(([,description],i)=><li className={i>2&&!expanded?'product-point-hidden':''} key={i}>{description}</li>)}</ul>
@@ -105,6 +109,7 @@ export function ProductDetailPage({ lang,t,slug,market }) {
       </>}
     </section>}
     {product.id==='creatine'&&<section className="legacy-panel coa-card"><h2>{w.coa}</h2><p><a href={`/products/creatine/certificate?lang=${lang}`}>{w.coaPage} <ArrowRight size={15}/></a></p></section>}
+    {isCreatine&&<CreatineDetails productId={product.id} lang={lang}/>}
     <details className="legacy-panel standards-details"><summary>{w.standards}</summary><p>{standard.intro}</p><ul>{standard.items.map(([title,description])=><li key={title}><strong>{title}:</strong> {description}</li>)}</ul>
       <div className="product-references">{standard.sources.map(([title,url])=><a key={url} href={url} target="_blank" rel="noreferrer">{title}</a>)}</div></details>
     
