@@ -79,6 +79,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/garnier/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
