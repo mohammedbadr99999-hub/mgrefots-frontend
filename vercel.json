@@ -99,6 +99,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/shaan/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
