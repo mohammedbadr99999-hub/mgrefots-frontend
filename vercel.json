@@ -83,6 +83,14 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/eva/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/capixy/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
