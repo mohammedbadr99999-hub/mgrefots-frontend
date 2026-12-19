@@ -25,7 +25,7 @@ const capixyRows = [
   price,
   category,
   // Official transparent front-pack artwork published by Majestic Biopharma.
-  image: "https://www.majestic.bio/uploads/" + image + ".png"
+  image: "/beauty/assets/capixy/" + id + ".webp"
 }));
 
 export const capixyProducts = capixyRows;
