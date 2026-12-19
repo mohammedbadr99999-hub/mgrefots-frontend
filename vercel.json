@@ -215,6 +215,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/fino/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
