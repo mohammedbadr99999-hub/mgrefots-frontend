@@ -127,6 +127,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/l-or-al/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
