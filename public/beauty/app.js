@@ -28,7 +28,7 @@ if (products.some(product => product.brand === requestedBrand)) { brand = reques
 try{bag=JSON.parse(localStorage.getItem('beauty-cart')||'{}')}catch{}
 bag=Object.fromEntries(Object.entries(bag).filter(([id,q])=>products.some(p=>p.id===id)&&Number.isInteger(q)&&q>0&&q<=99));
 const t=(ar,eng)=>en?eng:ar;
-const cats={'All':'الكل','Serums':'السيرومات','Moisturizers':'المرطبات','Toners':'التونر والبادز','Cleansers':'الغسول','Mists':'الميست','Sun care':'الحماية من الشمس','Lip care':'العناية بالشفاه','Masks':'الماسكات','Sets':'المجموعات','Essences':'الإيسنس','Eye care':'العناية بالعين','Body care':'العناية بالجسم','Deodorants':'مزيلات العرق','Hair care':'العناية بالشعر','Nail care':'العناية بالأظافر','Scrubs':'المقشرات'};
+const cats={'All':'الكل','Serums':'السيرومات','Moisturizers':'المرطبات','Toners':'التونر والبادز','Cleansers':'الغسول',"Fragrance":"العطور",'Mists':'الميست','Sun care':'الحماية من الشمس','Lip care':'العناية بالشفاه','Masks':'الماسكات','Sets':'المجموعات','Essences':'الإيسنس','Eye care':'العناية بالعين','Body care':'العناية بالجسم','Deodorants':'مزيلات العرق','Hair care':'العناية بالشعر','Nail care':'العناية بالأظافر','Scrubs':'المقشرات'};
 const bundles = [
 {id:"hair-repair", title:"باكدج إصلاح الشعر", productIds:["eva-advanced-care-clinic-moisture-quenching-mask","eva-optimum-nourishing-conditioner-coconut","eva-optimum-nourishing-lotion-coconut"], original:477.75, price:425},
   {id:"hair-strength", title:"باكدج تقوية الشعر", productIds:["eva-advanced-care-clinic-nourishing-hair-mask","eva-optimum-strength-booster-conditioner-mocha","eva-optimum-age-defying-lotion-mocha"], original:481.5, price:425},
