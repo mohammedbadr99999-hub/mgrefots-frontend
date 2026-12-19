@@ -211,6 +211,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/karseell/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
