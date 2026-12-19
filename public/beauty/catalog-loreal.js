@@ -1,4 +1,4 @@
-// L'Oréal — 11 products so far, built 2026-12-19 from the Sho3la Egyptian workbook (Elvive rows).
+// L'Oréal — 18 products, built 2026-12-19 from the Sho3la Egyptian workbook (Elvive rows).
 // Site price = supplier cost x 1.25, the same rule as the other blocks in catalog.js.
 // Images: /beauty/assets/loreal/ — upload the .webp files from this folder there.
 const loreal = [
@@ -13,6 +13,13 @@ const loreal = [
   ['loreal-elvive-hyaluron-moisture-shampoo',"Elvive Hyaluron Moisture 72h Moisture Filling Shampoo","",181.25,'Hair care','loreal-elvive-hyaluron-moisture-shampoo.webp'],
   ['loreal-elvive-hyaluron-pure-shampoo',"Elvive Hyaluron Pure 72h Purifying Shampoo","",181.25,'Hair care','loreal-elvive-hyaluron-pure-shampoo.webp'],
   ['loreal-elvive-hyaluron-pure-conditioner',"Elvive Hyaluron Pure 72h Rehydrating Conditioner","",200.0,'Hair care','loreal-elvive-hyaluron-pure-conditioner.webp'],
-].map(([id,name,size,price,category,image])=>({id,name:"L'Oréal "+name,brand:"L'Oréal",brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/loreal/'+image}));
+  ["loreal-elvive-total-repair-5-shampoo","Elvive Total Repair 5 Repairing Shampoo","",165.0,"Hair care","loreal-elvive-total-repair-5-shampoo.webp","Egyptian"],
+  ["loreal-elvive-extraordinary-oil-jojoba-shampoo","Elvive Extraordinary Oil Jojoba Intense Nourishing Shampoo","",165.0,"Hair care","loreal-elvive-extraordinary-oil-jojoba-shampoo.webp","Egyptian"],
+  ["loreal-elvive-fall-resist-reinforcing-shampoo","Elvive Fall Resist Aminexil Reinforcing Shampoo","",165.0,"Hair care","loreal-elvive-fall-resist-reinforcing-shampoo.webp","Egyptian"],
+  ["loreal-men-expert-fresh-extreme-48h","Men Expert Fresh Extreme Anti-Perspirant 48H","250 ml",393.75,"Body care","loreal-men-expert-fresh-extreme-48h.webp","Imported"],
+  ["loreal-men-expert-invincible-sport-96h","Men Expert Invincible Sport Anti-Perspirant 96H","250 ml",393.75,"Body care","loreal-men-expert-invincible-sport-96h.webp","Imported"],
+  ["loreal-men-expert-thermic-resist-45c","Men Expert Thermic Resist Heat Protect Anti-Perspirant 48H 45C","250 ml",393.75,"Body care","loreal-men-expert-thermic-resist-45c.webp","Imported"],
+  ["loreal-micellar-water-3in1-moisturizing-400ml","Micellar Water 3-in-1 Moisturizing (Even for Sensitive Skin)","400 ml",450.0,"Cleanser","loreal-micellar-water-3in1-moisturizing-400ml.webp","Imported"],
+].map(([id,name,size,price,category,image,group])=>({id,name:"L'Oréal "+name,brand:"L'Oréal",brandGroup:group||'Egyptian',size,price,category,image:'/beauty/assets/loreal/'+image}));
 
 export { loreal };
