@@ -32,7 +32,7 @@ export const beautyOfJoseon = [
     "id": "beauty-of-joseon-revive-eye-serum-ginseng-retinal",
     "name": "Beauty of Joseon Revive Eye Serum Ginseng + Retinal",
     "brand": "Beauty of Joseon",
-    "size": "",
+    "size": "30 ml",
     "price": 900,
     "category": "Serums",
     "image": "/beauty/assets/beauty-of-joseon/revive-eye-serum-ginseng-retinal.png"
@@ -41,7 +41,7 @@ export const beautyOfJoseon = [
     "id": "beauty-of-joseon-light-on-serum-centella-vita-c",
     "name": "Beauty of Joseon Light On Serum Centella + Vita C",
     "brand": "Beauty of Joseon",
-    "size": "",
+    "size": "30 ml",
     "price": 900,
     "category": "Serums",
     "image": "/beauty/assets/beauty-of-joseon/light-on-serum-centella-vita-c.png"
@@ -631,7 +631,7 @@ export const medicube = [
     "name": "Medicube PDRN Pink Collagen Capsule Cream – 55g",
     "brand": "Medicube",
     "size": "55 g",
-    "price": 1025,
+    "price": 1062.5,
     "category": "Moisturizers",
     "image": "/beauty/assets/medicube/pdrn-pink-collagen-capsule-cream-55g.png"
   },
@@ -657,7 +657,7 @@ export const medicube = [
     "id": "medicube-pdrn-pink-niacinamide-whip-cleanser",
     "name": "Medicube PDRN Pink Niacinamide Whip Cleanser",
     "brand": "Medicube",
-    "size": "",
+    "size": "120 g",
     "price": 975,
     "category": "Cleansers",
     "image": "/beauty/assets/medicube/pdrn-pink-niacinamide-whip-cleanser.png"
@@ -739,7 +739,7 @@ export const medicube = [
     "name": "Medicube Fresh That Lasts Deodorant Vanilla & Pistachio – 83g",
     "brand": "Medicube",
     "size": "83 g",
-    "price": 1437.5,
+    "price": 1312.5,
     "category": "Deodorants",
     "image": "/beauty/assets/medicube/fresh-that-lasts-deodorant-vanilla-pistachio-83g.png"
   },

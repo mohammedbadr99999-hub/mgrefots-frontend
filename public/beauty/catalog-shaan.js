@@ -10,7 +10,7 @@ const shaan = [
   ['shaan-body-milk-vanilla-coconut-300ml',"Body Milk Vanilla Coconut","300 ml",212.5,'Body care','shaan-body-milk-vanilla-coconut-300ml.webp'],
   ['shaan-tulip-rose-hydrating-body-wash-480ml',"Tulip Rose Hydrating Body Wash","480 ml",218.75,'Body care','shaan-tulip-rose-hydrating-body-wash-480ml.webp'],
   ['shaan-cica-a-plus-cream-40g',"Cica A+ Cream Double Repair Moisturizer","40 g",216.25,'Moisturizers','shaan-cica-a-plus-cream-40g.webp'],
-  ['shaan-cica-cream-60g',"Cica Cream Double Repair Moisturizer","60 g",176.25,'Moisturizers','shaan-cica-cream-60g.webp'],
+  ['shaan-cica-cream-60g',"Cica Cream Double Repair Moisturizer","60 g",170,'Moisturizers','shaan-cica-cream-60g.webp'],
   ['shaan-antioxidant-facial-cleanser-250ml',"Antioxidant Facial Cleanser +5% Moisturizing Agents","250 ml",153.75,'Cleansers','shaan-antioxidant-facial-cleanser-250ml.webp'],
   ['shaan-hand-cream-60g',"Hand Cream Hand Rejuvenation","60 g",91.25,'Body care','shaan-hand-cream-60g.webp'],
   ['shaan-hydrating-roll-on-tulip-rose-60ml',"Hydrating Roll-On 3X Ceramides Tulip Rose","60 ml",212.5,'Deodorants','shaan-hydrating-roll-on-tulip-rose-60ml.webp'],

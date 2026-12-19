@@ -2,7 +2,7 @@
 // Site price = supplier cost x 1.25, the same rule as the other blocks in catalog.js.
 // Images: /beauty/assets/nuvera/ — upload the .webp files from this folder there.
 const nuvera = [
-  ['nuvera-cream-gel-sunscreen-spf50-50ml',"Cream-Gel Sunscreen SPF 50+ PA+++","50 ml",206.25,'Sun care','nuvera-cream-gel-sunscreen-spf50-50ml.webp'],
+  ['nuvera-cream-gel-sunscreen-spf50-50ml',"Cream-Gel Sunscreen SPF 50+ PA+++","50 ml",202.5,'Sun care','nuvera-cream-gel-sunscreen-spf50-50ml.webp'],
   ['nuvera-glyco-clear-toner-200ml',"Glyco-Clear Toner","200 ml",275.0,'Toners','nuvera-glyco-clear-toner-200ml.webp'],
   ['nuvera-sebio-control-cleanser-200ml',"Sebio-Control Cleanser","200 ml",173.75,'Cleansers','nuvera-sebio-control-cleanser-200ml.webp'],
   ['nuvera-urea-lotion-20-200ml',"Urea Lotion 20%","200 ml",202.5,'Moisturizers','nuvera-urea-lotion-20-200ml.webp'],
