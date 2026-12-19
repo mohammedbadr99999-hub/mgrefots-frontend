@@ -19,7 +19,7 @@ const dermaelle = [
   ['dermaelle-hyalu-white-brightening-feminine-wash-200ml',"Hyalu White W+ Brightening Feminine Wash","200 ml",149.38,'Cleansers','dermaelle-hyalu-white-brightening-feminine-wash-200ml.webp'],
   ['dermaelle-hyalu-white-face-neck-cream-60ml',"Hyalu White W+ Double Repair Face & Neck Cream","60 ml",220.0,'Moisturizers','dermaelle-hyalu-white-face-neck-cream-60ml.webp'],
   ['dermaelle-hyalu-white-sensitive-area-cream-60ml',"Hyalu White W+ Intimate Bright Sensitive Area Cream","60 ml",197.5,'Moisturizers','dermaelle-hyalu-white-sensitive-area-cream-60ml.webp'],
-  ['dermaelle-hyalu-white-anti-dark-knuckles-cream',"Hyalu White W+ Targeted Brightening Anti-Dark Knuckles Cream","",198.75,'Moisturizers','dermaelle-hyalu-white-anti-dark-knuckles-cream.webp'],
+  ['dermaelle-hyalu-white-anti-dark-knuckles-cream',"Hyalu White W+ Targeted Brightening Anti-Dark Knuckles Cream","150 ml",198.75,'Moisturizers','dermaelle-hyalu-white-anti-dark-knuckles-cream.webp'],
   ['dermaelle-nia-radiance-toner-350ml',"Micellar Water Radiance Boosting Toner","350 ml",171.25,'Toners','dermaelle-nia-radiance-toner-350ml.webp'],
   ['dermaelle-nia-cleansing-gel-200ml',"Nia Cleanser Niacinamide Cleansing Gel","200 ml",152.5,'Cleansers','dermaelle-nia-cleansing-gel-200ml.webp'],
 ].map(([id,name,size,price,category,image])=>({id,name:'Dermaelle '+name,brand:'Dermaelle',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/dermaelle/'+image}));

@@ -5,7 +5,7 @@ export const beautyOfJoseon = [
     "id": "beauty-of-joseon-relief-sun-rice-b5-spf50-pa",
     "name": "Beauty of Joseon Relief Sun Rice + B5 SPF50+ PA++++",
     "brand": "Beauty of Joseon",
-    "size": "",
+    "size": "50 ml",
     "price": 850,
     "category": "Sun care",
     "image": "/beauty/assets/beauty-of-joseon/relief-sun-rice-b5-spf50-pa.png"
@@ -14,7 +14,7 @@ export const beautyOfJoseon = [
     "id": "beauty-of-joseon-relief-sun-rice-probiotics-spf50-pa",
     "name": "Beauty of Joseon Relief Sun Rice + Probiotics SPF50+ PA++++",
     "brand": "Beauty of Joseon",
-    "size": "",
+    "size": "50 ml",
     "price": 868.75,
     "category": "Sun care",
     "image": "/beauty/assets/beauty-of-joseon/relief-sun-rice-probiotics-spf50-pa.png"
@@ -23,7 +23,7 @@ export const beautyOfJoseon = [
     "id": "beauty-of-joseon-relief-sun-aqua-fresh-rice-b5",
     "name": "Beauty of Joseon Relief Sun Aqua-fresh Rice + B5",
     "brand": "Beauty of Joseon",
-    "size": "",
+    "size": "50 ml",
     "price": 862.5,
     "category": "Sun care",
     "image": "/beauty/assets/beauty-of-joseon/relief-sun-aqua-fresh-rice-b5.png"
@@ -187,7 +187,7 @@ export const vaseline = [
     "id": "vaseline-intensive-care-even-tone-body-gel-oil",
     "name": "Vaseline Intensive Care Even Tone Body Gel Oil",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 387.5,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-even-tone-body-gel-oil.png"
@@ -196,7 +196,7 @@ export const vaseline = [
     "id": "vaseline-intensive-care-nourishing-moisture-body-gel-oil",
     "name": "Vaseline Intensive Care Nourishing Moisture Body Gel Oil",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 387.5,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-nourishing-moisture-body-gel-oil.png"
@@ -214,7 +214,7 @@ export const vaseline = [
     "id": "vaseline-healthy-bright-uv-extra-brightening-gel-oil-gluta-ceramide",
     "name": "Vaseline Healthy Bright UV Extra Brightening Gel Oil – Gluta Ceramide",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 412.5,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/healthy-bright-uv-extra-brightening-gel-oil-gluta-ceramide.png"
@@ -223,7 +223,7 @@ export const vaseline = [
     "id": "vaseline-intensive-care-cocoa-radiant-body-gel-oil",
     "name": "Vaseline Intensive Care Cocoa Radiant Body Gel Oil",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 375,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-cocoa-radiant-body-gel-oil.png"
@@ -232,7 +232,7 @@ export const vaseline = [
     "id": "vaseline-sunlit-glow-gel-oil-vanilla-cocoa",
     "name": "Vaseline Sunlit Glow Gel Oil – Vanilla Cocoa",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 412.5,
     "category": "Sun care",
     "image": "/beauty/assets/vaseline/sunlit-glow-gel-oil-vanilla-cocoa.png"
@@ -385,7 +385,7 @@ export const vaseline = [
     "id": "vaseline-intensive-care-kiss-of-petals-body-oil",
     "name": "Vaseline Intensive Care Kiss of Petals Body Oil",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 550,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-kiss-of-petals-body-oil.png"
@@ -394,7 +394,7 @@ export const vaseline = [
     "id": "vaseline-intensive-care-advanced",
     "name": "Vaseline Intensive Care Advanced",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 387.5,
     "category": "Serums",
     "image": "/beauty/assets/vaseline/intensive-care-advanced.png"
@@ -403,7 +403,7 @@ export const vaseline = [
     "id": "vaseline-intensive-care-advanced-repair-body-gel-oil",
     "name": "Vaseline Intensive Care Advanced Repair Body Gel Oil",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 387.5,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-advanced-repair-body-gel-oil.png"
@@ -412,7 +412,7 @@ export const vaseline = [
     "id": "vaseline-intensive-care-soothing-hydration-body-gel-oil",
     "name": "Vaseline Intensive Care Soothing Hydration Body Gel Oil",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 387.5,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-soothing-hydration-body-gel-oil.png"
@@ -421,7 +421,7 @@ export const vaseline = [
     "id": "vaseline-intensive-care-sensitive-skin-relief-body-gel-oil",
     "name": "Vaseline Intensive Care Sensitive Skin Relief Body Gel Oil",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 387.5,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-sensitive-skin-relief-body-gel-oil.png"
@@ -430,7 +430,7 @@ export const vaseline = [
     "id": "vaseline-glazed-and-glisten-sunlit-glow-shimmering-gel-body-oil",
     "name": "Vaseline Glazed and Glisten Sunlit Glow Shimmering Gel Body Oil",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 425,
     "category": "Sun care",
     "image": "/beauty/assets/vaseline/glazed-and-glisten-sunlit-glow-shimmering-gel-body-oil.png"
@@ -439,7 +439,7 @@ export const vaseline = [
     "id": "vaseline-intensive-care-body-oil-cranberry-vitamin-b3",
     "name": "Vaseline Intensive Care Body Oil Cranberry Vitamin B3",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 562.5,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-body-oil-cranberry-vitamin-b3.png"
@@ -448,7 +448,7 @@ export const vaseline = [
     "id": "vaseline-glazed-and-glisten-golden-hour-glow-body-gel-oil",
     "name": "Vaseline Glazed and Glisten Golden Hour Glow Body Gel Oil",
     "brand": "Vaseline",
-    "size": "",
+    "size": "200 ml",
     "price": 550,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/glazed-and-glisten-golden-hour-glow-body-gel-oil.png"
@@ -666,7 +666,7 @@ export const medicube = [
     "id": "medicube-pdrn-pink-collagen-volume-multi-balm-5-volufiline",
     "name": "Medicube PDRN Pink Collagen Volume Multi Balm 5% Volufiline",
     "brand": "Medicube",
-    "size": "",
+    "size": "10 g",
     "price": 1025,
     "category": "Serums",
     "image": "/beauty/assets/medicube/pdrn-pink-collagen-volume-multi-balm-5-volufiline.png"
@@ -711,7 +711,7 @@ export const medicube = [
     "id": "medicube-egf-nad-firming-gel-mask",
     "name": "Medicube EGF NAD Firming Gel Mask",
     "brand": "Medicube",
-    "size": "",
+    "size": "28 g",
     "price": 250,
     "category": "Masks",
     "image": "/beauty/assets/medicube/egf-nad-firming-gel-mask.png"
@@ -720,7 +720,7 @@ export const medicube = [
     "id": "medicube-kojic-acid-turmeric-brightening-gel-mask",
     "name": "Medicube Kojic Acid Turmeric Brightening Gel Mask",
     "brand": "Medicube",
-    "size": "",
+    "size": "28 g x 4",
     "price": 162.5,
     "category": "Masks",
     "image": "/beauty/assets/medicube/kojic-acid-turmeric-brightening-gel-mask.png"
@@ -729,7 +729,7 @@ export const medicube = [
     "id": "medicube-deep-peptide-radiance-mask",
     "name": "Medicube Deep Peptide Radiance Mask",
     "brand": "Medicube",
-    "size": "",
+    "size": "27 ml",
     "price": 250,
     "category": "Masks",
     "image": "/beauty/assets/medicube/deep-peptide-radiance-mask.png"
