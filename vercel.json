@@ -143,6 +143,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/clary/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
