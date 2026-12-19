@@ -8,10 +8,10 @@
 // Site price = supplier cost x 1.25. Images: official Dove packshots from the brand's store
 // listings (Noon Egypt and Jumia Egypt), cut to a 700x900 transparent canvas, at /beauty/assets/dove/.
 const dove = [
-  ['dove-beauty-cream-bar',"Beauty Cream Bar","",52.5,'Body care','Egyptian','dove-beauty-cream-bar.webp'],
-  ['dove-pink-beauty-cream-bar',"Pink Beauty Cream Bar","",52.5,'Body care','Egyptian','dove-pink-beauty-cream-bar.webp'],
-  ['dove-relaxing-lavender-oil-chamomile-beauty-bar',"Relaxing Lavender Oil & Chamomile Beauty Bar","",52.5,'Body care','Egyptian','dove-relaxing-lavender-oil-chamomile-beauty-bar.webp'],
-  ['dove-reviving-pomegranate-lemon-verbena-beauty-bar',"Reviving Pomegranate & Lemon Verbena Beauty Bar","",52.5,'Body care','Egyptian','dove-reviving-pomegranate-lemon-verbena-beauty-bar.webp'],
+  ['dove-beauty-cream-bar',"Beauty Cream Bar","100 g",52.5,'Body care','Egyptian','dove-beauty-cream-bar.webp'],
+  ['dove-pink-beauty-cream-bar',"Pink Beauty Cream Bar","100 g",52.5,'Body care','Egyptian','dove-pink-beauty-cream-bar.webp'],
+  ['dove-relaxing-lavender-oil-chamomile-beauty-bar',"Relaxing Lavender Oil & Chamomile Beauty Bar","100 g",52.5,'Body care','Egyptian','dove-relaxing-lavender-oil-chamomile-beauty-bar.webp'],
+  ['dove-reviving-pomegranate-lemon-verbena-beauty-bar',"Reviving Pomegranate & Lemon Verbena Beauty Bar","100 g",52.5,'Body care','Egyptian','dove-reviving-pomegranate-lemon-verbena-beauty-bar.webp'],
   ['dove-deeply-nourishing-body-wash',"Deeply Nourishing Body Wash","",127.88,'Body care','Egyptian','dove-deeply-nourishing-body-wash.webp'],
   ['dove-nourishing-secrets-invigorating-ritual-body-wash',"Nourishing Secrets Invigorating Ritual Body Wash","",127.88,'Body care','Egyptian','dove-nourishing-secrets-invigorating-ritual-body-wash.webp'],
   ['dove-refreshing-cucumber-green-tea-shower-gel',"Refreshing Cucumber & Green Tea Shower Gel","",331.25,'Body care','Egyptian','dove-refreshing-cucumber-green-tea-shower-gel.webp'],

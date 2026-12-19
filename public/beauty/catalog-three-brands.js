@@ -95,7 +95,7 @@ export const beautyOfJoseon = [
     "id": "beauty-of-joseon-ground-rice-honey-glow-mask",
     "name": "Beauty of Joseon Ground Rice and Honey Glow Mask",
     "brand": "Beauty of Joseon",
-    "size": "",
+    "size": "150 ml",
     "price": 812.5,
     "category": "Masks",
     "image": "/beauty/assets/beauty-of-joseon/ground-rice-honey-glow-mask.png"
