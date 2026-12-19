@@ -155,6 +155,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/skinova/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
