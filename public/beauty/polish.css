@@ -680,3 +680,35 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
   .bundle-product-card .bundle-entry-art { min-height: 166px; height: 166px; padding: 9px 7px 4px; }
   .bundle-product-card .bundle-entry-art img { height: 136px !important; max-height: 136px; }
 }
+
+/* Brand page: floating link back to the brand list */
+.brands-fab {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  z-index: 45;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 22px;
+  border: 1px solid #48283e;
+  border-radius: 999px;
+  background: #48283e;
+  color: #fff;
+  font: 600 15px/1.2 'Noto Sans Arabic', Arial, sans-serif;
+  text-decoration: none;
+  direction: rtl;
+  box-shadow: 0 10px 24px #48283e3d;
+  transition: background .15s, border-color .15s, transform .15s, box-shadow .15s;
+}
+.brands-fab:hover { background: #68445b; border-color: #68445b; }
+.brands-fab:focus-visible { outline: 3px solid #a58a60; outline-offset: 3px; }
+.brands-fab:active { background: #3a1f32; border-color: #3a1f32; transform: translateY(1px); box-shadow: 0 4px 12px #48283e40; }
+@media (max-width: 650px) {
+  .brands-fab { bottom: 14px; right: 12px; min-height: 42px; padding: 11px 18px; font-size: 14px; }
+}
+/* leave room so the last row of cards can clear the floating button */
+#main:has(.brands-fab) .collection { padding-bottom: 100px; }
+/* keep the add-to-bag toast above the floating button */
+#main:has(.brands-fab) ~ #toast { bottom: 78px; }
