@@ -167,6 +167,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/bioderma/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
