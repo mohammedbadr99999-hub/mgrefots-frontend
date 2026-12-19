@@ -175,6 +175,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/eqqualberry/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
