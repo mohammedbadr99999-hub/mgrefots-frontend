@@ -203,6 +203,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/eucerin/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
