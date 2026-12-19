@@ -1,4 +1,4 @@
-// L'Oréal — 21 products, built 2026-12-19 from the Sho3la Egyptian workbook (Elvive rows).
+// L'Oréal — 22 products, built 2026-12-19 from the Sho3la Egyptian workbook (Elvive rows).
 // Site price = supplier cost x 1.25, the same rule as the other blocks in catalog.js.
 // Images: /beauty/assets/loreal/ — upload the .webp files from this folder there.
 const loreal = [
@@ -23,6 +23,7 @@ const loreal = [
   ["loreal-men-expert-shirt-protect-48h","Men Expert Shirt Protect Anti-Perspirant 48H","250 ml",393.75,"Body care","loreal-men-expert-shirt-protect-48h.webp","Imported"],
   ["loreal-men-expert-hydra-energetic-sport-72h","Men Expert Hydra Energetic Extreme Sport Anti-Perspirant 72H","250 ml",393.75,"Body care","loreal-men-expert-hydra-energetic-sport-72h.webp","Imported"],
   ["loreal-men-expert-magnesium-defence-48h","Men Expert Magnesium Defence Hypoallergenic Deodorant 48H","250 ml",393.75,"Body care","loreal-men-expert-magnesium-defence-48h.webp","Imported"],
+  ["loreal-elvive-collagen-lifter-shampoo","Elvive Collagen Lifter Volumizing Shampoo","",225.0,"Hair care","loreal-elvive-collagen-lifter-shampoo.webp","Egyptian"],
 ].map(([id,name,size,price,category,image,group])=>({id,name:"L'Oréal "+name,brand:"L'Oréal",brandGroup:group||'Egyptian',size,price,category,image:'/beauty/assets/loreal/'+image}));
 
 export { loreal };
