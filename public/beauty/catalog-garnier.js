@@ -9,7 +9,7 @@ const garnier = [
   ['garnier-skinactive-micellar-vitamin-c-cleansing-water-dull-skin-400ml',"SkinActive Micellar Vitamin C Cleansing Water (Dull Skin)","400 ml",311.25,'Cleansers','garnier-skinactive-micellar-vitamin-c-cleansing-water-dull-skin-400ml.webp'],
   ['garnier-ultra-doux-avocado-oil-shea-butter-nourishing-shampoo-400ml',"Ultra Doux Avocado Oil & Shea Butter Nourishing Shampoo","400 ml",262.5,'Hair care','garnier-ultra-doux-avocado-oil-shea-butter-nourishing-shampoo-400ml.webp'],
   ['garnier-ultra-doux-almond-milk-hydrating-conditioner-400ml',"Ultra Doux Almond Milk Hydrating Conditioner","400 ml",262.5,'Hair care','garnier-ultra-doux-almond-milk-hydrating-conditioner-400ml.webp'],
-  ['garnier-ultra-doux-honey-treasures-repairing-shampoo-400ml',"Ultra Doux Honey Treasures Repairing Shampoo","400 ml",262.5,'Hair care','garnier-ultra-doux-honey-treasures-repairing-shampoo-400ml.webp'],
+  ['garnier-ultra-doux-honey-treasures-repairing-shampoo-400ml',"Ultra Doux Honey Treasures Replenishing Shampoo","400 ml",262.5,'Hair care','garnier-ultra-doux-honey-treasures-repairing-shampoo-400ml.webp'],
   ['garnier-ultra-doux-honey-treasures-repairing-conditioner-400ml',"Ultra Doux Honey Treasures Repairing Conditioner","400 ml",262.5,'Hair care','garnier-ultra-doux-honey-treasures-repairing-conditioner-400ml.webp'],
 ].map(([id,name,size,price,category,image])=>({id,name:'Garnier '+name,brand:'Garnier',brandGroup:'Imported',size,price,category,image:'/beauty/assets/garnier/'+image}));
 
