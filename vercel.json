@@ -131,6 +131,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/vichy/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
