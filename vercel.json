@@ -187,6 +187,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/some-by-mi/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
