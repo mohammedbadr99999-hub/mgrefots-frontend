@@ -135,6 +135,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/the-ordinary/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
