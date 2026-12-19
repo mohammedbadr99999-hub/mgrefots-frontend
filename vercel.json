@@ -119,6 +119,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/nuvera/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
