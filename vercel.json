@@ -163,6 +163,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/axis-y/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
