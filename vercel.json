@@ -159,6 +159,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/numbuzin/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/clean/",
       "destination": "/clean/index.html"
     },
