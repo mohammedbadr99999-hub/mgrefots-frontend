@@ -333,6 +333,10 @@
     {
       "source": "/contact",
       "destination": "/index.html"
+    },
+    {
+      "source": "/beauty/hepta/:slug",
+      "destination": "/beauty/index.html"
     }
   ],
   "functions": {
