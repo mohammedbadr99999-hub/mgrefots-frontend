@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { pricesFor, currencyFor, productImage, productSpec } from '../market';
 import PriceDisplay from '../PriceDisplay.jsx';
+import EgyptProductDetails from '../components/EgyptProductDetails.jsx';
 import { ArrowRight, BookOpen, CheckCircle2, FlaskConical, MessageCircle, Search, ShieldCheck } from 'lucide-react';
 import { PRODUCTS as OLD_PRODUCTS } from './data/products';
 import { SUPPLEMENT_ENCYCLOPEDIA } from './data/supplementEncyclopediaData';
@@ -100,6 +101,7 @@ export function ProductDetailPage({ lang,t,slug,market }) {
         <p>{isCreatine ? (creatineGuide[lang]||creatineGuide.en).intro : education?.summary||product.description}</p>
         {isCreatine&&<CreatineJumps lang={lang}/>}
       </div></div>
+    {market==='EG'&&lang==='ar'&&<EgyptProductDetails id={product.id} lang={lang}/>}
     {education&&<section className="product-education">
       <ul className="product-point-list">{education.points.map(([,description],i)=><li className={i>2&&!expanded?'product-point-hidden':''} key={i}>{description}</li>)}</ul>
       <button className="product-more" type="button" aria-expanded={expanded} onClick={()=>setExpanded(v=>!v)}>{expanded?w.less:w.more}</button>
