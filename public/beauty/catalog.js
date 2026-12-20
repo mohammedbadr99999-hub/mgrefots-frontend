@@ -35,7 +35,7 @@ import { marvis } from './catalog-marvis.js';
 import { karseell } from './catalog-karseell.js';
 import { fino } from './catalog-fino.js';
 import { olaplex } from './catalog-olaplex.js';
-import { hepta } from './catalog-hepta.js';
+import { hepta } from './catalog-hepta.js?v=hepta-details-20261220';
 
 // Price basis: Imported_Korean_All_Products.xlsx, newest explicit dated entry per exact size.
 // Retail is cost × 1.25 EGP. Private purchasing costs are not published.

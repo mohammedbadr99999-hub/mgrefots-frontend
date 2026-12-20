@@ -1,8 +1,7 @@
-// Hepta — 3 products, built 2026-12-20 from the Sho3la Egyptian workbook (كل المنتجات - المصري), rows 452-459.
+// Hepta — 5 products, built 2026-12-20 from the Sho3la Egyptian workbook (كل المنتجات - المصري), rows 452-459.
 // Site price = supplier cost x 1.25. The workbook's eight rows are five products after merging repeats.
-// Two of the five are held back: Carbamide Twenty 20% and Panthenol Pink exist only as the brand's own render
-// (the same image on the brand store and every pharmacy/noon listing), with no real photograph of the tube.
-// Images: /beauty/assets/hepta/ — 1400x1800 transparent webp cut from single-pack photographs.
+// Images: /beauty/assets/hepta/ — 1400x1800 transparent webp, box renders for the two newest.
+// Details blocks are Hepta-only: the template renders them only when a product carries `details`.
 const hepta = [
   ['hepta-carbamide-10-urea-cream-50g',"Carbamide 10% Urea Cream","50 g",67.5,'Moisturizers','hepta-carbamide-10-urea-cream-50g.webp'],
   ['hepta-panthenol-max-cream-50g',"Panthenol Max Cream","50 g",91.25,'Moisturizers','hepta-panthenol-max-cream-50g.webp'],
@@ -11,4 +10,33 @@ const hepta = [
   ['hepta-panthenol-pink-cream-50g',"Panthenol Pink Cream","50 g",106.25,'Moisturizers','hepta-panthenol-pink-cream-50g.webp'],
 ].map(([id,name,size,price,category,image])=>({id,name:'Hepta '+name,brand:'Hepta',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/hepta/'+image}));
 
-export { hepta };
+const heptaDetails = {
+  'hepta-carbamide-10-urea-cream-50g': {
+    ingredients: 'يوريا 10%.',
+    benefit: 'ترطيب قوي للجلد الجاف والمتقشر وتنعيم المناطق الخشنة مع تهدئة الإحساس بالحكة.',
+    usage: 'طبقة رقيقة على الجلد الجاف أو الخشن زي الكوعين والركبتين والكعبين مرة أو مرتين يوميًا.',
+  },
+  'hepta-carbamide-twenty-20-urea-cream-50g': {
+    ingredients: 'يوريا 20% + ألفا هيدروكسي أسيد + سيراميدات، خالي من البارابين.',
+    benefit: 'تقشير غني وترطيب فائق وتهدئة للجلد الجاف جدًا والذي يميل للحكة.',
+    usage: 'طبقة رقيقة على بشرة نظيفة في المناطق الخشنة مرة يوميًا أو حسب تحمل البشرة.',
+  },
+  'hepta-panthenol-max-cream-50g': {
+    ingredients: 'بانثينول 5% + هيالورونيك أسيد + سيراميدات + كولاجين متحلل + بيوتين + فيتامين C و E.',
+    benefit: 'ترطيب طويل المدى وتنعيم وحماية لحاجز البشرة، للوجه والجسم.',
+    usage: 'طبقة رقيقة على بشرة نظيفة مرة أو مرتين يوميًا.',
+  },
+  'hepta-panthenol-pink-cream-50g': {
+    ingredients: 'بانثينول + ألفا أربوتين + بيسابولول + فيتامين C و E + نياسيناميد.',
+    benefit: 'ترطيب وتهدئة للمناطق الحساسة مع تفتيح لطيف للون.',
+    usage: 'طبقة رقيقة على المنطقة المطلوبة مرة أو مرتين يوميًا.',
+  },
+  'hepta-panthenol-plus-carbamide-cream-50g': {
+    ingredients: 'بانثينول 2% + كارباميد 10% + فيتامين E + بيسابولول + أوميغا 6 و 9.',
+    benefit: 'ترطيب وتهدئة ودعم للجلد الجاف في تركيبة مزدوجة.',
+    usage: 'طبقة رقيقة على الجلد الجاف في الجسم أو المناطق الخشنة مرة أو مرتين يوميًا.',
+  },
+};
+const heptaWithDetails = hepta.map(product => heptaDetails[product.id] ? {...product, details: heptaDetails[product.id]} : product);
+
+export { heptaWithDetails as hepta };
