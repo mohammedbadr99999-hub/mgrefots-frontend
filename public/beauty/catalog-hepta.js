@@ -7,6 +7,8 @@ const hepta = [
   ['hepta-carbamide-10-urea-cream-50g',"Carbamide 10% Urea Cream","50 g",67.5,'Moisturizers','hepta-carbamide-10-urea-cream-50g.webp'],
   ['hepta-panthenol-max-cream-50g',"Panthenol Max Cream","50 g",91.25,'Moisturizers','hepta-panthenol-max-cream-50g.webp'],
   ['hepta-panthenol-plus-carbamide-cream-50g',"Panthenol Plus Carbamide 2-in-1 Cream","50 g",90,'Moisturizers','hepta-panthenol-plus-carbamide-cream-50g.webp'],
+  ['hepta-carbamide-twenty-20-urea-cream-50g',"Carbamide Twenty 20% Urea Cream","50 g",90,'Moisturizers','hepta-carbamide-twenty-20-urea-cream-50g.webp'],
+  ['hepta-panthenol-pink-cream-50g',"Panthenol Pink Cream","50 g",106.25,'Moisturizers','hepta-panthenol-pink-cream-50g.webp'],
 ].map(([id,name,size,price,category,image])=>({id,name:'Hepta '+name,brand:'Hepta',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/hepta/'+image}));
 
 export { hepta };
