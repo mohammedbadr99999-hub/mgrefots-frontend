@@ -13,6 +13,14 @@ export default function PriceDisplay({ id, price, market, lang, compact = false 
       <span className="offer-badge">{lang === 'ar' ? 'لفترة محدودة' : 'Limited time'}</span>
     </span>;
   }
+  if (market === 'EG' && id === 'creatine') {
+    const priceLabel = lang === 'ar' ? 'ج.م' : currency;
+    return <span className={`offer-price${compact ? ' offer-price-compact' : ''}`}>
+      <del className="offer-old">999 {priceLabel}</del>
+      <strong className="offer-current">{price.toLocaleString('en-US')} {priceLabel}</strong>
+      <span className="offer-badge">{lang === 'ar' ? 'لفترة محدودة' : 'Limited time'}</span>
+    </span>;
+  }
   const discount = market === 'EG' ? offers[id] : undefined;
   if (!discount) return <span className="offer-current">{price.toLocaleString('en-US')} {currency}</span>;
   const priceLabel = lang === 'ar' ? 'ج.م' : currency;
