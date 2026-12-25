@@ -12,7 +12,7 @@ const starville = [
   ['starville-facial-cleanser-gel-tea-tree-oil-400ml',"Facial Cleanser Gel Tea Tree Oil","400 ml",189.63,'Cleansers','starville-facial-cleanser-gel-tea-tree-oil-400ml-studio.webp'],
   ['starville-facial-cleanser-hydro-gel-200ml',"Facial Cleanser Hydro Gel","200 ml",140.63,'Cleansers','starville-facial-cleanser-hydro-gel-200ml-studio.webp'],
   ['starville-femme-intimate-cleansing-wash-hydrate-200ml',"Femme Intimate Cleansing Wash Hydrate","200 ml",152.5,'Cleansers','starville-femme-intimate-cleansing-wash-hydrate-200ml-studio.webp'],
-  ['starville-hyaluronic-acid-serum-30ml',"Hyaluronic Acid Serum 3%","30 ml",271.88,'Serums','starville-hyaluronic-acid-serum-30ml.webp'],
+  ['starville-hyaluronic-acid-serum-30ml',"Hyaluronic Acid Serum 3%","30 ml",271.88,'Serums','starville-hyaluronic-acid-serum-30ml-studio.webp'],
   ['starville-micellar-water-wipes-50',"Micellar Water Wipes","50 wipes",106.25,'Cleansers','starville-micellar-water-wipes-50.webp'],
   ['starville-vitamin-c-serum-30ml',"Vitamin C Serum 10%","30 ml",271.88,'Serums','starville-vitamin-c-serum-30ml-studio.webp'],
   ['starville-whitening-cleanser-alpha-arbutin-100ml',"Whitening Cleanser with Alpha Arbutin","100 ml",97.63,'Cleansers','starville-whitening-cleanser-alpha-arbutin-100ml.webp'],
