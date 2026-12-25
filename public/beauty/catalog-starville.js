@@ -19,7 +19,7 @@ const starville = [
   ['starville-whitening-cleanser-200ml',"Whitening Cleanser with Alpha Arbutin","200 ml",153.00,'Cleansers','starville-whitening-cleanser-200ml-studio.webp'],
   ['starville-whitening-cleanser-400ml',"Whitening Cleanser","400 ml",228.13,'Cleansers','starville-whitening-cleanser-400ml-studio.webp'],
   ['starville-whitening-cream-60g',"Whitening Cream","60 g",110.63,'Moisturizers','starville-whitening-cream-60g-studio.webp'],
-  ['starville-whitening-face-mask',"Whitening Face Mask","",56.25,'Masks','starville-whitening-face-mask.webp'],
+  ['starville-whitening-face-mask',"Whitening Face Mask","",56.25,'Masks','starville-whitening-face-mask-studio.webp'],
   ['starville-whitening-gel-night-care-60g',"Whitening Gel Night Care","60 g",144.38,'Moisturizers','starville-whitening-gel-night-care-60g-studio.webp'],
   ['starville-acne-prone-skin-gel-30g',"Acne-Prone Skin Gel","30 g",101.88,'Moisturizers','starville-acne-prone-skin-gel-30g.webp'],
   ['starville-acne-prone-skin-soap-90g',"Acne-Prone Skin Soap","90 g",56.25,'Cleansers','starville-acne-prone-skin-soap-90g.webp'],
