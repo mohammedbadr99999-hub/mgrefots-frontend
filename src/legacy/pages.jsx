@@ -3,6 +3,7 @@ import { pricesFor, currencyFor, productImage, productSpec } from '../market';
 import PriceDisplay from '../PriceDisplay.jsx';
 import EgyptProductDetails from '../components/EgyptProductDetails.jsx';
 import AnimatedProductImage from '../components/AnimatedProductImage.jsx';
+import { isPublicProduct } from '../data/productVisibility.js';
 import { ArrowRight, BookOpen, CheckCircle2, FlaskConical, MessageCircle, Search, ShieldCheck } from 'lucide-react';
 import { PRODUCTS as OLD_PRODUCTS } from './data/products';
 import { SUPPLEMENT_ENCYCLOPEDIA } from './data/supplementEncyclopediaData';
@@ -79,7 +80,7 @@ export function ProductsPage({ lang,t,market }) {
   const w=words[lang], [category,setCategory]=useState('all');
   const products=[...currentProducts(t,market,lang),...extraProducts(lang)];
   const cats=[['all',w.all],['power',lang==='ar'?'القوة':'Power'],['pump',lang==='ar'?'الضخ':'Pump'],['energy',lang==='ar'?'الطاقة':'Energy'],['protein',lang==='ar'?'البروتين':'Protein'],['immunity',lang==='ar'?'المناعة':'Immunity']];
-  const filtered=products.filter(p=>category==='all'||p.category===category);
+  const filtered=products.filter(p=>isPublicProduct(p.id)&&(category==='all'||p.category===category));
   return frame(<><Heading title={w.browse} subtitle={t.intro} /><div className="legacy-chips" aria-label={w.choose}>{cats.map(([id,label])=><button className={category===id?'active':''} onClick={()=>setCategory(id)} key={id}>{label}</button>)}</div>
     <div className="legacy-product-grid">{filtered.map(p=><ProductTile key={p.id} product={p} lang={lang} market={market}/>)}</div>
 
@@ -88,7 +89,7 @@ export function ProductsPage({ lang,t,market }) {
 export function ProductDetailPage({ lang,t,slug,market }) {
   const w=words[lang], [expanded,setExpanded]=useState(false);
   const product=[...currentProducts(t,market,lang),...extraProducts(lang)].find(p=>p.id===slug||p.old?.id===slug);
-  if(!product)return frame(<><Heading title={lang==='ar'?'المنتج غير موجود':'Product not found'} /><Action href="/products">{w.browse}</Action></>);
+  if(!product || !isPublicProduct(product.id))return frame(<><Heading title={lang==='ar'?'المنتج غير موجود':'Product not found'} /><Action href="/products">{w.browse}</Action></>);
   const isCreatine=['creatine','creatine-150g'].includes(product.id);
   const education=isCreatine ? null : lang==='ar'?customerProvidedEducation[product.id]:lang==='en'?customerProvidedEducationEnglish[product.id]:productEducation[product.id]?.[lang]||productEducation[product.id]?.en;
   const rating=['5.0/5','4.8/5','4.7/5','4.8/5','4.7/5'][ids.indexOf(product.id)];
@@ -175,7 +176,7 @@ export function FaqPage({lang}) {
 }
 export function SupplementsPage({lang}) {
   const w=words[lang],[query,setQuery]=useState(''),[selected,setSelected]=useState(null);
-  const filtered=SUPPLEMENT_ENCYCLOPEDIA.filter(s=>!query||local(s.name,lang).toLowerCase().includes(query.toLowerCase()));
+  const filtered=SUPPLEMENT_ENCYCLOPEDIA.filter(s=>isPublicProduct(s.id)&&(!query||local(s.name,lang).toLowerCase().includes(query.toLowerCase())));
   return frame(<><Heading title={lang==='ar'?'موسوعة المكملات':'Supplement Encyclopedia'} subtitle={w.learning}/><div className="legacy-search"><Search size={18}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder={w.search} aria-label={w.search}/></div>
     <div className="legacy-chips">{filtered.map(s=><button key={s.id} className={selected?.id===s.id?'active':''} onClick={()=>setSelected(s)}>{s.emoji} {local(s.name,lang)}</button>)}</div>
     {selected?<section className="legacy-panel legacy-prose"><h2>{selected.emoji} {local(selected.name,lang)}</h2><p>{local(selected.summary,lang)}</p>

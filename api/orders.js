@@ -1,4 +1,5 @@
 import { EGYPT_PRODUCT_PRICES } from '../src/market.js';
+import { isPublicProduct } from '../src/data/productVisibility.js';
 const PRODUCTS = {
   creatine: { name: 'Creatine Monohydrate (300 g)', price: 50000 },
   'creatine-150g': { name: 'Creatine Monohydrate (150 g)', price: 400 },
@@ -49,7 +50,7 @@ export default async function handler(req, res) {
 
   const normalizedItems = items.map((item) => {
     const id = clean(item?.product, 30) === 'milga' ? 'b-complex' : clean(item?.product, 30);
-    const product = id==='creatine-150g' && market!=='EG' ? null : PRODUCTS[id];
+    const product = !isPublicProduct(id) || (id==='creatine-150g' && market!=='EG') ? null : PRODUCTS[id];
     return { product: product && { ...product, price: market === 'EG' ? EGYPT_PRODUCT_PRICES[id] : product.price }, quantity: Number(item?.quantity) };
   });
   if (normalizedItems.some((item) => !item.product || !Number.isInteger(item.quantity) || item.quantity < 1 || item.quantity > 99)) {

@@ -8,7 +8,8 @@ const motionImages = {
 };
 
 export default function AnimatedProductImage({ id, src, alt, loading = 'lazy', width, height }) {
-  const motionSrc = motionImages[id];
+  const motionSrc = motionImages[id] || src;
+  const phase = Array.from(id || '').reduce((sum, char) => sum + char.charCodeAt(0), 0);
   const [fallback, setFallback] = React.useState(false);
   React.useEffect(() => { setFallback(false); }, [id, src]);
 
@@ -17,7 +18,7 @@ export default function AnimatedProductImage({ id, src, alt, loading = 'lazy', w
   }
 
   return (
-    <span className="product-motion">
+    <span className="product-motion" style={motionImages[id] ? undefined : { '--float-delay': `-${phase % 6}s`, '--float-tilt': `${(phase % 7) - 3}deg` }}>
       <img
         className="product-motion-image"
         src={motionSrc}
