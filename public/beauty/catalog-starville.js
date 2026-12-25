@@ -21,7 +21,7 @@ const starville = [
   ['starville-whitening-cream-60g',"Whitening Cream","60 g",110.63,'Moisturizers','starville-whitening-cream-60g-studio.webp'],
   ['starville-whitening-face-mask',"Whitening Face Mask","",56.25,'Masks','starville-whitening-face-mask-studio.webp'],
   ['starville-whitening-gel-night-care-60g',"Whitening Gel Night Care","60 g",144.38,'Moisturizers','starville-whitening-gel-night-care-60g-studio.webp'],
-  ['starville-acne-prone-skin-gel-30g',"Acne-Prone Skin Gel","30 g",101.88,'Moisturizers','starville-acne-prone-skin-gel-30g.webp'],
+  ['starville-acne-prone-skin-gel-30g',"Acne-Prone Skin Gel","30 g",101.88,'Moisturizers','starville-acne-prone-skin-gel-30g-studio.webp'],
   ['starville-acne-prone-skin-soap-90g',"Acne-Prone Skin Soap","90 g",56.25,'Cleansers','starville-acne-prone-skin-soap-90g.webp'],
   ['starville-whitening-care-soap-90g',"Whitening Care Soap","90 g",56.25,'Cleansers','starville-whitening-care-soap-90g.webp'],
   ['starville-whitening-roll-on-fresh-breeze-60ml',"Whitening Roll-On Antiperspirant Fresh Breeze","60 ml",137.5,'Deodorants','starville-whitening-roll-on-fresh-breeze-60ml.webp','starville/starville-whitening-roll-on-fresh-breeze-60ml-pack.webp','1 PC · 60 ml'],
