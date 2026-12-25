@@ -30,3 +30,37 @@
 .card:nth-child(3n) .photo:not(.duo) > img[class*="product-art-starville-"]{animation-delay:-4s}
 .card:nth-child(3n+1) .photo:not(.duo) > img[class*="product-art-starville-"]{animation-delay:-1s}
 @media (prefers-reduced-motion: reduce){.card .photo:not(.duo) > img[class*="product-art-starville-"]{animation:none}}
+
+/* Balea cutouts move independently. The origin badge appears once on the collection page. */
+.card .photo:not(.duo) > img[src^="/beauty/assets/balea/"],
+.detail-photo > img[src^="/beauty/assets/balea/"] {
+  --hero-tilt: -1.5deg;
+  animation: beauty-product-float 5s ease-in-out infinite;
+  will-change: transform;
+}
+.card:nth-child(2n) .photo > img[src^="/beauty/assets/balea/"] { animation-delay: -2s; }
+.card:nth-child(3n) .photo > img[src^="/beauty/assets/balea/"] { animation-delay: -3.5s; }
+.balea-floating-badge {
+  position: fixed;
+  z-index: 35;
+  left: clamp(12px, 2.2vw, 30px);
+  bottom: 22px;
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  pointer-events: none;
+  filter: drop-shadow(0 5px 8px #48283e30);
+  animation: balea-badge-float 4s ease-in-out infinite;
+}
+@keyframes balea-badge-float {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-7px) rotate(3deg); }
+}
+@media (max-width: 650px) {
+  .balea-floating-badge { left: 10px; bottom: 16px; width: 54px; height: 54px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card .photo:not(.duo) > img[src^="/beauty/assets/balea/"],
+  .detail-photo > img[src^="/beauty/assets/balea/"],
+  .balea-floating-badge { animation: none; will-change: auto; }
+}
