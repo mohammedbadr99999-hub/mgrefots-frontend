@@ -31,7 +31,7 @@ const starville = [
   ['starville-whitening-roll-on-red-berry-60ml',"Whitening Roll-On Antiperspirant Red Berry","60 ml",127.5,'Deodorants','starville-whitening-roll-on-red-berry-60ml.webp','starville/starville-whitening-roll-on-red-berry-60ml-pack.webp','1 PC · 60 ml'],
   ['starville-whitening-antiperspray-fresh-breeze-200ml',"Whitening Antiperspirant Spray Fresh Breeze","200 ml",155.0,'Deodorants','starville-whitening-antiperspray-fresh-breeze-200ml-studio.webp'],
   ['starville-whitening-antiperspray-lavender-grace-200ml',"Whitening Antiperspirant Spray Lavender Grace","200 ml",152.88,'Deodorants','starville-whitening-antiperspray-lavender-grace-200ml.webp'],
-  ['starville-whitening-antiperspray-light-pink-200ml',"Whitening Antiperspirant Spray Light Pink","200 ml",155.0,'Deodorants','starville-whitening-antiperspray-light-pink-200ml.webp'],
+  ['starville-whitening-antiperspray-light-pink-200ml',"Whitening Antiperspirant Spray Light Pink","200 ml",155.0,'Deodorants','starville-whitening-antiperspray-light-pink-200ml-studio.webp'],
 ].map(([id,name,size,price,category,image,pack,qty])=>({id,name:'StarVille '+name,brand:'StarVille',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/starville/'+image,pack:pack?'/beauty/assets/'+pack:undefined,qty:qty||undefined}));
 
 export { starville };
