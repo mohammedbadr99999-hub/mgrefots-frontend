@@ -1,19 +1,25 @@
 /* Pack + product in one card (StarVille roll-ons). Additive: only cards whose
    product carries a `pack` image get this layout. Motion reuses the hero's
-   beauty-product-float keyframes from style.css. */
-.card .photo.duo{display:flex;align-items:flex-end;justify-content:center;gap:2px;padding:26px 8px 12px}
-.card .photo.duo img{width:auto;height:auto;object-fit:contain;transform:none;
+   beauty-product-float keyframes from style.css. polish.css forces
+   .card .photo > img to position:absolute, so these rules put the two images
+   back in flow: carton on the left, bottle on the right, chip centred below. */
+.card .photo.duo{display:flex;direction:ltr;align-items:center;justify-content:center;gap:2px;padding:22px 8px 34px}
+.card .photo.duo > img{position:static;inset:auto;margin:0;width:auto;height:100%;max-width:none;max-height:none;
+  object-fit:contain;object-position:center;padding:0;transform:none;
   animation:beauty-product-float 6s ease-in-out infinite;will-change:transform}
-.card .photo.duo img.pack-art{height:58%;--hero-tilt:-3deg;animation-delay:-2.2s;
+.card .photo.duo > img.pack-art{flex:0 0 40%;--hero-tilt:-3deg;animation-delay:-2.2s;
   filter:drop-shadow(0 12px 9px #48283e18)}
-.card .photo.duo img.unit-art{height:86%;--hero-tilt:2deg;animation-delay:-.6s;
+.card .photo.duo > img.unit-art{flex:0 0 56%;--hero-tilt:2deg;animation-delay:-.6s;
   filter:drop-shadow(0 14px 10px #48283e1f)}
 .card .photo.duo .qty-chip{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);z-index:3;
+  direction:ltr;unicode-bidi:isolate;
   font:700 11.5px/1 Arial,sans-serif;letter-spacing:.6px;color:#48283e;white-space:nowrap;
   background:#f9f6f0;border:1px solid #a58a60;border-radius:20px;padding:6px 11px;
   box-shadow:0 4px 10px #48283e14}
-@media (prefers-reduced-motion: reduce){.card .photo.duo img{animation:none}}
+@media (prefers-reduced-motion: reduce){.card .photo.duo > img{animation:none}}
 @media (max-width:650px){
-  .card .photo.duo{padding:18px 6px 10px}
+  .card .photo.duo{padding:16px 6px 30px}
+  .card .photo.duo > img.pack-art{flex:0 0 38%}
+  .card .photo.duo > img.unit-art{flex:0 0 58%}
   .card .photo.duo .qty-chip{font-size:10.5px;padding:5px 9px;bottom:8px}
 }
