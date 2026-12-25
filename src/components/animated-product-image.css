@@ -7,7 +7,9 @@
   height: 100%;
   min-width: 0;
   min-height: 0;
-  perspective: 850px;
+  perspective: 700px;
+  --float-tilt: 0deg;
+  --float-delay: 0s;
 }
 .product-motion::after {
   content: "";
@@ -20,7 +22,8 @@
   border-radius: 50%;
   background: #10233e;
   filter: blur(7px);
-  opacity: .15;
+  opacity: .18;
+  animation: product-float-shadow 6s ease-in-out var(--float-delay) infinite;
   pointer-events: none;
 }
 .product-motion > .product-motion-image {
@@ -29,19 +32,27 @@
   height: 100%;
   max-width: 100%;
   max-height: 100%;
-  padding: 3% 7% 5%;
+  padding: clamp(12px, 2vw, 22px) 9%;
   margin: 0;
   border-radius: 0;
   object-fit: contain;
   transform-origin: 50% 55%;
-  animation: product-depth-tilt 6s ease-in-out infinite;
+  animation: product-depth-float 6s ease-in-out var(--float-delay) infinite;
 }
-@keyframes product-depth-tilt {
-  0%, 100% { transform: rotateY(-7deg) rotateX(2deg) translateY(0); }
-  50% { transform: rotateY(7deg) rotateX(-2deg) translateY(-2px); }
+/* Match the floating movement of the Refots Beauty hero. */
+.product-motion:has(> img[src$="creatine-300g.webp"]) { --float-tilt: -4deg; --float-delay: -1s; }
+.product-motion:has(> img[src$="creatine-150g.webp"]) { --float-tilt: 3deg; --float-delay: -3s; }
+.product-motion:has(> img[src$="citrulline.webp"]) { --float-tilt: -2deg; --float-delay: -5s; }
+@keyframes product-depth-float {
+  0%, 100% { transform: translateY(0) rotateZ(var(--float-tilt)) rotateY(-9deg); }
+  50% { transform: translateY(clamp(-16px, -1.2vw, -8px)) rotateZ(calc(var(--float-tilt) + 3deg)) rotateY(9deg); }
+}
+@keyframes product-float-shadow {
+  0%, 100% { transform: scale(1); opacity: .18; }
+  50% { transform: scale(.85); opacity: .09; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .product-motion > .product-motion-image { animation: none; }
+  .product-motion > .product-motion-image, .product-motion::after { animation: none; }
 }
 /* Keep the motion frame in the same space as the original product photo. */
 .legacy-product-card > a:first-child .product-motion {
