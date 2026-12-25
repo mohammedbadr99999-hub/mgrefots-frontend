@@ -22,6 +22,7 @@
     }
   ],
   "rewrites": [
+    { "source": "/beauty/balea/:slug", "destination": "/beauty/index.html" },
     {
       "source": "/creatine-review",
       "destination": "/index.html"
