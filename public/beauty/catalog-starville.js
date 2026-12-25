@@ -16,7 +16,7 @@ const starville = [
   ['starville-micellar-water-wipes-50',"Micellar Water Wipes","50 wipes",106.25,'Cleansers','starville-micellar-water-wipes-50-studio.webp'],
   ['starville-vitamin-c-serum-30ml',"Vitamin C Serum 10%","30 ml",271.88,'Serums','starville-vitamin-c-serum-30ml-studio.webp'],
   ['starville-whitening-cleanser-alpha-arbutin-100ml',"Whitening Cleanser with Alpha Arbutin","100 ml",97.63,'Cleansers','starville-whitening-cleanser-alpha-arbutin-100ml.webp'],
-  ['starville-whitening-cleanser-200ml',"Whitening Cleanser with Alpha Arbutin","200 ml",153.00,'Cleansers','starville-whitening-cleanser-200ml.webp'],
+  ['starville-whitening-cleanser-200ml',"Whitening Cleanser with Alpha Arbutin","200 ml",153.00,'Cleansers','starville-whitening-cleanser-200ml-studio.webp'],
   ['starville-whitening-cleanser-400ml',"Whitening Cleanser","400 ml",228.13,'Cleansers','starville-whitening-cleanser-400ml.webp'],
   ['starville-whitening-cream-60g',"Whitening Cream","60 g",110.63,'Moisturizers','starville-whitening-cream-60g.webp'],
   ['starville-whitening-face-mask',"Whitening Face Mask","",56.25,'Masks','starville-whitening-face-mask.webp'],
