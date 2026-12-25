@@ -2,7 +2,7 @@ import { beautyOfJoseon, vaseline, medicube } from './catalog-three-brands.js';
 import { drAltheaProducts } from './catalog-dr-althea-ibraq.js';
 import { capixyProducts } from './catalog-capixy.js';
 import { garnier } from './catalog-garnier.js';
-import { starville } from './catalog-starville.js?v=starville-studio-20261226';
+import { starville } from './catalog-starville.js?v=starville-studio-v2-20261226';
 import { dermaelle } from './catalog-dermaelle.js';
 import { shaan } from './catalog-shaan.js';
 import { dove } from './catalog-dove.js';

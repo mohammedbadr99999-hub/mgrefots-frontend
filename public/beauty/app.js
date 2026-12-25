@@ -1,4 +1,4 @@
-import {products} from './catalog.js?v=starville-studio-20261226';
+import {products} from './catalog.js?v=starville-studio-v2-20261226';
 const enhancements=document.createElement('script');enhancements.type='module';enhancements.src='/beauty/enhancements.js?v=eva-20261129b';document.head.append(enhancements);
 const $=s=>document.querySelector(s), money=n=>new Intl.NumberFormat('en-EG',{maximumFractionDigits:2}).format(n)+' EGP';
 let en=localStorage.getItem('beauty-language')==='en', category='All',group='All',brand='All',query='',sort='featured',bag={};
