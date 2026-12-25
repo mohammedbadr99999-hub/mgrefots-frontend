@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { pricesFor, currencyFor, productImage, productSpec } from '../market';
 import PriceDisplay from '../PriceDisplay.jsx';
 import EgyptProductDetails from '../components/EgyptProductDetails.jsx';
+import AnimatedProductImage from '../components/AnimatedProductImage.jsx';
 import { ArrowRight, BookOpen, CheckCircle2, FlaskConical, MessageCircle, Search, ShieldCheck } from 'lucide-react';
 import { PRODUCTS as OLD_PRODUCTS } from './data/products';
 import { SUPPLEMENT_ENCYCLOPEDIA } from './data/supplementEncyclopediaData';
@@ -51,7 +52,7 @@ function extraProducts(lang) {
 function ProductTile({ product, lang, market }) {
   const w=words[lang];
   return <article className="legacy-product-card">
-    <a href={`/products/${product.id}`}><img src={product.image} alt={product.name} loading="lazy" /></a>
+    <a href={`/products/${product.id}`}><AnimatedProductImage id={product.id} src={product.image} alt={product.name} /></a>
     <div><h3><a href={`/products/${product.id}`}>{product.name}</a></h3><small>{product.spec}</small>{product.id==='citrulline'&&market==='EG'&&<strong className="serving-highlight">{lang==='ar'?'٥ جم للحصة':'5 g per serving'}</strong>}<p>{product.description}</p>
       {product.sales && <p className="legacy-sales">{product.sales} {lang==='ar'?'مبيعات':lang==='rw'?'byaguzwe':'sold'}</p>}
       {product.orderable ? <strong><PriceDisplay id={product.id} price={product.price} market={market} lang={lang}/></strong> : <span className="coming-soon-label">{lang==='ar'?'قريبًا في مصر':lang==='rw'?'Vuba muri Egiputa':'Coming soon in Egypt'}</span>}
@@ -94,7 +95,7 @@ export function ProductDetailPage({ lang,t,slug,market }) {
   const standard=manufacturingStandards[lang]||manufacturingStandards.en;
   const old=product.id==='creatine'?product.old:null;
   return frame(<><p className="legacy-breadcrumb"><a href="/products">{w.browse}</a> / {product.name}</p>
-    <div className="legacy-detail-grid product-detail-layout"><aside className="legacy-detail-photo"><img src={product.image} alt={product.name}/>{product.orderable?<div className="product-buy-box"><div className="legacy-price"><PriceDisplay id={product.id} price={product.price} market={market} lang={lang}/></div><a className="btn btn-gold product-order-cta" href={`/order?product=${product.id}${new URLSearchParams(window.location.search).get('ref')?.toUpperCase() === 'COACH01' ? '&ref=COACH01' : ''}#order-products`}>{w.orderProduct}<ArrowRight size={16}/></a></div>:<span className="coming-soon-label">{lang==='ar'?'قريبًا في مصر':lang==='rw'?'Vuba muri Egiputa':'Coming soon in Egypt'}</span>}</aside>
+    <div className="legacy-detail-grid product-detail-layout"><aside className="legacy-detail-photo"><AnimatedProductImage id={product.id} src={product.image} alt={product.name} loading="eager"/>{product.orderable?<div className="product-buy-box"><div className="legacy-price"><PriceDisplay id={product.id} price={product.price} market={market} lang={lang}/></div><a className="btn btn-gold product-order-cta" href={`/order?product=${product.id}${new URLSearchParams(window.location.search).get('ref')?.toUpperCase() === 'COACH01' ? '&ref=COACH01' : ''}#order-products`}>{w.orderProduct}<ArrowRight size={16}/></a></div>:<span className="coming-soon-label">{lang==='ar'?'قريبًا في مصر':lang==='rw'?'Vuba muri Egiputa':'Coming soon in Egypt'}</span>}</aside>
       <div className="legacy-detail-copy"><p className="section-kicker">MGREFOTS · {product.spec}</p><h1>{product.name}</h1>{product.id==='citrulline'&&market==='EG'&&<strong className="serving-highlight">{lang==='ar'?'٥ جم للحصة':'5 g per serving'}</strong>}
         {!isCreatine&&rating&&<div className="product-rating" aria-label={`${w.rating}: ${rating}`}><span aria-hidden="true">★★★★★</span><strong>{rating}</strong><small>{w.rating}</small></div>}
         {product.sales&&<p className="legacy-sales">{product.sales} {w.sold}</p>}

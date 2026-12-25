@@ -1,3 +1,4 @@
+import AnimatedProductImage from '../components/AnimatedProductImage.jsx';
 import React, { useEffect, useState } from 'react';
 import { Star } from 'lucide-react';
 import { creatineGuide } from './creatineGuide';
@@ -44,7 +45,7 @@ export function CreatineReviewPage({ productId, lang }) {
   const title = ar ? 'قيّم تجربتك مع الكرياتين' : rw ? 'Tanga igitekerezo cyawe kuri creatine' : 'Review your creatine';
   return <main className="container creatine-direct">
     <div className="creatine-direct-product creatine-panel">
-      <img src={small?'/products/creatine-150g.png':'/products/creatine.webp'} alt={name} width="240" height="240"/>
+      <AnimatedProductImage id={productId} src={small?'/products/creatine-150g.png':'/products/creatine.webp'} alt={name} width="240" height="240" loading="eager"/>
       <div>
         <p className="section-kicker">MGREFOTS · {name}</p>
         <h1>{title}</h1>
