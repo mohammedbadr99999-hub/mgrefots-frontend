@@ -23,3 +23,10 @@
   .card .photo.duo > img.unit-art{flex:0 0 58%}
   .card .photo.duo .qty-chip{font-size:10.5px;padding:5px 9px;bottom:8px}
 }
+/* Every StarVille card floats like the hero art: same keyframes, no new motion.
+   --hero-tilt must be set here because layout.css has no fallback for it. */
+.card .photo:not(.duo) > img[class*="product-art-starville-"]{--hero-tilt:-1.5deg;animation:beauty-product-float 6s ease-in-out infinite;will-change:transform}
+.card:nth-child(2n) .photo:not(.duo) > img[class*="product-art-starville-"]{animation-delay:-2s}
+.card:nth-child(3n) .photo:not(.duo) > img[class*="product-art-starville-"]{animation-delay:-4s}
+.card:nth-child(3n+1) .photo:not(.duo) > img[class*="product-art-starville-"]{animation-delay:-1s}
+@media (prefers-reduced-motion: reduce){.card .photo:not(.duo) > img[class*="product-art-starville-"]{animation:none}}
