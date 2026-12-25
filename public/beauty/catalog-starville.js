@@ -24,14 +24,14 @@ const starville = [
   ['starville-acne-prone-skin-gel-30g',"Acne-Prone Skin Gel","30 g",101.88,'Moisturizers','starville-acne-prone-skin-gel-30g.webp'],
   ['starville-acne-prone-skin-soap-90g',"Acne-Prone Skin Soap","90 g",55.62,'Cleansers','starville-acne-prone-skin-soap-90g.webp'],
   ['starville-whitening-care-soap-90g',"Whitening Care Soap","90 g",55.62,'Cleansers','starville-whitening-care-soap-90g.webp'],
-  ['starville-whitening-roll-on-fresh-breeze-60ml',"Whitening Roll-On Antiperspirant Fresh Breeze","60 ml",128.75,'Deodorants','starville-whitening-roll-on-fresh-breeze-60ml.webp'],
-  ['starville-whitening-roll-on-hair-reducer-60ml',"Whitening Roll-On Antiperspirant Hair Reducer","60 ml",143.75,'Deodorants','starville-whitening-roll-on-hair-reducer-60ml.webp'],
-  ['starville-whitening-roll-on-smooth-move-60ml',"Whitening Roll-On Antiperspirant Smooth Move","60 ml",144.38,'Deodorants','starville-whitening-roll-on-smooth-move-60ml.webp'],
-  ['starville-whitening-roll-on-light-pink-60ml',"Whitening Roll-On Antiperspirant Light Pink","60 ml",127.5,'Deodorants','starville-whitening-roll-on-light-pink-60ml.webp'],
-  ['starville-whitening-roll-on-red-berry-60ml',"Whitening Roll-On Antiperspirant Red Berry","60 ml",127.5,'Deodorants','starville-whitening-roll-on-red-berry-60ml.webp'],
+  ['starville-whitening-roll-on-fresh-breeze-60ml',"Whitening Roll-On Antiperspirant Fresh Breeze","60 ml",128.75,'Deodorants','starville-whitening-roll-on-fresh-breeze-60ml.webp','starville/starville-whitening-roll-on-fresh-breeze-60ml-pack.webp','1 PC · 60 ml'],
+  ['starville-whitening-roll-on-hair-reducer-60ml',"Whitening Roll-On Antiperspirant Hair Reducer","60 ml",143.75,'Deodorants','starville-whitening-roll-on-hair-reducer-60ml.webp','starville/starville-whitening-roll-on-hair-reducer-60ml-pack.webp','1 PC · 60 ml'],
+  ['starville-whitening-roll-on-smooth-move-60ml',"Whitening Roll-On Antiperspirant Smooth Move","60 ml",144.38,'Deodorants','starville-whitening-roll-on-smooth-move-60ml.webp','starville/starville-whitening-roll-on-smooth-move-60ml-pack.webp','1 PC · 60 ml'],
+  ['starville-whitening-roll-on-light-pink-60ml',"Whitening Roll-On Antiperspirant Light Pink","60 ml",127.5,'Deodorants','starville-whitening-roll-on-light-pink-60ml.webp','starville/starville-whitening-roll-on-light-pink-60ml-pack.webp','1 PC · 60 ml'],
+  ['starville-whitening-roll-on-red-berry-60ml',"Whitening Roll-On Antiperspirant Red Berry","60 ml",127.5,'Deodorants','starville-whitening-roll-on-red-berry-60ml.webp','starville/starville-whitening-roll-on-red-berry-60ml-pack.webp','1 PC · 60 ml'],
   ['starville-whitening-antiperspray-fresh-breeze-200ml',"Whitening Antiperspirant Spray Fresh Breeze","200 ml",155.0,'Deodorants','starville-whitening-antiperspray-fresh-breeze-200ml.webp'],
   ['starville-whitening-antiperspray-lavender-grace-200ml',"Whitening Antiperspirant Spray Lavender Grace","200 ml",155,'Deodorants','starville-whitening-antiperspray-lavender-grace-200ml.webp'],
   ['starville-whitening-antiperspray-light-pink-200ml',"Whitening Antiperspirant Spray Light Pink","200 ml",155.0,'Deodorants','starville-whitening-antiperspray-light-pink-200ml.webp'],
-].map(([id,name,size,price,category,image])=>({id,name:'StarVille '+name,brand:'StarVille',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/starville/'+image}));
+].map(([id,name,size,price,category,image,pack,qty])=>({id,name:'StarVille '+name,brand:'StarVille',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/starville/'+image,pack:pack?'/beauty/assets/'+pack:undefined,qty:qty||undefined}));
 
 export { starville };
