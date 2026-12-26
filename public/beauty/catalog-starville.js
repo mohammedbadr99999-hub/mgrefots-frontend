@@ -32,6 +32,9 @@ const starville = [
   ['starville-whitening-antiperspray-fresh-breeze-200ml',"Whitening Antiperspirant Spray Fresh Breeze","200 ml",155.0,'Deodorants','starville-whitening-antiperspray-fresh-breeze-200ml-studio.webp'],
   ['starville-whitening-antiperspray-lavender-grace-200ml',"Whitening Antiperspirant Spray Lavender Grace","200 ml",152.88,'Deodorants','starville-whitening-antiperspray-lavender-grace-200ml-studio.webp'],
   ['starville-whitening-antiperspray-light-pink-200ml',"Whitening Antiperspirant Spray Light Pink","200 ml",155.0,'Deodorants','starville-whitening-antiperspray-light-pink-200ml-studio.webp'],
+ ['starville-whitening-roll-on-coconut-2pcs',"Whitening Roll-On Antiperspirant Coconut Scent 2 Pcs (1+50%)","2 × 60 ml",225,'Deodorants','starville-whitening-roll-on-coconut-2pcs.webp',null,'2 PCS · 2 × 60 ml'],
+ ['starville-whitening-roll-on-oriental-2pcs',"Whitening Roll-On Antiperspirant Oriental Scent 2 Pcs (1+50%)","2 × 60 ml",225,'Deodorants','starville-whitening-roll-on-oriental-2pcs.webp',null,'2 PCS · 2 × 60 ml'],
+ ['starville-whitening-roll-on-lavender-2pcs',"Whitening Roll-On Antiperspirant Lavender Scent Pack of 2","2 × 60 ml",225,'Deodorants','starville-whitening-roll-on-lavender-2pcs.webp',null,'2 PCS · 2 × 60 ml'],
 ].map(([id,name,size,price,category,image,pack,qty])=>({id,name:'StarVille '+name,brand:'StarVille',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/starville/'+image,pack:pack?'/beauty/assets/'+pack:undefined,qty:qty||undefined}));
 
 export { starville };

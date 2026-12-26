@@ -11,7 +11,7 @@
   filter:drop-shadow(0 12px 9px #48283e18)}
 .card .photo.duo > img.unit-art{flex:0 0 56%;--hero-tilt:2deg;animation-delay:-.6s;
   filter:drop-shadow(0 14px 10px #48283e1f)}
-.card .photo.duo .qty-chip{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);z-index:3;
+.card .photo .qty-chip{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);z-index:3;
   direction:ltr;unicode-bidi:isolate;
   font:700 11.5px/1 Arial,sans-serif;letter-spacing:.6px;color:#48283e;white-space:nowrap;
   background:#f9f6f0;border:1px solid #a58a60;border-radius:20px;padding:6px 11px;
@@ -21,7 +21,7 @@
   .card .photo.duo{padding:16px 6px 30px}
   .card .photo.duo > img.pack-art{flex:0 0 38%}
   .card .photo.duo > img.unit-art{flex:0 0 58%}
-  .card .photo.duo .qty-chip{font-size:10.5px;padding:5px 9px;bottom:8px}
+  .card .photo .qty-chip{font-size:10.5px;padding:5px 9px;bottom:8px}
 }
 /* Every StarVille card floats like the hero art: same keyframes, no new motion.
    --hero-tilt must be set here because layout.css has no fallback for it. */
