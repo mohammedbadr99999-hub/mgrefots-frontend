@@ -64,3 +64,9 @@
   .detail-photo > img[src^="/beauty/assets/balea/"],
   .balea-floating-badge { animation: none; will-change: auto; }
 }
+/* The Ordinary cards float like the StarVille art: same keyframes, same cadence. */
+.card .photo:not(.duo) > img[class*="product-art-the-ordinary-"]{--hero-tilt:-1.5deg;animation:beauty-product-float 6s ease-in-out infinite;will-change:transform}
+.card:nth-child(2n) .photo:not(.duo) > img[class*="product-art-the-ordinary-"]{animation-delay:-2s}
+.card:nth-child(3n) .photo:not(.duo) > img[class*="product-art-the-ordinary-"]{animation-delay:-4s}
+.card:nth-child(3n+1) .photo:not(.duo) > img[class*="product-art-the-ordinary-"]{animation-delay:-1s}
+@media (prefers-reduced-motion: reduce){.card .photo:not(.duo) > img[class*="product-art-the-ordinary-"]{animation:none}}
