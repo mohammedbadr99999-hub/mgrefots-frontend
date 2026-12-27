@@ -2,12 +2,12 @@ import { beautyOfJoseon, vaseline, medicube } from './catalog-three-brands.js';
 import { drAltheaProducts } from './catalog-dr-althea-ibraq.js';
 import { capixyProducts } from './catalog-capixy.js';
 import { garnier } from './catalog-garnier.js';
-import { starville } from './catalog-starville.js?v=starville-studio-v2-20261226';
+import { starville } from './catalog-starville.js';
 import { dermaelle } from './catalog-dermaelle.js';
 import { shaan } from './catalog-shaan.js';
 import { dove } from './catalog-dove.js';
 import { dermactive } from './catalog-dermactive.js';
-import { laRochePosay } from './catalog-la-roche-posay.js?v=lrp-stock-20261225';
+import { laRochePosay } from './catalog-la-roche-posay.js';
 import { cerave } from './catalog-cerave.js';
 import { nuvera } from './catalog-nuvera.js';
 import { vichy } from './catalog-vichy.js';
@@ -35,8 +35,8 @@ import { marvis } from './catalog-marvis.js';
 import { karseell } from './catalog-karseell.js';
 import { fino } from './catalog-fino.js';
 import { olaplex } from './catalog-olaplex.js';
-import { hepta } from './catalog-hepta.js?v=hepta-details-20261220';
-import { balea } from './catalog-balea.js?v=cutout-20261226';
+import { hepta } from './catalog-hepta.js';
+import { balea } from './catalog-balea.js';
 
 // Price basis: Imported_Korean_All_Products.xlsx, newest explicit dated entry per exact size.
 // Retail is cost × 1.25 EGP. Private purchasing costs are not published.
