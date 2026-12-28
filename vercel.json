@@ -172,6 +172,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/perfumes/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/beauty/lattafa/:slug",
       "destination": "/beauty/index.html"
     },
