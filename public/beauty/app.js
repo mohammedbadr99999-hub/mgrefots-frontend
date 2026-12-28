@@ -108,7 +108,7 @@ if (showBundles) {
   return;
 }
 if (brand === 'All') {
-  document.title = 'Refots Beauty | ' + t('اختاري البراند الي يناسبك 😊❤️', 'Choose your brand 😊❤️');
+  document.title = 'Refots Beauty | ' + t('اختاري البراند اللي يناسبك 😊❤️', 'Choose your brand 😊❤️');
   $('#main').innerHTML = brandHero();
   return;
 }

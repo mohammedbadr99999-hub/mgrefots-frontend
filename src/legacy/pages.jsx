@@ -37,7 +37,7 @@ function frame(children) { return <div className="container legacy-content">{chi
 function currentProducts(t, market, lang) {
   const products=ids.map((id, i) => ({
     id, name:t.names[i], description:t.descriptions[i], spec:productSpec(id,market,t.specs[i],lang), price:pricesFor(market,t)[i], category:currentCategories[i],
-    image:productImage(id,market,lang), sales:t.sales?.[i],
+    image:productImage(id,market,lang),
     old: OLD_PRODUCTS.find(p => p.id === oldIds[i]), orderable:true,
   }));
   if (market==='EG'&&lang==='ar') { products[0].name='كرياتين مونوهيدرات — كيس 300 جم'; products.splice(1,0,{...{"id":"creatine-150g","name":"كرياتين مونوهيدرات — عبوة 150 جم","spec":"١٥٠ جم · ٣٠ حصة · ٥ جم","price":400,"image":"/products/creatine-150g.png","description":"كرياتين مونوهيدرات ميكروني Mesh 200، بنقاء 99.8% وفقًا للملصق، لدعم القوة والأداء الرياضي.","benefits":["يدعم الأداء خلال التمارين عالية الشدة.","يساعد على دعم القوة العضلية مع التدريب.","يوفر 30 حصة، كل حصة 5 جم."],"details":"عبوة 150 جم تحتوي على 30 حصة، كل حصة 5 جم من مسحوق كرياتين مونوهيدرات ميكروني."},category:'power',orderable:true}); }
@@ -55,7 +55,6 @@ function ProductTile({ product, lang, market }) {
   return <article className="legacy-product-card">
     <a href={`/products/${product.id}`}><AnimatedProductImage id={product.id} src={product.image} alt={product.name} /></a>
     <div><h3><a href={`/products/${product.id}`}>{product.name}</a></h3><small>{product.spec}</small>{product.id==='citrulline'&&market==='EG'&&<strong className="serving-highlight">{lang==='ar'?'٥ جم للحصة':'5 g per serving'}</strong>}<p>{product.description}</p>
-      {product.sales && <p className="legacy-sales">{product.sales} {lang==='ar'?'مبيعات':lang==='rw'?'byaguzwe':'sold'}</p>}
       {product.orderable ? <strong><PriceDisplay id={product.id} price={product.price} market={market} lang={lang}/></strong> : <span className="coming-soon-label">{lang==='ar'?'قريبًا في مصر':lang==='rw'?'Vuba muri Egiputa':'Coming soon in Egypt'}</span>}
     </div>
     <Action href={`/products/${product.id}`}>{w.details}</Action>
@@ -99,7 +98,6 @@ export function ProductDetailPage({ lang,t,slug,market }) {
     <div className="legacy-detail-grid product-detail-layout"><aside className="legacy-detail-photo"><AnimatedProductImage id={product.id} src={product.image} alt={product.name} loading="eager"/>{product.orderable?<div className="product-buy-box"><div className="legacy-price"><PriceDisplay id={product.id} price={product.price} market={market} lang={lang}/></div><a className="btn btn-gold product-order-cta" href={`/order?product=${product.id}${new URLSearchParams(window.location.search).get('ref')?.toUpperCase() === 'COACH01' ? '&ref=COACH01' : ''}#order-products`}>{w.orderProduct}<ArrowRight size={16}/></a></div>:<span className="coming-soon-label">{lang==='ar'?'قريبًا في مصر':lang==='rw'?'Vuba muri Egiputa':'Coming soon in Egypt'}</span>}</aside>
       <div className="legacy-detail-copy"><p className="section-kicker">MGREFOTS · {product.spec}</p><h1>{product.name}</h1>{product.id==='citrulline'&&market==='EG'&&<strong className="serving-highlight">{lang==='ar'?'٥ جم للحصة':'5 g per serving'}</strong>}
         {!isCreatine&&rating&&<div className="product-rating" aria-label={`${w.rating}: ${rating}`}><span aria-hidden="true">★★★★★</span><strong>{rating}</strong><small>{w.rating}</small></div>}
-        {product.sales&&<p className="legacy-sales">{product.sales} {w.sold}</p>}
         <p>{isCreatine ? (creatineGuide[lang]||creatineGuide.en).intro : education?.summary||product.description}</p>
         {isCreatine&&<CreatineJumps lang={lang}/>}
       </div></div>
@@ -210,11 +208,9 @@ export function ChatPage({lang}) {
   </>);
 }
 export function AboutPage({lang,t}) {
-  const w=words[lang],codes=['ISO 9001','ISO 22000','FSSC 22000','HALAL','EU Organic','USDA Organic'];
+  const w=words[lang];
   return frame(<><Heading title={t.aboutTitle} subtitle={t.aboutText}/><div className="legacy-info-grid">{t.badges.map(b=><div className="legacy-panel" key={b}><CheckCircle2 size={23}/><h2>{b}</h2></div>)}</div>
-    <section className="legacy-panel"><ShieldCheck size={26}/><h2>{lang==='ar'?'معايير الجودة المذكورة في موادنا القديمة':'Quality standards in earlier materials'}</h2>
-      <p>{lang==='ar'?'كانت النسخة القديمة تشرح هذه المعايير. يجب التحقق من الشهادة والجهة الحاصلة عليها ونطاق المنتجات قبل نسبتها إلى MGREFOTS.':'The earlier site explained these standards. Verify the certificate holder and product scope before attributing any certification to MGREFOTS.'}</p>
-      <div className="legacy-chips">{codes.map(code=><span key={code}>{code}</span>)}</div></section><div className="legacy-link-row"><Action href="/contact">{w.contact}</Action></div></>);
+    <div className="legacy-link-row"><Action href="/contact">{w.contact}</Action></div></>);
 }
 export function ContactPage({lang,t}) {
   const w=words[lang],[form,setForm]=useState({name:'',email:'',phone:'',message:''});
