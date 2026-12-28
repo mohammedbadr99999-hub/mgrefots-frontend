@@ -719,3 +719,13 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
 .made-egypt-seal { border: 0; background: transparent; box-shadow: none; overflow: visible; }
 .made-egypt-seal::after { content: none; }
 .made-egypt-seal-img { display: block; width: 100%; height: 100%; object-fit: contain; }
+/* Imported collection tile: country flags instead of the globe */
+.imported-mark.flags-mark { width: auto; height: 78px; display: flex; align-items: center; gap: 4px; border: 0; background: transparent; box-shadow: none; }
+.imported-mark.flags-mark img { width: 24px; height: 24px; border-radius: 50%; box-shadow: 0 3px 9px #236b7926; }
+/* Keep the description line under each collection tile readable */
+.market-tile > span:last-child { color: #4f4149; }
+@media (max-width: 650px) {
+  .imported-mark.flags-mark { height: 58px; gap: 3px; }
+  .imported-mark.flags-mark img { width: 20px; height: 20px; }
+  .market-tile > span:last-child { font-size: 11.5px; line-height: 1.45; }
+}
