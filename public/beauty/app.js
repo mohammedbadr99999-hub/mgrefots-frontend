@@ -3,10 +3,12 @@ const enhancements=document.createElement('script');enhancements.type='module';e
 const $=s=>document.querySelector(s), money=n=>new Intl.NumberFormat('en-EG',{maximumFractionDigits:2}).format(n)+' EGP';
 let en=localStorage.getItem('beauty-language')==='en', category='All',group='All',brand='All',query='',sort='featured',bag={};
 const groupOf=product=>product.brandGroup||'Imported';
+const PERFUMES='البرفانات';
+const PERFUME_SLUG='perfumes';
+const PERFUME_BRANDS=new Set(['Lattafa','Al Rehab','MATCH','IBRAQ','Rose Berry','Perfumes',PERFUMES]);
+for(const product of products){ if(PERFUME_BRANDS.has(product.brand)) product.brand=PERFUMES; }
 const brandNames = [...new Set(products.map(product => product.brand))];
-const PERFUMES='Perfumes';
-const PERFUME_BRANDS=new Set(['Lattafa','Al Rehab','MATCH','IBRAQ','Rose Berry']);
-const inPerfumes=p=>PERFUME_BRANDS.has(p.brand);
+const inPerfumes=p=>p.brand===PERFUMES;
 const groupNames=['Imported','Egyptian'];
 const staticPreview = location.pathname.endsWith('/beauty/index.html');
 const beautyBase = staticPreview ? '/beauty/index.html' : '/beauty';
@@ -27,7 +29,7 @@ function mountFloatingSeal(){
 const requestedGroup = urlParams.get('group');
 if (groupNames.includes(requestedGroup)) group = requestedGroup;
 const requestedBrand = urlParams.get('brand');
-if (requestedBrand === PERFUMES) { brand = PERFUMES; if(group==='All') group='Imported'; }
+if (requestedBrand && PERFUME_BRANDS.has(requestedBrand)) { brand = PERFUMES; if(group==='All') group='Imported'; }
 else if (products.some(product => product.brand === requestedBrand)) { brand = requestedBrand; if(group==='All') group=groupOf(products.find(p=>p.brand===requestedBrand)); }
 try{bag=JSON.parse(localStorage.getItem('beauty-cart')||'{}')}catch{}
 bag=Object.fromEntries(Object.entries(bag).filter(([id,q])=>products.some(p=>p.id===id)&&Number.isInteger(q)&&q>0&&q<=99));
@@ -77,7 +79,7 @@ function add(id){if(products.find(p=>p.id===id)?.available===false)return;bag[id
 function addBundle(bundleId){const bundle=bundles.find(item=>item.id===bundleId);if(!bundle)return;bundle.productIds.forEach(id=>{bag[id]=Math.min(99,(bag[id]||0)+1)});save();$('#toast').textContent=t('اتضاف الباكدج لحقيبتك','Bundle added to your bag');$('#toast').classList.add('show');setTimeout(()=>$('#toast').classList.remove('show'),1800)}
 const productUrl=p=>staticPreview
   ? beautyBase+'?product='+encodeURIComponent(p.id)
-  : `/beauty/${(p.brand||'ANUA').toLowerCase().replace(/[^a-z0-9]+/g,'-')}/${p.id}`;
+  : `/beauty/${inPerfumes(p)?PERFUME_SLUG:(p.brand||'ANUA').toLowerCase().replace(/[^a-z0-9]+/g,'-')}/${p.id}`;
 function brandHero() {
   const activeGroup = group !== 'All' ? group : (brand !== 'All' ? groupOf(products.find(p=>p.brand===brand)||{}) : null);
   const heroProducts = (activeGroup
@@ -89,7 +91,7 @@ function brandHero() {
     return `<section class="hero directory-hero market-directory"><div class="hero-copy"><span class="eyebrow" dir="ltr">REFOTS BEAUTY · ORIGINAL PRODUCTS</span><div class="original-products-wrap"><span class="original-products-badge" dir="ltr">✦ ORIGINAL PRODUCTS</span></div><h1>${t('اختاري نوع البراند أولًا.<br>وبعدها اختاري البراند والمنتج.', 'Choose your beauty collection.<br>Then choose a brand and product.')}<em dir="ltr">Beautifully, you.</em></h1><div class="brand-directory" id="brands"><h2>${t('اختاري القسم','Choose a collection')}</h2><div class="market-tiles"><a class="market-tile imported" href="${groupUrl("Imported")}"><span class="market-icon imported-mark" aria-hidden="true"><svg viewBox="0 0 48 48" role="img"><circle cx="24" cy="24" r="20"></circle><path d="M4 24h40M24 4c6 6 9 12.7 9 20s-3 14-9 20M24 4c-6 6-9 12.7-9 20s3 14 9 20M7.5 14h33M7.5 34h33"></path></svg></span><strong>${t("البراندات المستوردة","Imported Brands")}</strong><span>${t("منتجات العناية الكورية والعالمية","Korean and international beauty products")}</span></a><a class="market-tile egyptian" href="${groupUrl("Egyptian")}"><span class="market-icon made-egypt-seal" aria-label="بكل فخر صنع في مصر"><span class="egypt-flag"></span><span class="made-egypt-copy">بكل فخر<br><b>صنع في مصر</b></span></span><strong>${t("البراندات المصرية","Egyptian Brands")}</strong><span>${t("منتجات مصرية أصلية مختارة بعناية","Original Egyptian products, carefully selected")}</span></a><a class="market-tile perfumes" style="grid-column:1/-1;aspect-ratio:auto;min-height:150px;justify-content:center" href="${beautyBase}?group=Imported&brand=${encodeURIComponent(PERFUMES)}"><span class="market-icon" aria-hidden="true">✦</span><strong>${t("البرفانات","Perfumes")}</strong><span>${t("كل العطور والزيوت والبودرات في مكان واحد","All perfumes, oils and powders in one place")}</span></a></div></div><a class="offers-tile" href="${beautyBase}?bundles=1"><span class="offers-icon">%</span><strong>${t("صفحة العروض","Offers page")}</strong><span>${t("خصومات واضحة عند شراء الباكدج","Save more when you buy a bundle")}</span></a></div><div class="hero-art"><span class="bigtype" aria-hidden="true">${[..."Refots"].map(letter => `<span class="hero-letter">${letter}</span>`).join("")}</span><div class="hero-portraits">${portraits}</div><span class="art-caption" dir="ltr">YOUR EVERYDAY BEAUTY RITUAL</span></div></section>`;
   }
   const visibleBrands = [...new Set(products.filter(p=>groupOf(p)===activeGroup).map(p=>p.brand))];
-  if(activeGroup==='Imported' && !visibleBrands.includes(PERFUMES)) visibleBrands.unshift(PERFUMES);
+  if(activeGroup==='Imported'){ const perfumeAt=visibleBrands.indexOf(PERFUMES); if(perfumeAt>0) visibleBrands.splice(0,0,visibleBrands.splice(perfumeAt,1)[0]); }
   const collections = visibleBrands.map(name => { const items = name===PERFUMES ? products.filter(inPerfumes) : products.filter(product => product.brand === name && groupOf(product) === activeGroup); return { name, count: items.length, cover: items[0] }; });
   const tiles = collections.map(({name,count},index) => `<a class="brand-tile" href="${brandUrl(name)}"${brand===name?' aria-current="page"':''}><span class="brand-surface"><span class="brand-index" aria-hidden="true">0${index+1}</span><span class="brand-info"><strong${name===PERFUMES&&!en?'':' dir="ltr"'}>${name===PERFUMES?t('البرفانات','Perfumes'):name}</strong><span>${count} ${t('منتج','products')}</span></span><span class="brand-arrow" aria-hidden="true">↗</span></span></a>`).join('');
   const groupLabel = activeGroup === 'Egyptian' ? t('البراندات المصرية','Egyptian Brands') : t('البراندات المستوردة','Imported Brands');
