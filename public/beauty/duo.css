@@ -73,3 +73,19 @@
 
 /* Size labels distinguish the two Glycolic Toner bottles. */
 .ordinary-size{display:inline-block;vertical-align:middle;padding:2px 9px;border:1px solid #a62236;border-radius:5px;background:#a62236;color:#fff;font-size:.9em;font-weight:700;line-height:1.5;letter-spacing:.025em;white-space:nowrap}
+
+/* The ten brands added on 30 Dec float exactly like the StarVille and The Ordinary cards:
+   the same beauty-product-float keyframes from layout.css, 6s ease-in-out infinite,
+   the same --hero-tilt of -1.5deg and the same nth-child delays. Scoped to those brands'
+   own asset paths, so no other brand's cards change. */
+.card .photo:not(.duo) > img:is([src^="/beauty/assets/bubblzz/"],[src^="/beauty/assets/mood/"],[src^="/beauty/assets/hayah-laboratories/"],[src^="/beauty/assets/twist/"],[src^="/beauty/assets/see-lit/"],[src^="/beauty/assets/zak/"],[src^="/beauty/assets/africana/"],[src^="/beauty/assets/super-kids/"],[src^="/beauty/assets/fluffy/"],[src^="/beauty/assets/blankie/"]) {
+  --hero-tilt: -1.5deg;
+  animation: beauty-product-float 6s ease-in-out infinite;
+  will-change: transform;
+}
+.card:nth-child(2n) .photo:not(.duo) > img:is([src^="/beauty/assets/bubblzz/"],[src^="/beauty/assets/mood/"],[src^="/beauty/assets/hayah-laboratories/"],[src^="/beauty/assets/twist/"],[src^="/beauty/assets/see-lit/"],[src^="/beauty/assets/zak/"],[src^="/beauty/assets/africana/"],[src^="/beauty/assets/super-kids/"],[src^="/beauty/assets/fluffy/"],[src^="/beauty/assets/blankie/"]) { animation-delay: -2s; }
+.card:nth-child(3n) .photo:not(.duo) > img:is([src^="/beauty/assets/bubblzz/"],[src^="/beauty/assets/mood/"],[src^="/beauty/assets/hayah-laboratories/"],[src^="/beauty/assets/twist/"],[src^="/beauty/assets/see-lit/"],[src^="/beauty/assets/zak/"],[src^="/beauty/assets/africana/"],[src^="/beauty/assets/super-kids/"],[src^="/beauty/assets/fluffy/"],[src^="/beauty/assets/blankie/"]) { animation-delay: -4s; }
+.card:nth-child(3n+1) .photo:not(.duo) > img:is([src^="/beauty/assets/bubblzz/"],[src^="/beauty/assets/mood/"],[src^="/beauty/assets/hayah-laboratories/"],[src^="/beauty/assets/twist/"],[src^="/beauty/assets/see-lit/"],[src^="/beauty/assets/zak/"],[src^="/beauty/assets/africana/"],[src^="/beauty/assets/super-kids/"],[src^="/beauty/assets/fluffy/"],[src^="/beauty/assets/blankie/"]) { animation-delay: -1s; }
+@media (prefers-reduced-motion: reduce) {
+  .card .photo:not(.duo) > img:is([src^="/beauty/assets/bubblzz/"],[src^="/beauty/assets/mood/"],[src^="/beauty/assets/hayah-laboratories/"],[src^="/beauty/assets/twist/"],[src^="/beauty/assets/see-lit/"],[src^="/beauty/assets/zak/"],[src^="/beauty/assets/africana/"],[src^="/beauty/assets/super-kids/"],[src^="/beauty/assets/fluffy/"],[src^="/beauty/assets/blankie/"]) { animation: none; will-change: auto; }
+}
