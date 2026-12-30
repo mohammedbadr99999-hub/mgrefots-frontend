@@ -367,6 +367,10 @@
       "destination": "/beauty/index.html"
     },
     {
+      "source": "/beauty/twist-go/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
       "source": "/beauty/see-lit/:slug",
       "destination": "/beauty/index.html"
     },
