@@ -1,8 +1,8 @@
-// Hayah Laboratories — 12 products from the owner's Egyptian sheet (prices are the channel cost).
+// Hayah Laboratories — 13 products from the owner's Egyptian sheet (prices are the channel cost).
 // Site price = cost x 1.25: 194.5 -> 243.13, 175 -> 218.75, 108 -> 135, 193 -> 241.25, 165 -> 206.25,
-// 171 -> 213.75, 82 -> 102.5, 240 -> 300.
+// 171 -> 213.75, 82 -> 102.5, 240 -> 300, 173 -> 216.25 (Straline Rich Cleanser, from the channel post 2543).
 // The sheet lists 14 rows: two are the same intimate foam at different dates (the newer 175 is used),
-// and the Melatex Buy-1-Get-1 promo pack (190) is held until its two-piece packshot is sourced.
+// The Melatex Buy-1-Get-1 promo pack (190) is still held: the channel's only photo of it is a hand-held shop snapshot.
 // brandGroup is Egyptian. Images: official packshots from the brand's own store hayahlaboratories.com,
 // cut on transparency at 1000x1200, product ~84% of the height.
 // Categories use the site's own keys so the Arabic labels resolve on product pages.
@@ -18,6 +18,7 @@ const hayah = [
   ['hayah-sebaclar-micellar-water',"Sebaclar Purifying Micellar Water","200 ml",206.25,'Cleansers','hayah-sebaclar-micellar-water.webp'],
   ['hayah-straline-hand-cream',"Straline Hand Cream With Omega 3, 6 And 9","75 ml",213.75,'Body care','hayah-straline-hand-cream.webp'],
   ['hayah-straline-lip-balm',"Straline Moisturizing Lip Balm","5 ml",102.5,'Lip care','hayah-straline-lip-balm.webp'],
+  ['hayah-straline-rich-cleanser',"Straline Rich Cleanser","200 ml",216.25,'Cleansers','hayah-straline-rich-cleanser.webp'],
   ['hayah-urepar-body-cream',"Urepar Body Cream 10% Urea","200 ml",300,'Body care','hayah-urepar-body-cream.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Hayah '+name,brand:'Hayah Laboratories',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/hayah-laboratories/'+image}));
 
