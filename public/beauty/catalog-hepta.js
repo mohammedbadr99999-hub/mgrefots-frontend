@@ -4,7 +4,8 @@
 // (was 91.25, sheet 73). The other three still equal the workbook's cost x 1.25.
 // The Panthenol Plus Carbamide photo was replaced with a complete studio shot (reedyph 2000x2000); the old cut
 // clipped the tube's base. New file: hepta-panthenol-plus-carbamide-cream-50g-v2.webp.
-// 31 Dec: Panthenol Pink set to 120 by the owner (was 106.25, sheet 85). Pink and Carbamide Twenty had a small
+// 31 Dec: the owner set three prices directly: Panthenol Pink 120 (was 106.25, sheet 85), Carbamide Twenty 100
+// (was 90, sheet 72) and, in the earlier deploy, Carbamide 10% 80 and Panthenol Max 100. Pink and Carbamide Twenty had a small
 // floating carton shot. Pink now uses the brand's box+tube photo (noon 1500x2045); Twenty uses the brand's studio
 // tube shot (ehepta 4252x4252) because its box+tube file is only 1080 px and cannot fill the frame without upscaling.
 // Both are native pixels, no upscale.
@@ -14,7 +15,7 @@ const hepta = [
   ['hepta-carbamide-10-urea-cream-50g',"Carbamide 10% Urea Cream","50 g",80,'Moisturizers','hepta-carbamide-10-urea-cream-50g.webp'],
   ['hepta-panthenol-max-cream-50g',"Panthenol Max Cream","50 g",100,'Moisturizers','hepta-panthenol-max-cream-50g.webp'],
   ['hepta-panthenol-plus-carbamide-cream-50g',"Panthenol Plus Carbamide 2-in-1 Cream","50 g",90,'Moisturizers','hepta-panthenol-plus-carbamide-cream-50g-v2.webp'],
-  ['hepta-carbamide-twenty-20-urea-cream-50g',"Carbamide Twenty 20% Urea Cream","50 g",90,'Moisturizers','hepta-carbamide-twenty-20-urea-cream-50g-v3.webp'],
+  ['hepta-carbamide-twenty-20-urea-cream-50g',"Carbamide Twenty 20% Urea Cream","50 g",100,'Moisturizers','hepta-carbamide-twenty-20-urea-cream-50g-v3.webp'],
   ['hepta-panthenol-pink-cream-50g',"Panthenol Pink Cream","50 g",120,'Moisturizers','hepta-panthenol-pink-cream-50g-v2.webp'],
 ].map(([id,name,size,price,category,image])=>({id,name:'Hepta '+name,brand:'Hepta',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/hepta/'+image}));
 
