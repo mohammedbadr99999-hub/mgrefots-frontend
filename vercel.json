@@ -342,6 +342,10 @@
     {
       "source": "/beauty/hepta/:slug",
       "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/sanosan/:slug",
+      "destination": "/beauty/index.html"
     }
   ],
   "functions": {
