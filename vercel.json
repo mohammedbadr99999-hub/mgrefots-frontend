@@ -22,7 +22,10 @@
     }
   ],
   "rewrites": [
-    { "source": "/beauty/balea/:slug", "destination": "/beauty/index.html" },
+    {
+      "source": "/beauty/balea/:slug",
+      "destination": "/beauty/index.html"
+    },
     {
       "source": "/creatine-review",
       "destination": "/index.html"
@@ -345,6 +348,50 @@
     },
     {
       "source": "/beauty/sanosan/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/bubblzz/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/mood/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/hayah-laboratories/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/twist/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/see-lit/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/kiara/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/africana/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/super-kids/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/zak/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/fluffy/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/blankie/:slug",
       "destination": "/beauty/index.html"
     }
   ],
