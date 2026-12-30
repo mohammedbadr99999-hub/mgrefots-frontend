@@ -12,8 +12,8 @@ const superKids = [
   ['sk-curly-spray-250',"Curly Refreshing Spray Booster & Energizer","250 ml",106.25,'Hair care','sk-curly-spray-250.webp'],
   ['sk-curly-shampoo-300',"Curly Shampoo Hydrating & Moisturizing","300 ml",160,'Hair care','sk-curly-shampoo-300.webp'],
   ['sk-hair-cream-200',"Hair Cream Easy Styling","200 ml",126.25,'Hair care','sk-hair-cream-200.webp'],
-  ['sk-shampoo-green-apple-300',"Kids Shampoo Green Apple","300 ml",135,'Hair care','sk-shampoo-green-apple-300.webp'],
-  ['sk-shampoo-strawberry-300',"Kids Shampoo Strawberry Milkshake","300 ml",130,'Hair care','sk-shampoo-strawberry-300.webp'],
+  ['sk-shampoo-green-apple-300',"Shampoo Green Apple","300 ml",135,'Hair care','sk-shampoo-green-apple-300.webp'],
+  ['sk-shampoo-strawberry-300',"Shampoo Strawberry Milkshake","300 ml",130,'Hair care','sk-shampoo-strawberry-300.webp'],
   ['sk-leave-in-250',"Leave-In Conditioner Curls Activator","250 ml",146.88,'Hair care','sk-leave-in-250.webp'],
   ['sk-lip-balm-strawberry',"Lip Balm Strawberry","10 g",75,'Lip care','sk-lip-balm-strawberry-v2.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Super Kids '+name,brand:'Super Kids',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/super-kids/'+image}));
