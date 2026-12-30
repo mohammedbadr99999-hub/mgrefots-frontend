@@ -15,7 +15,7 @@ const superKids = [
   ['sk-shampoo-green-apple-300',"Kids Shampoo Green Apple","300 ml",135,'Hair care','sk-shampoo-green-apple-300.webp'],
   ['sk-shampoo-strawberry-300',"Kids Shampoo Strawberry Milkshake","300 ml",130,'Hair care','sk-shampoo-strawberry-300.webp'],
   ['sk-leave-in-250',"Leave-In Conditioner Curls Activator","250 ml",146.88,'Hair care','sk-leave-in-250.webp'],
-  ['sk-lip-balm-strawberry',"Lip Balm Strawberry","10 g",75,'Lip care','sk-lip-balm-strawberry.webp']
+  ['sk-lip-balm-strawberry',"Lip Balm Strawberry","10 g",75,'Lip care','sk-lip-balm-strawberry-v2.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Super Kids '+name,brand:'Super Kids',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/super-kids/'+image}));
 
 export { superKids };
