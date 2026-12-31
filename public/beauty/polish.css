@@ -749,3 +749,90 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
 @media (prefers-reduced-motion: reduce) {
   .flags-mark img, .made-egypt-seal-img, .perfume-strip img { animation: none; }
 }
+
+/* Bundle card readability pass, 31 Dec 2026.
+   Packs render larger and sit centred as one group; the small lines are bigger and bold. */
+.bundle-product-card .bundle-entry-art {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-template-columns: none;
+  align-items: stretch;
+  justify-items: center;
+  gap: 4px;
+  min-height: 255px;
+  height: 255px;
+  padding: 14px 12px 8px;
+  overflow: hidden;
+}
+.bundle-product-card .bundle-entry-art img {
+  width: 100% !important;
+  height: 233px !important;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transform: none !important;
+}
+.bundle-product-card .bundle-entry-art img.product-art-capixy-anti-dandruff-conditioner,
+.bundle-product-card .bundle-entry-art img.product-art-capixy-hair-hydrating-conditioner,
+.bundle-product-card .bundle-entry-art img.product-art-capixy-hair-loss-treatment-cream,
+.bundle-product-card .bundle-entry-art img.product-art-capixy-anti-hair-loss-vials,
+.bundle-product-card .bundle-entry-art img.product-art-capixy-hair-mask,
+.bundle-product-card .bundle-entry-art img.product-art-capixy-advance-repair-leave-in-mask {
+  transform: scale(1.06) !important;
+}
+.bundle-product-card .bundle-brand-label { font-size: 14px; font-weight: 600; }
+.bundle-product-card .bundle-product-list {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.65;
+  gap: 5px;
+  padding-inline-start: 22px;
+}
+.bundle-product-card .bundle-original { font-size: 15px; font-weight: 700; }
+.bundle-product-card .bundle-limited { font-size: 14px; }
+@media (max-width: 650px) {
+  .bundle-product-card .bundle-entry-art { min-height: 205px; height: 205px; padding: 10px 8px 6px; }
+  .bundle-product-card .bundle-entry-art img { height: 189px !important; }
+  .bundle-product-card .bundle-product-list { font-size: 13.5px; }
+  .bundle-product-card .bundle-original { font-size: 14px; }
+}
+
+/* Offers page bundle cards: same treatment so every bundle card matches. */
+.bundle-card .bundle-images {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-template-columns: none;
+  align-items: stretch;
+  gap: 6px;
+  min-height: 200px;
+  height: 200px;
+  padding: 10px;
+  overflow: hidden;
+}
+.bundle-card .bundle-images img {
+  width: 100% !important;
+  height: 180px !important;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transform: none !important;
+}
+.capixy-bundle-card .bundle-images img.product-art-capixy-anti-dandruff-conditioner,
+.capixy-bundle-card .bundle-images img.product-art-capixy-hair-hydrating-conditioner,
+.capixy-bundle-card .bundle-images img.product-art-capixy-anti-hair-loss-vials,
+.capixy-bundle-card .bundle-images img.product-art-capixy-hair-mask,
+.capixy-bundle-card .bundle-images img.product-art-capixy-advance-repair-leave-in-mask {
+  transform: scale(1.06) !important;
+}
+.bundle-card ul { font-size: 15px; font-weight: 700; line-height: 1.6; }
+.bundle-card .bundle-original { font-size: 15px; font-weight: 700; }
+@media (max-width: 650px) {
+  .bundle-card .bundle-images { min-height: 170px; height: 170px; padding: 8px; }
+  .bundle-card .bundle-images img { height: 154px !important; }
+  .bundle-card ul { font-size: 13.5px; }
+  .bundle-card .bundle-original { font-size: 14px; }
+}
