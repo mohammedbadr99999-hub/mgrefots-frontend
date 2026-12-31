@@ -1,5 +1,7 @@
-// Blankie — 5 products. Official packshots, cut on transparency.
+// Blankie — 6 products. Official packshots, cut on transparency.
 // Site price = cost x 1.25: 68 -> 85, 48 -> 60, 37 -> 46.25, 68 -> 85, 76 -> 95.
+// 31 Dec: the 150 ml Daily Moisturizer is added (75 = 60 x 1.25 from the 7 Nov sheet row) from a clean studio
+//   shot found at nanoverastore.com; the earlier pass only had the brand's small gradient photo.
 // Held back, not guessed: the Roll-On Sunscreen (sheet says 50 ml at 60, the brand store and the retailer
 // both list 30 ml), the Diaper Rash Cream (no size anywhere on the sheet or the pack front; one retailer
 // says 75 ml, not enough to commit), the Cotton Candy Roll-On Deodorant 30 ml (only photo is the brand's
@@ -9,6 +11,7 @@ const blankie = [
   ['bl-3in1-200',"3-in-1 Shampoo, Conditioner & Body Wash","200 ml",85,'Hair care','bl-3in1-200.webp'],
   ['bl-baby-oil-100',"Baby Oil Body & Hair","100 ml",60,'Body care','bl-baby-oil-100.webp'],
   ['bl-daily-moisturizer-40',"Daily Moisturizer Face & Body","40 ml",46.25,'Body care','bl-daily-moisturizer-40.webp'],
+  ['bl-daily-moisturizer-150',"Daily Moisturizer Face & Body","150 ml",75,'Body care','bl-daily-moisturizer-150.webp'],
   ['bl-hair-cream-120',"Kids Hair Cream Anti-Frizz","120 ml",85,'Hair care','bl-hair-cream-120.webp'],
   ['bl-sunscreen-120',"Kids Moisturizing Sunscreen SPF 50+","120 ml",95,'Sun care','bl-sunscreen-120.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Blankie '+name,brand:'Blankie',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/blankie/'+image}));

@@ -25,7 +25,7 @@ import { zak } from './catalog-zak.js';
 import { africana } from './catalog-africana.js?v=africana-20261231b';
 import { superKids } from './catalog-super-kids.js';
 import { fluffy } from './catalog-fluffy.js';
-import { blankie } from './catalog-blankie.js';
+import { blankie } from './catalog-blankie.js?v=blankie-20261231';
 import { vacation } from './catalog-vacation.js';
 import { skinova } from './catalog-skinova.js';
 import { numbuzin } from './catalog-numbuzin.js';
