@@ -22,7 +22,7 @@ import { hayah } from './catalog-hayah.js';
 import { twist } from './catalog-twist.js';
 import { seelit } from './catalog-seelit.js';
 import { zak } from './catalog-zak.js';
-import { africana } from './catalog-africana.js?v=africana-20261231';
+import { africana } from './catalog-africana.js?v=africana-20261231b';
 import { superKids } from './catalog-super-kids.js';
 import { fluffy } from './catalog-fluffy.js';
 import { blankie } from './catalog-blankie.js';
