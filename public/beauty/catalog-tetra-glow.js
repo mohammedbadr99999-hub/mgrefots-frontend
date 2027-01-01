@@ -10,6 +10,6 @@ const tetraGlow = [
   ['tetra-glow-sensitive-zone-cream-50g',"Sensitive Zone Whitening Cream","50 g",256.25,'Moisturizers','tetra-glow-sensitive-zone-cream-50g.webp'],
   ['tetra-glow-sensitive-zone-foam-200ml',"Sensitive Zone Depigmenting & Whitening Foam Cleanser","200 ml",190,'Cleansers','tetra-glow-sensitive-zone-foam-200ml.webp'],
   ['tetra-glow-sunscreen-gel-spf50-50g',"Sunscreen Gel Tranexamic Acid SPF 50+","50 g",368.75,'Sun care','tetra-glow-sunscreen-gel-spf50-50g.webp']
-].map(([id,name,size,price,category,image])=>({id,name:'Tetra Glow '+name,brand:'Tetra Glow',brandGroup:'Local',size,price,category,image:'/beauty/assets/tetra-glow/'+image}));
+].map(([id,name,size,price,category,image])=>({id,name:'Tetra Glow '+name,brand:'Tetra Glow',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/tetra-glow/'+image}));
 
 export { tetraGlow };
