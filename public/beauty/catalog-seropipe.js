@@ -10,6 +10,6 @@ const seropipe = [
   ['seropipe-hair-mask-225g',"Hair Mask","225 g",275,'Hair care','seropipe-hair-mask-225g.webp'],
   ['seropipe-hair-spray-200ml',"Hair Spray","200 ml",276.25,'Hair care','seropipe-hair-spray-200ml.webp'],
   ['seropipe-leave-in-conditioner-spf30-200ml',"Leave-In Conditioner SPF 30+","200 ml",292.56,'Sun care','seropipe-leave-in-conditioner-spf30-200ml.webp']
-].map(([id,name,size,price,category,image])=>({id,name:'Seropipe '+name,brand:'Seropipe',brandGroup:'Local',size,price,category,image:'/beauty/assets/seropipe/'+image}));
+].map(([id,name,size,price,category,image])=>({id,name:'Seropipe '+name,brand:'Seropipe',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/seropipe/'+image}));
 
 export { seropipe };

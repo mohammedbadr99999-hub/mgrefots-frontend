@@ -11,6 +11,6 @@ const batna = [
   ['batna-fortify-shampoo-250ml',"Fortify Shampoo","250 ml",393.75,'Hair care','batna-fortify-shampoo-250ml.webp'],
   ['batna-glowify-facial-wash-150ml',"Glowify Facial Wash","150 ml",518.75,'Cleansers','batna-glowify-facial-wash-150ml.webp'],
   ['batna-scalp-fix-shampoo-150ml',"Scalp Fix Anti-Dandruff Shampoo","150 ml",331.25,'Hair care','batna-scalp-fix-shampoo-150ml.webp']
-].map(([id,name,size,price,category,image])=>({id,name:'BATNA '+name,brand:'BATNA',brandGroup:'Local',size,price,category,image:'/beauty/assets/batna/'+image}));
+].map(([id,name,size,price,category,image])=>({id,name:'BATNA '+name,brand:'BATNA',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/batna/'+image}));
 
 export { batna };
