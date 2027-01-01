@@ -1,4 +1,4 @@
-import {products} from './catalog.js?v=skinside-20270101';
+import {products} from './catalog.js?v=strongville-20270101';
 const enhancements=document.createElement('script');enhancements.type='module';enhancements.src='/beauty/enhancements.js?v=eva-20261129b';document.head.append(enhancements);
 const mobileFix=document.createElement('style');mobileFix.textContent='@media(max-width:650px){.floating-company-seal{display:none!important}.brand-menu>div{left:auto!important;right:0!important;min-width:180px!important;max-width:calc(100vw - 28px)!important}.brand-menu>div{max-height:62vh;overflow:auto}}';document.body.append(mobileFix);
 const $=s=>document.querySelector(s), money=n=>new Intl.NumberFormat('en-EG',{maximumFractionDigits:2}).format(n)+' EGP';
