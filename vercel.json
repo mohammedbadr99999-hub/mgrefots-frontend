@@ -397,6 +397,158 @@
     {
       "source": "/beauty/blankie/:slug",
       "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/acm/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/alejon/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/alice/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/assaf/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/batna/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/bg/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/bio-soft/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/care-more/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/cool/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/daky/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/dear-hydration/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/derma-ten/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/disaar/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/divol/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/drakon/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/enchanteur/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/femfresh/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/happiness/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/infinity/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/kolagra/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/leaves/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/leylak/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/l-or-al-professionnel/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/malinda/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/mary-may/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/mavala/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/moist-1/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/nano-treat/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/natavis/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/nuto-shell/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/schick/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/seropipe/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/skinside/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/strongville/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/telofill/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/tetra-glow/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/tetra-hydro/:slug",
+      "destination": "/beauty/index.html"
+    },
+    {
+      "source": "/beauty/zero-frizz/:slug",
+      "destination": "/beauty/index.html"
     }
   ],
   "functions": {
