@@ -532,7 +532,7 @@ export const medicube = [
     "name": "Medicube PDRN Lip Sleeping Mask – 10g",
     "brand": "Medicube",
     "size": "10 g",
-    "price": 705,
+    "price": 725,
     "category": "Lip care",
     "image": "/beauty/assets/medicube/pdrn-lip-sleeping-mask-10g.png"
   },
@@ -622,7 +622,7 @@ export const medicube = [
     "name": "Medicube Zero Pore Blackhead Mud Mask 100g",
     "brand": "Medicube",
     "size": "100 g",
-    "price": 942.5,
+    "price": 975,
     "category": "Masks",
     "image": "/beauty/assets/medicube/zero-pore-blackhead-mud-mask-100g.png"
   },

@@ -6,7 +6,7 @@ const numbuzin = [
   ['numbuzin-no5-glutathione-vitamin-tone-up-sun-serum-30ml',"No.5 Glutathione Vitamin Tone-up Sun Serum","30 ml",1005,'Sun care','numbuzin-no5-glutathione-vitamin-tone-up-sun-serum-30ml.png'],
   ['numbuzin-no5-glutathione-vitamin-concentrated-serum-30ml',"No.5+ Glutathione Vitamin Concentrated Serum","30 ml",1067.5,'Serums','numbuzin-no5-glutathione-vitamin-concentrated-serum-30ml.png'],
   ['numbuzin-no5-vitamin-glutathione-dark-spot-laser-cream-50ml',"No.5+ Vitamin Glutathione Dark Spot Laser Cream","50 ml",1005,'Moisturizers','numbuzin-no5-vitamin-glutathione-dark-spot-laser-cream-50ml.png'],
-  ['numbuzin-no9-nad-bio-lifting-sil-essence-50ml',"No.9 NAD+ BIO Lifting-sil Essence","50 ml",1067.5,'Serums','numbuzin-no9-nad-bio-lifting-sil-essence-50ml.png'],
+  ['numbuzin-no9-nad-bio-lifting-sil-essence-50ml',"No.9 NAD+ BIO Lifting-sil Essence","50 ml",1125,'Serums','numbuzin-no9-nad-bio-lifting-sil-essence-50ml.png'],
   ['numbuzin-no9-nad-peptides-dewy-sun-essence-spf50-50ml',"No.9 NAD+ Peptides Dewy Sun Essence SPF50+ PA++++","50 ml",817.5,'Sun care','numbuzin-no9-nad-peptides-dewy-sun-essence-spf50-50ml.png'],
   ['numbuzin-no9-nmn-collagen-under-eye-patches-5-pairs',"No.9 NMN Collagen Under Eye Patches","5 pairs",880,'Eye care','numbuzin-no9-nmn-collagen-under-eye-patches-5-pairs.png'],
   ['numbuzin-no9-nad-pdrn-glow-boosting-toner-150ml',"No.9+ NAD+ PDRN Glow Boosting Toner","150 ml",1030,'Toners','numbuzin-no9-nad-pdrn-glow-boosting-toner-150ml.png'],

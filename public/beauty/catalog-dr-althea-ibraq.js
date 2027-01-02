@@ -32,7 +32,7 @@ export const drAltheaProducts = [
     "name": "Dr. Althea Aqua Marine Deep Serum 70%",
     "brand": "Dr. Althea",
     "size": "30 ml",
-    "price": 942.5,
+    "price": 1000,
     "category": "Serums",
     "image": "/beauty/assets/dr-althea/aqua-marine-deep-serum-70-30ml.png"
   },
