@@ -6,14 +6,14 @@ const lattafa = [
   ['lattafa-ameerat-al-arab-eau-de-parfum-100ml',"Ameerat Al Arab Eau de Parfum","100 ml",1317.5,'Fragrance','lattafa-ameerat-al-arab-eau-de-parfum-100ml.png'],
   ['lattafa-ameerat-al-arab-prive-rose-eau-de-parfum-100ml',"Ameerat Al Arab Prive Rose Eau de Parfum","100 ml",1292.5,'Fragrance','lattafa-ameerat-al-arab-prive-rose-eau-de-parfum-100ml.png'],
   ['lattafa-angham-eau-de-parfum-100ml',"Angham Eau de Parfum","100 ml",1567.5,'Fragrance','lattafa-angham-eau-de-parfum-100ml.png'],
-  ['lattafa-asad-eau-de-parfum-100ml',"Asad Eau de Parfum","100 ml",1437.5,'Fragrance','lattafa-asad-eau-de-parfum-100ml.png'],
-  ['lattafa-asad-bourbon-eau-de-parfum-100ml',"Asad Bourbon Eau de Parfum","100 ml",1437.5,'Fragrance','lattafa-asad-bourbon-eau-de-parfum-100ml.png'],
-  ['lattafa-asad-elixir-eau-de-parfum-100ml',"Asad Elixir Eau de Parfum","100 ml",1437.5,'Fragrance','lattafa-asad-elixir-eau-de-parfum-100ml.png'],
-  ['lattafa-asad-zanzibar-eau-de-parfum-100ml',"Asad Zanzibar Eau de Parfum","100 ml",1437.5,'Fragrance','lattafa-asad-zanzibar-eau-de-parfum-100ml.png'],
+  ['lattafa-asad-eau-de-parfum-100ml',"Asad Eau de Parfum","100 ml",1105,'Fragrance','lattafa-asad-eau-de-parfum-100ml.png'],
+  ['lattafa-asad-bourbon-eau-de-parfum-100ml',"Asad Bourbon Eau de Parfum","100 ml",1105,'Fragrance','lattafa-asad-bourbon-eau-de-parfum-100ml.png'],
+  ['lattafa-asad-elixir-eau-de-parfum-100ml',"Asad Elixir Eau de Parfum","100 ml",1105,'Fragrance','lattafa-asad-elixir-eau-de-parfum-100ml.png'],
+  ['lattafa-asad-zanzibar-eau-de-parfum-100ml',"Asad Zanzibar Eau de Parfum","100 ml",1105,'Fragrance','lattafa-asad-zanzibar-eau-de-parfum-100ml.png'],
   ['lattafa-khamrah-eau-de-parfum-100ml',"Khamrah Eau de Parfum","100 ml",1505,'Fragrance','lattafa-khamrah-eau-de-parfum-100ml.png'],
   ['lattafa-khamrah-qahwa-eau-de-parfum-100ml',"Khamrah Qahwa Eau de Parfum","100 ml",1505,'Fragrance','lattafa-khamrah-qahwa-eau-de-parfum-100ml.png'],
   ['lattafa-mohra-silky-rose-eau-de-parfum-100ml',"Mohra Silky Rose Eau de Parfum","100 ml",1005,'Fragrance','lattafa-mohra-silky-rose-eau-de-parfum-100ml.png'],
-  ['lattafa-yara-eau-de-parfum-100ml',"Yara Eau de Parfum","100 ml",1625,'Fragrance','lattafa-yara-eau-de-parfum-100ml.png'],
+  ['lattafa-yara-eau-de-parfum-100ml',"Yara Eau de Parfum","100 ml",1105,'Fragrance','lattafa-yara-eau-de-parfum-100ml.png'],
 ].map(([id,name,size,price,category,image])=>({id,name:'Lattafa '+name,brand:'Lattafa',brandGroup:'Imported',size,price,category,image:'/beauty/assets/lattafa/'+image}));
 
 export { lattafa };
