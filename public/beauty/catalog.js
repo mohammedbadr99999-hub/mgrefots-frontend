@@ -86,7 +86,7 @@ import { karseell } from './catalog-karseell.js';
 import { fino } from './catalog-fino.js';
 import { olaplex } from './catalog-olaplex.js';
 import { hepta } from './catalog-hepta.js';
-import { balea } from './catalog-balea.js';
+import { balea } from './catalog-balea.js?v=balea-20270102';
 import { perfumes } from './catalog-perfumes.js';
 
 // Price basis: Imported_Korean_All_Products.xlsx, newest explicit dated entry per exact size.

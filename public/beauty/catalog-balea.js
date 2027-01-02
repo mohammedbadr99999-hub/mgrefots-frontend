@@ -24,6 +24,8 @@ const balea = [
   ["balea-deospray-sweet-sunshine","Deospray Sweet Sunshine","200 ml",292.5,"Deodorants"],
   ["balea-fusscreme-totes-meer","Fußcreme Totes Meer","100 ml",517.5,"Body care"],
   ["balea-fusssockenmaske-urea-1-paar","Fußsockenmaske Urea","1 pair (2 pieces)",311.25,"Masks"],
+  ["balea-rasierschaum-pure-cotton-150ml","Rasierschaum Pure Cotton","150 ml",250,"Body care"],
+  ["balea-serum-feuchtigkeit-aqua-30ml","Serum Feuchtigkeit Aqua","30 ml",525,"Serums"],
 ].map(([id,name,size,price,category])=>({id,name:'Balea '+name,brand:'Balea',brandGroup:'Imported',size,price,category,image:'/beauty/assets/balea/'+id+'.webp?v=cutout-20261226'}));
 
 export { balea };
