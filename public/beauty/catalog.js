@@ -1,7 +1,7 @@
 import { beautyOfJoseon, vaseline, medicube } from './catalog-three-brands.js?v=vaseline2-20270102';
 import { drAltheaProducts } from './catalog-dr-althea-ibraq.js?v=dralthea-20270102';
 import { capixyProducts } from './catalog-capixy.js';
-import { garnier } from './catalog-garnier.js';
+import { garnier } from './catalog-garnier.js?v=garnier-20270102';
 import { starville } from './catalog-starville.js';
 import { dermaelle } from './catalog-dermaelle.js';
 import { shaan } from './catalog-shaan.js';
@@ -49,7 +49,7 @@ import { enchanteur } from './catalog-enchanteur.js?v=enchanteur-20270101';
 import { natavis } from './catalog-natavis.js?v=natavis-20270101';
 import { telofill } from './catalog-telofill.js?v=telofill-20270101';
 import { cool } from './catalog-cool.js?v=cool-20270101';
-import { maryMay } from './catalog-mary-may.js?v=mary-may2-20270102';
+import { maryMay } from './catalog-mary-may.js?v=mary-may3-20270102';
 import { batna } from './catalog-batna.js?v=brandgroup-20270101';
 import { infinity } from './catalog-infinity.js?v=brandgroup-20270101';
 import { seropipe } from './catalog-seropipe.js?v=brandgroup-20270101';

@@ -9,7 +9,8 @@
 // Category: sheet عناية بالعين -> Eye care. Image: retailer pack shot of the 12 g tube (xoxo-eg), cut and composed.
 const maryMay = [
   ['mary-may-eye-cream-12g',"Tranexamic Acid + Glutathione Eye Cream","12 g",198.75,'Eye care','mary-may-eye-cream-12g.webp'],
-  ['mary-may-spicule-collagen-pdrn-1000-50ml',"Spicule Collagen PDRN Cream 1000 Shot","50 ml",750,'Moisturizers','mm-spicule-collagen-pdrn-1000-50ml.webp']
+  ['mary-may-spicule-collagen-pdrn-1000-50ml',"Spicule Collagen PDRN Cream 1000 Shot","50 ml",750,'Moisturizers','mm-spicule-collagen-pdrn-1000-50ml.webp'],
+  ['mary-may-glutathione-eye-cream-special-set',"Glutathione Eye Cream Special Set","30 g + 12 g x2",837.5,'Eye care','mary-may-glutathione-eye-cream-special-set.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Mary & May '+name,brand:'Mary & May',brandGroup:'Imported',size,price,category,image:'/beauty/assets/mary-may/'+image}));
 
 export { maryMay };
