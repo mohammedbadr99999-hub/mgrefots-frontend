@@ -7,7 +7,7 @@ import { dermaelle } from './catalog-dermaelle.js';
 import { shaan } from './catalog-shaan.js';
 import { dove } from './catalog-dove.js?v=doveimg-20270102';
 import { dermactive } from './catalog-dermactive.js';
-import { laRochePosay } from './catalog-la-roche-posay.js?v=lrp2-20270102';
+import { laRochePosay } from './catalog-la-roche-posay.js?v=lrp3-20270102';
 import { cerave } from './catalog-cerave.js?v=cerave-20270102';
 import { nuvera } from './catalog-nuvera.js';
 import { vichy } from './catalog-vichy.js';
