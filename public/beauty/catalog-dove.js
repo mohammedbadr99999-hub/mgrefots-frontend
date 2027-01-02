@@ -52,7 +52,7 @@ const dove = [
   ['dove-sensitive-skin-nourishing-body-wash-550ml',"Sensitive Skin Nourishing Body Wash","550 ml",392.5,'Body care','Imported','dove-sensitive-skin-nourishing-body-wash-550ml.webp'],
   ['dove-silk-dry-anti-perspirant-stick-40ml',"Silk Dry Anti-Perspirant Stick","40 ml",248.75,'Deodorants','Imported','dove-silk-dry-anti-perspirant-stick-40ml.webp'],
   ['dove-silky-nourishment-body-cream',"Silky Nourishment Body Cream","300 ml",523.75,'Body care','Imported','dove-silky-nourishment-body-cream.webp'],
-  ['dove-natural-touch-dead-sea-minerals-stick',"Natural Touch Dead Sea Minerals Antiperspirant Stick","40 ml",243.75,'Deodorants','Imported','dove-natural-touch-dead-sea-minerals-stick.webp'],
+  ['dove-natural-touch-dead-sea-minerals-stick',"Natural Touch Dead Sea Minerals Antiperspirant Stick","40 ml",243.75,'Deodorants','Imported','dove-natural-touch-dead-sea-minerals-stick-v2.webp'],
 ].map(([id,name,size,price,category,brandGroup,image])=>({id,name:'Dove '+name,brand:'Dove',brandGroup,size,price,category,image:'/beauty/assets/dove/'+image}));
 
 export { dove };
