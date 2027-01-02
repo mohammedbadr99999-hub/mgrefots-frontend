@@ -11,7 +11,7 @@
 //   removed to real transparency, whole jar inside the frame) -> sk-hair-cream-200-v3.webp.
 // 2 Jan (later, owner report): the Strawberry Milkshake 300 ml card showed a stray fragment and a
 //   cropped base. Re-cut from the same clean 928x1047 packshot with 4% padding to a fresh file name
-//   (sk-shampoo-strawberry-300-v3.webp) so no browser serves the old bytes; whole bottle inside the frame.
+//   (sk-shampoo-strawberry-300-v4.webp) so no browser serves the old bytes; whole bottle inside the frame.
 // Still held, not guessed: the Sweet Scent roll-on 50 ml. The brand's store lists only a lollipop 30 ml,
 //   a pineapple 30 ml and a fragrance-free 30 ml, and the one 50 ml photo found is a phone snap taken on
 //   a pharmacy shelf, which is not a clean packshot.
@@ -24,7 +24,7 @@ const superKids = [
   ['sk-curly-shampoo-300',"Curly Shampoo Hydrating & Moisturizing","300 ml",165,'Hair care','sk-curly-shampoo-300-v2.webp'],
   ['sk-hair-cream-200',"Hair Cream Easy Styling","200 ml",131.25,'Hair care','sk-hair-cream-200-v3.webp'],
   ['sk-shampoo-green-apple-300',"Shampoo Green Apple","300 ml",140,'Hair care','sk-shampoo-green-apple-300.webp'],
-  ['sk-shampoo-strawberry-300',"Shampoo Strawberry Milkshake","300 ml",135,'Hair care','sk-shampoo-strawberry-300-v3.webp'],
+  ['sk-shampoo-strawberry-300',"Shampoo Strawberry Milkshake","300 ml",135,'Hair care','sk-shampoo-strawberry-300-v4.webp'],
   ['sk-leave-in-250',"Leave-In Conditioner Curls Activator","250 ml",151.88,'Hair care','sk-leave-in-250-v2.webp'],
   ['sk-lip-balm-strawberry',"Lip Balm Strawberry","10 g",80,'Lip care','sk-lip-balm-strawberry-v2.webp'],
   ['sk-water-wipes-72',"95% Water Wipes","72 wipes",87.5,'Body care','sk-water-wipes-72.webp'],

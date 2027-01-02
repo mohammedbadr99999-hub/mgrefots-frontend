@@ -1,4 +1,4 @@
-import { beautyOfJoseon, vaseline, medicube } from './catalog-three-brands.js?v=vaseline4-20270102';
+import { beautyOfJoseon, vaseline, medicube } from './catalog-three-brands.js?v=vaseline5-20270102';
 import { drAltheaProducts } from './catalog-dr-althea-ibraq.js?v=dralthea-20270102';
 import { capixyProducts } from './catalog-capixy.js';
 import { garnier } from './catalog-garnier.js?v=garnier-20270102';
@@ -23,7 +23,7 @@ import { twist } from './catalog-twist.js';
 import { seelit } from './catalog-seelit.js';
 import { zak } from './catalog-zak.js';
 import { africana } from './catalog-africana.js?v=africana-20261231b';
-import { superKids } from './catalog-super-kids.js?v=skimg4-20270102';
+import { superKids } from './catalog-super-kids.js?v=skimg5-20270102';
 import { fluffy } from './catalog-fluffy.js';
 import { blankie } from './catalog-blankie.js?v=held-20261231b';
 import { alejon } from './catalog-alejon.js?v=alejon-20270101';

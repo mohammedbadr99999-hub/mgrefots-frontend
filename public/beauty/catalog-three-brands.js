@@ -188,7 +188,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Even Tone Body Gel Oil",
     "brand": "Vaseline",
     "size": "200 ml",
-    "price": 392.5,
+    "price": 415,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-even-tone-body-gel-oil.png"
   },
@@ -197,7 +197,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Nourishing Moisture Body Gel Oil",
     "brand": "Vaseline",
     "size": "200 ml",
-    "price": 392.5,
+    "price": 415,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-nourishing-moisture-body-gel-oil.png"
   },
@@ -224,7 +224,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Cocoa Radiant Body Gel Oil",
     "brand": "Vaseline",
     "size": "200 ml",
-    "price": 380,
+    "price": 415,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-cocoa-radiant-body-gel-oil.png"
   },
@@ -404,7 +404,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Advanced Repair Body Gel Oil",
     "brand": "Vaseline",
     "size": "200 ml",
-    "price": 392.5,
+    "price": 415,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-advanced-repair-body-gel-oil.png"
   },
@@ -413,7 +413,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Soothing Hydration Body Gel Oil",
     "brand": "Vaseline",
     "size": "200 ml",
-    "price": 392.5,
+    "price": 415,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-soothing-hydration-body-gel-oil.png"
   },
@@ -422,7 +422,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Sensitive Skin Relief Body Gel Oil",
     "brand": "Vaseline",
     "size": "200 ml",
-    "price": 392.5,
+    "price": 415,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-sensitive-skin-relief-body-gel-oil.png"
   },
