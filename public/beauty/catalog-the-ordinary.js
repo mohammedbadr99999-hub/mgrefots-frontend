@@ -5,6 +5,7 @@
 const theOrdinary = [
   ['the-ordinary-aha-30-bha-2-peeling-solution',"AHA 30% + BHA 2% Peeling Solution","30 ml",855,'Exfoliators','the-ordinary-aha-30-bha-2-peeling-solution.png'],
   ['the-ordinary-alpha-arbutin-2-ha',"Alpha Arbutin 2% + HA","30 ml",880,'Serums','the-ordinary-alpha-arbutin-2-ha.png'],
+  ['the-ordinary-azelaic-acid-suspension-10',"Azelaic Acid Suspension 10%","30 ml",900,'Exfoliators','the-ordinary-azelaic-acid-suspension-10.png'],
   ['the-ordinary-caffeine-solution-5-egcg',"Caffeine Solution 5% + EGCG","30 ml",867.5,'Eye care','the-ordinary-caffeine-solution-5-egcg.png'],
   ['the-ordinary-glycolic-acid-7-toner-240ml',"Glycolic Acid 7% Exfoliating Toner","240 ml",1317.5,'Toners','the-ordinary-glycolic-acid-7-toner-240ml.png'],
   ['the-ordinary-glycolic-acid-7-toner-100ml',"Glycolic Acid 7% Exfoliating Toner","100 ml",967.5,'Toners','the-ordinary-glycolic-acid-7-toner-100ml.png'],
@@ -15,6 +16,7 @@ const theOrdinary = [
   ['the-ordinary-niacinamide-10-zinc-1',"Niacinamide 10% + Zinc 1%","30 ml",880,'Serums','the-ordinary-niacinamide-10-zinc-1.png'],
   ['the-ordinary-salicylic-acid-2-solution',"Salicylic Acid 2% Solution","30 ml",867.5,'Exfoliators','the-ordinary-salicylic-acid-2-solution.png'],
   ['the-ordinary-soothing-barrier-support-serum',"Soothing & Barrier Support Serum","30 ml",880,'Serums','the-ordinary-soothing-barrier-support-serum.png'],
+  ['the-ordinary-vitamin-c-suspension-23-ha-spheres-2',"Vitamin C Suspension 23% + HA Spheres 2%","30 ml",875,'Serums','the-ordinary-vitamin-c-suspension-23-ha-spheres-2.png'],
 ].map(([id,name,size,price,category,image])=>({id,name:'The Ordinary '+name,brand:'The Ordinary',brandGroup:'Imported',size,price,category,image:'/beauty/assets/the-ordinary/'+(id==='the-ordinary-caffeine-solution-5-egcg'?image:image.replace('.png','-cutout.png'))}));
 
 export { theOrdinary };
