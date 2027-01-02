@@ -4,7 +4,7 @@
 const cerave = [
   ['cerave-foaming-cleanser',"Foaming Cleanser For Normal to Oily Skin","236 ml",755,'Cleansers','cerave-foaming-cleanser.webp'],
   ['cerave-hydrating-cleanser',"Hydrating Cleanser For Normal to Dry Skin","236 ml",755,'Cleansers','cerave-hydrating-cleanser.webp'],
-  ['cerave-moisturising-cream-340g',"Moisturising Cream for Dry to Very Dry Skin","340 g",923.75,'Moisturizers','cerave-moisturising-cream-340g.webp'],
+  ['cerave-moisturising-cream-340g',"Moisturising Cream for Dry to Very Dry Skin","340 g",850,'Moisturizers','cerave-moisturising-cream-340g.webp'],
   ['cerave-moisturising-lotion',"Moisturising Lotion","236 ml",767.5,'Moisturizers','cerave-moisturising-lotion.webp'],
 ].map(([id,name,size,price,category,image])=>({id,name:'CeraVe '+name,brand:'CeraVe',brandGroup:'Imported',size,price,category,image:'/beauty/assets/cerave/'+image}));
 
