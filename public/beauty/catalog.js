@@ -1,4 +1,4 @@
-import { beautyOfJoseon, vaseline, medicube } from './catalog-three-brands.js?v=vaseline2-20270102';
+import { beautyOfJoseon, vaseline, medicube } from './catalog-three-brands.js?v=vaseline3-20270102';
 import { drAltheaProducts } from './catalog-dr-althea-ibraq.js?v=dralthea-20270102';
 import { capixyProducts } from './catalog-capixy.js';
 import { garnier } from './catalog-garnier.js?v=garnier-20270102';
@@ -8,7 +8,7 @@ import { shaan } from './catalog-shaan.js';
 import { dove } from './catalog-dove.js?v=doveimg-20270102';
 import { dermactive } from './catalog-dermactive.js';
 import { laRochePosay } from './catalog-la-roche-posay.js?v=lrp3-20270102';
-import { cerave } from './catalog-cerave.js?v=cerave2-20270102';
+import { cerave } from './catalog-cerave.js?v=cerave3-20270102';
 import { nuvera } from './catalog-nuvera.js';
 import { vichy } from './catalog-vichy.js';
 import { theOrdinary } from './catalog-the-ordinary.js?v=to-20270102';

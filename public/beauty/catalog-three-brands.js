@@ -134,7 +134,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Advanced Repair Body Lotion 400ml",
     "brand": "Vaseline",
     "size": "400 ml",
-    "price": 217.5,
+    "price": 220,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-advanced-repair-body-lotion-400ml.png"
   },
@@ -143,7 +143,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Aloe Soothe Body Lotion 400ml",
     "brand": "Vaseline",
     "size": "400 ml",
-    "price": 217.5,
+    "price": 220,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-aloe-soothe-body-lotion-400ml.png"
   },
@@ -161,7 +161,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Dry Skin Repair Body Lotion 400ml",
     "brand": "Vaseline",
     "size": "400 ml",
-    "price": 217.5,
+    "price": 220,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-dry-skin-repair-body-lotion-400ml.png"
   },
@@ -170,7 +170,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Cocoa Glow Body Lotion 400ml",
     "brand": "Vaseline",
     "size": "400 ml",
-    "price": 217.5,
+    "price": 220,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-cocoa-glow-body-lotion-400ml.png"
   },
@@ -179,7 +179,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Healthy Even Tone Body Lotion 400ml",
     "brand": "Vaseline",
     "size": "400 ml",
-    "price": 217.5,
+    "price": 220,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-healthy-even-tone-body-lotion-400ml.png"
   },
@@ -431,7 +431,7 @@ export const vaseline = [
     "name": "Vaseline Glazed and Glisten Sunlit Glow Shimmering Gel Body Oil",
     "brand": "Vaseline",
     "size": "200 ml",
-    "price": 430,
+    "price": 445,
     "category": "Sun care",
     "image": "/beauty/assets/vaseline/glazed-and-glisten-sunlit-glow-shimmering-gel-body-oil.png"
   },
@@ -440,7 +440,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Body Oil Cranberry Vitamin B3",
     "brand": "Vaseline",
     "size": "200 ml",
-    "price": 567.5,
+    "price": 555,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-body-oil-cranberry-vitamin-b3.png"
   },
@@ -449,7 +449,7 @@ export const vaseline = [
     "name": "Vaseline Glazed and Glisten Golden Hour Glow Body Gel Oil",
     "brand": "Vaseline",
     "size": "200 ml",
-    "price": 555,
+    "price": 545,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/glazed-and-glisten-golden-hour-glow-body-gel-oil.png"
   },
