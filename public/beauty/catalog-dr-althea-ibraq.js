@@ -89,6 +89,33 @@ export const drAltheaProducts = [
     "price": 1067.5,
     "category": "Serums",
     "image": "/beauty/assets/dr-althea/vitamin-c-boosting-serum-63-30ml.png"
+  },
+  {
+    "id": "dr-althea-345-relief-cream-mist-100ml",
+    "name": "Dr. Althea 345 Relief Cream Mist",
+    "brand": "Dr. Althea",
+    "size": "100 ml",
+    "price": 1112.5,
+    "category": "Mists",
+    "image": "/beauty/assets/dr-althea/345-relief-cream-mist-100ml.webp"
+  },
+  {
+    "id": "dr-althea-345-relief-serum-30ml",
+    "name": "Dr. Althea 345 Relief Serum",
+    "brand": "Dr. Althea",
+    "size": "30 ml",
+    "price": 1031.25,
+    "category": "Serums",
+    "image": "/beauty/assets/dr-althea/345-relief-serum-30ml.webp"
+  },
+  {
+    "id": "dr-althea-345-travel-kit",
+    "name": "Dr. Althea 345 Travel Kit",
+    "brand": "Dr. Althea",
+    "size": "3-piece set",
+    "price": 1437.5,
+    "category": "Sets",
+    "image": "/beauty/assets/dr-althea/345-travel-kit.webp"
   }
 ];
 

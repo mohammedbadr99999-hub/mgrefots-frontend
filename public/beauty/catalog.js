@@ -1,5 +1,5 @@
 import { beautyOfJoseon, vaseline, medicube } from './catalog-three-brands.js?v=vaseline2-20270102';
-import { drAltheaProducts } from './catalog-dr-althea-ibraq.js';
+import { drAltheaProducts } from './catalog-dr-althea-ibraq.js?v=dralthea-20270102';
 import { capixyProducts } from './catalog-capixy.js';
 import { garnier } from './catalog-garnier.js';
 import { starville } from './catalog-starville.js';
