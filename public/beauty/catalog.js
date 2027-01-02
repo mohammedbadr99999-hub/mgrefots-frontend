@@ -112,7 +112,9 @@ const anua = [
 ['pdrn-hyaluron-lip-serum','PDRN Hyaluron Lip Serum','',730,'Lip care','5-3'],
 ['barrier-reboot-intensive-cream','Barrier Reboot Intensive Cream','100 ml',1192.5,'Moisturizers','6-0'],
 ['heartleaf-80-soothing-ampoule','Heartleaf 80 Moisture Soothing Ampoule','30 ml',1030,'Serums','6-1'],
-['peach-77-essence-toner','Peach 77+ Niacin Essence Toner','250 ml',1030,'Toners','6-2']
+['peach-77-essence-toner','Peach 77+ Niacin Essence Toner','250 ml',1030,'Toners','6-2'],
+['heartleaf-red-spot-cream','Heartleaf Centella Red Spot Cream','30 g',850,'Moisturizers','heartleaf-red-spot-cream'],
+['pdrn-cleansing-foam-150ml','PDRN Hyaluronic Acid Moisturizing Cleansing Foam','150 ml',1025,'Cleansers','pdrn-cleansing-foam'],
 ].map(([id,name,size,price,category,image])=>({id,name:'ANUA '+name,brand:'ANUA',size,price,category,image:id==='serum-minis-discovery-kit'?'/beauty/assets/anua-1-0-cropped.png':'/beauty/assets/anua-'+image+'.webp'}));
 
 // Arencia — latest non-duplicate explicit price in Arencia.xlsx, then +25% retail markup.
