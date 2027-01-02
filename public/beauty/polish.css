@@ -836,3 +836,4 @@ html[lang='ar'] .directory-hero h1 { letter-spacing: 0; }
   .bundle-card ul { font-size: 13.5px; }
   .bundle-card .bundle-original { font-size: 14px; }
 }
+@media (max-width: 900px){.hero.directory-hero{gap:22px}}
