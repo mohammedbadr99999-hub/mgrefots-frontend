@@ -413,7 +413,7 @@ const skin1004 = [
     "size": "2-piece set",
     "price": 1500,
     "category": "Sets",
-    "image": "/beauty/assets/skin1004/skin1004-double-cleansing-duo.png"
+    "image": "/beauty/assets/skin1004/skin1004-double-cleansing-duo-v2.png"
   },
   {
     "id": "skin1004-hyalu-cica-travel-kit",
@@ -422,7 +422,7 @@ const skin1004 = [
     "size": "4-piece kit",
     "price": 1187.5,
     "category": "Sets",
-    "image": "/beauty/assets/skin1004/skin1004-hyalu-cica-travel-kit.png"
+    "image": "/beauty/assets/skin1004/skin1004-hyalu-cica-travel-kit-v2.png"
   },
   {
     "id": "skin1004-centella-travel-kit",
@@ -431,7 +431,7 @@ const skin1004 = [
     "size": "5-piece kit",
     "price": 1187.5,
     "category": "Sets",
-    "image": "/beauty/assets/skin1004/skin1004-centella-travel-kit.png"
+    "image": "/beauty/assets/skin1004/skin1004-centella-travel-kit-v2.png"
   },
   {
     "id": "skin1004-poremizing-light-gel-cream-75ml",
