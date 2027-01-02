@@ -462,6 +462,43 @@ export const vaseline = [
     "category": "Body care",
     "image": "/beauty/assets/vaseline/kiss-of-petals-body-oil-200ml.png"
   }
+,
+  {
+    "id": "vaseline-healthy-bright-daily-brightening-body-lotion-600ml",
+    "name": "Vaseline Healthy Bright Daily Brightening Body Lotion 600ml",
+    "brand": "Vaseline",
+    "size": "600 ml",
+    "price": 512.5,
+    "category": "Body care",
+    "image": "/beauty/assets/vaseline/healthy-bright-daily-brightening-body-lotion-600ml.webp"
+  },
+  {
+    "id": "vaseline-intensive-care-advanced-repair-body-lotion-600ml",
+    "name": "Vaseline Intensive Care Advanced Repair Body Lotion 600ml",
+    "brand": "Vaseline",
+    "size": "600 ml",
+    "price": 512.5,
+    "category": "Body care",
+    "image": "/beauty/assets/vaseline/intensive-care-advanced-repair-body-lotion-600ml.webp"
+  },
+  {
+    "id": "vaseline-intensive-care-cocoa-radiant-body-lotion-600ml",
+    "name": "Vaseline Intensive Care Cocoa Radiant Body Lotion 600ml",
+    "brand": "Vaseline",
+    "size": "600 ml",
+    "price": 512.5,
+    "category": "Body care",
+    "image": "/beauty/assets/vaseline/intensive-care-cocoa-radiant-body-lotion-600ml.webp"
+  },
+  {
+    "id": "vaseline-men-fast-absorbing-body-lotion-600ml",
+    "name": "Vaseline Men Fast Absorbing Body Lotion 600ml",
+    "brand": "Vaseline",
+    "size": "600 ml",
+    "price": 512.5,
+    "category": "Body care",
+    "image": "/beauty/assets/vaseline/men-fast-absorbing-body-lotion-600ml.webp"
+  }
 ];
 export const medicube = [
   {
