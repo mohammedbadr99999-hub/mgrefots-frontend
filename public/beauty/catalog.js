@@ -213,7 +213,7 @@ const skin1004 = [
     "name": "SKIN1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF50+ PA++++",
     "brand": "SKIN1004",
     "size": "50 ml",
-    "price": 855,
+    "price": 1500,
     "category": "Sun care",
     "image": "/beauty/assets/skin1004/skin1004-centella-hyalu-cica-water-fit-sun-serum-50ml.png"
   },
