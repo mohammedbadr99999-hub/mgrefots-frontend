@@ -769,6 +769,51 @@ export const medicube = [
     "price": 1130,
     "category": "Serums",
     "image": "/beauty/assets/medicube/zero-pore-one-day-serum-30ml.png"
+  },
+  {
+    "id": "medicube-hyaluronic-capsule-cream-55g",
+    "name": "Medicube Hyaluronic Moisturizing Capsule Cream",
+    "brand": "Medicube",
+    "size": "55 g",
+    "price": 1025,
+    "category": "Moisturizers",
+    "image": "/beauty/assets/medicube/medicube-hyaluronic-capsule-cream-55g.png"
+  },
+  {
+    "id": "medicube-deep-vita-c-capsule-cream-55g",
+    "name": "Medicube Deep Vita C Capsule Cream",
+    "brand": "Medicube",
+    "size": "55 g",
+    "price": 1150,
+    "category": "Moisturizers",
+    "image": "/beauty/assets/medicube/medicube-deep-vita-c-capsule-cream-55g.png"
+  },
+  {
+    "id": "medicube-glow-vanilla-mist-250ml",
+    "name": "Medicube Glow Vanilla Hair & Body Fragrance Mist",
+    "brand": "Medicube",
+    "size": "250 ml",
+    "price": 1650,
+    "category": "Mists",
+    "image": "/beauty/assets/medicube/medicube-glow-vanilla-mist-250ml.png"
+  },
+  {
+    "id": "medicube-pdrn-milky-toner-150ml",
+    "name": "Medicube PDRN Pink Niacinamide Milky Toner",
+    "brand": "Medicube",
+    "size": "150 ml",
+    "price": 1037.5,
+    "category": "Toners",
+    "image": "/beauty/assets/medicube/medicube-pdrn-milky-toner-150ml.png"
+  },
+  {
+    "id": "medicube-kojic-turmeric-toner-250ml",
+    "name": "Medicube Kojic Acid Turmeric Exfoliating Toner",
+    "brand": "Medicube",
+    "size": "250 ml",
+    "price": 1187.5,
+    "category": "Toners",
+    "image": "/beauty/assets/medicube/medicube-kojic-turmeric-toner-250ml.png"
   }
 ];
 
