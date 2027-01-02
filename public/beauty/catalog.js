@@ -405,6 +405,42 @@ const skin1004 = [
     "price": 880,
     "category": "Masks",
     "image": "/beauty/assets/skin1004/skin1004-centella-watergel-sheet-ampoule-mask-25ml-x5.png"
+  },
+  {
+    "id": "skin1004-double-cleansing-duo",
+    "name": "SKIN1004 Madagascar Centella Double Cleansing Duo",
+    "brand": "SKIN1004",
+    "size": "2-piece set",
+    "price": 1500,
+    "category": "Sets",
+    "image": "/beauty/assets/skin1004/skin1004-double-cleansing-duo.png"
+  },
+  {
+    "id": "skin1004-hyalu-cica-travel-kit",
+    "name": "SKIN1004 Madagascar Centella Hyalu-Cica Travel Kit",
+    "brand": "SKIN1004",
+    "size": "4-piece kit",
+    "price": 1187.5,
+    "category": "Sets",
+    "image": "/beauty/assets/skin1004/skin1004-hyalu-cica-travel-kit.png"
+  },
+  {
+    "id": "skin1004-centella-travel-kit",
+    "name": "SKIN1004 Madagascar Centella Travel Kit",
+    "brand": "SKIN1004",
+    "size": "5-piece kit",
+    "price": 1187.5,
+    "category": "Sets",
+    "image": "/beauty/assets/skin1004/skin1004-centella-travel-kit.png"
+  },
+  {
+    "id": "skin1004-poremizing-light-gel-cream-75ml",
+    "name": "SKIN1004 Madagascar Centella Poremizing Light Gel Cream",
+    "brand": "SKIN1004",
+    "size": "75 ml",
+    "price": 937.5,
+    "category": "Moisturizers",
+    "image": "/beauty/assets/skin1004/skin1004-poremizing-light-gel-cream-75ml.png"
   }
 ];
 
