@@ -5,7 +5,7 @@
 // Categories: the sheet's عطور for the talc is Body care (perfumed talcum powder).
 // Image: the brand's own pack shot (enchanteur.com.my), cut from white and composed at 94% fill.
 const enchanteur = [
-  ['enchanteur-charming-talc-125g',"Charming Perfumed Talc","125 g",262.5,'Body care','enchanteur-charming-talc-125g.webp']
+  ['enchanteur-charming-talc-125g',"Charming Perfumed Talc","125 g",267.5,'Body care','enchanteur-charming-talc-125g.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Enchanteur '+name,brand:'Enchanteur',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/enchanteur/'+image}));
 
 export { enchanteur };

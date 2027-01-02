@@ -7,13 +7,13 @@
 // Held: Eye Contour Soft Cream Concealer Medium 30 ml — the site has no makeup category to file it under.
 // Images: retailer studio shots on white, u2net cut, pale packs carry a baked soft shadow.
 const dearHydration = [
-  ['dh-body-milk-blue-vanilla-300',"Body Milk Deep Hydration Blue Vanilla","300 ml",167.5,'Body care','dh-body-milk-blue-vanilla-300.webp'],
-  ['dh-facial-cleanser-oily-400',"Facial Cleanser Oily & Acne Prone","400 ml",177.5,'Cleansers','dh-facial-cleanser-oily-400.webp'],
-  ['dh-facial-wash-oily-200',"Facial Wash Oily & Acne Prone","200 ml",120,'Cleansers','dh-facial-wash-oily-200.webp'],
-  ['dh-lightening-cream-60',"Lightening Cream Alpha Arbutin","60 g",133.75,'Moisturizers','dh-lightening-cream-60.webp'],
-  ['dh-moisturizing-cream-200',"Moisturizing Cream Deep Hydration","200 g",117.5,'Moisturizers','dh-moisturizing-cream-200.webp'],
-  ['dh-moisturizing-cream-60',"Moisturizing Cream Deep Hydration","60 g",87.5,'Moisturizers','dh-moisturizing-cream-60.webp'],
-  ['dh-moisturizing-gel-200',"Moisturizing Gel Soothing","200 g",122.5,'Moisturizers','dh-moisturizing-gel-200.webp']
+  ['dh-body-milk-blue-vanilla-300',"Body Milk Deep Hydration Blue Vanilla","300 ml",172.5,'Body care','dh-body-milk-blue-vanilla-300.webp'],
+  ['dh-facial-cleanser-oily-400',"Facial Cleanser Oily & Acne Prone","400 ml",182.5,'Cleansers','dh-facial-cleanser-oily-400.webp'],
+  ['dh-facial-wash-oily-200',"Facial Wash Oily & Acne Prone","200 ml",125,'Cleansers','dh-facial-wash-oily-200.webp'],
+  ['dh-lightening-cream-60',"Lightening Cream Alpha Arbutin","60 g",138.75,'Moisturizers','dh-lightening-cream-60.webp'],
+  ['dh-moisturizing-cream-200',"Moisturizing Cream Deep Hydration","200 g",122.5,'Moisturizers','dh-moisturizing-cream-200.webp'],
+  ['dh-moisturizing-cream-60',"Moisturizing Cream Deep Hydration","60 g",92.5,'Moisturizers','dh-moisturizing-cream-60.webp'],
+  ['dh-moisturizing-gel-200',"Moisturizing Gel Soothing","200 g",127.5,'Moisturizers','dh-moisturizing-gel-200.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Dear Hydration '+name,brand:'Dear Hydration',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/dear/'+image}));
 
 export { dearHydration };

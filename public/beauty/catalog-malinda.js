@@ -5,8 +5,8 @@
 // Held: the two "Mega Offer" routine rows (295 and 315) — bundles, not single products.
 // Categories: مقشرات -> Cleansers for the AHA/BHA gel; مرطب وكريم -> Moisturizers for the cream.
 const malinda = [
-  ['malinda-gel-face-cleanser-aha-bha-250ml',"Gel Face Cleanser AHA/BHA","250 ml",251.25,'Cleansers','malinda-gel-face-cleanser-aha-bha-250ml.webp'],
-  ['malinda-ultra-light-cream-120g',"Ultra-Light Revitalizing Moisturizer Cream","120 g",250,'Moisturizers','malinda-ultra-light-cream-120g.webp']
+  ['malinda-gel-face-cleanser-aha-bha-250ml',"Gel Face Cleanser AHA/BHA","250 ml",256.25,'Cleansers','malinda-gel-face-cleanser-aha-bha-250ml.webp'],
+  ['malinda-ultra-light-cream-120g',"Ultra-Light Revitalizing Moisturizer Cream","120 g",255,'Moisturizers','malinda-ultra-light-cream-120g.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Malinda '+name,brand:'Malinda',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/malinda/'+image}));
 
 export { malinda };

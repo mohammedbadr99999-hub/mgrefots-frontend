@@ -7,12 +7,12 @@
 // Images: the brand's own store product shots (cdn.shopify.com, assaf.eg sitemap), cut to 1400x1800 on the brand's own
 // soft shadow.
 const assaf = [
-  ['assaf-arrogate-pink-edp-200ml',"Arrogate Pink Eau de Parfum","200 ml",2312.5,'Fragrance','assaf-arrogate-pink-edp-200ml.webp'],
-  ['assaf-attacks-edp-150ml',"Attacks Eau de Parfum","150 ml",2300,'Fragrance','assaf-attacks-edp-150ml.webp'],
-  ['assaf-dangerous-arrogate-edp-200ml',"Dangerous Arrogate Eau de Parfum","200 ml",2300,'Fragrance','assaf-dangerous-arrogate-edp-200ml.webp'],
-  ['assaf-frankel-blue-elixir-edp-200ml',"Frankel Blue Elixir Eau de Parfum","200 ml",2300,'Fragrance','assaf-frankel-blue-elixir-edp-200ml.webp'],
-  ['assaf-wild-colt-edp-200ml',"Wild Colt Eau de Parfum","200 ml",2000,'Fragrance','assaf-wild-colt-edp-200ml.webp'],
-  ['assaf-miss-gris-intense-edp-100ml',"Miss Gris Intense Eau de Parfum","100 ml",1687.5,'Fragrance','assaf-miss-gris-intense-edp-100ml.webp']
+  ['assaf-arrogate-pink-edp-200ml',"Arrogate Pink Eau de Parfum","200 ml",2317.5,'Fragrance','assaf-arrogate-pink-edp-200ml.webp'],
+  ['assaf-attacks-edp-150ml',"Attacks Eau de Parfum","150 ml",2305,'Fragrance','assaf-attacks-edp-150ml.webp'],
+  ['assaf-dangerous-arrogate-edp-200ml',"Dangerous Arrogate Eau de Parfum","200 ml",2305,'Fragrance','assaf-dangerous-arrogate-edp-200ml.webp'],
+  ['assaf-frankel-blue-elixir-edp-200ml',"Frankel Blue Elixir Eau de Parfum","200 ml",2305,'Fragrance','assaf-frankel-blue-elixir-edp-200ml.webp'],
+  ['assaf-wild-colt-edp-200ml',"Wild Colt Eau de Parfum","200 ml",2005,'Fragrance','assaf-wild-colt-edp-200ml.webp'],
+  ['assaf-miss-gris-intense-edp-100ml',"Miss Gris Intense Eau de Parfum","100 ml",1692.5,'Fragrance','assaf-miss-gris-intense-edp-100ml.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Assaf '+name,brand:'Assaf',brandGroup:'Imported',size,price,category,image:'/beauty/assets/assaf/'+image}));
 
 export { assaf };

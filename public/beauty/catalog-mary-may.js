@@ -5,7 +5,7 @@
 // Held: the four set/bundle rows (Glutathione Eye Cream Special Set 670, Tranexamic set 30g+2 630, "المجموعه 660 بدل 700", "المجموعه ال3 قطع 700").
 // Category: sheet عناية بالعين -> Eye care. Image: retailer pack shot of the 12 g tube (xoxo-eg), cut and composed.
 const maryMay = [
-  ['mary-may-eye-cream-12g',"Tranexamic Acid + Glutathione Eye Cream","12 g",193.75,'Eye care','mary-may-eye-cream-12g.webp']
+  ['mary-may-eye-cream-12g',"Tranexamic Acid + Glutathione Eye Cream","12 g",198.75,'Eye care','mary-may-eye-cream-12g.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Mary & May '+name,brand:'Mary & May',brandGroup:'Imported',size,price,category,image:'/beauty/assets/mary-may/'+image}));
 
 export { maryMay };

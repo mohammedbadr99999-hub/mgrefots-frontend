@@ -11,18 +11,18 @@
 //   channel, only the loose soap, and the sheet does not say which soap each bundle contains.
 // Images: /beauty/assets/africana/ — 1400x1800 transparent webp.
 const africana = [
-  ['af-aloe-vera-gel',"Aloe Vera Gel For Skin","125 ml",68.75,'Body care','af-aloe-vera-gel-v2.webp'],
-  ['af-shampoo',"Rich Conditioning Shampoo with Argan Oil & Biotin","225 ml",131.25,'Hair care','af-shampoo-v2.webp'],
-  ['af-lotion-good-girl',"Smooth Good Girl Lotion","250 ml",165,'Body care','af-lotion-good-girl-v2.webp'],
-  ['af-lotion-night-moon',"Smooth Night Moon Lotion","250 ml",165,'Body care','af-lotion-night-moon-v2.webp'],
-  ['af-lotion-cheesecake',"Smooth Cheesecake Lotion","250 ml",165,'Body care','af-lotion-cheesecake.webp'],
-  ['af-soap-blue-indigo',"Moroccan Bath Soap Blue Nila","300 g",172.5,'Cleansers','af-soap-blue-indigo-v2.webp'],
-  ['af-soap-olive-oil',"Moroccan Bath Soap with Olive Oil","300 g",172.5,'Cleansers','af-soap-olive-oil-v2.webp'],
-  ['af-shea-butter-ivory',"Shea Butter Ivory Unrefined 100%","75 g",150,'Body care','af-shea-ivory-75g.webp'],
-  ['af-shea-butter-yellow',"Shea Butter Yellow Unrefined 100%","75 g",150,'Body care','af-shea-yellow-75g.webp'],
-  ['af-hair-mask-argan',"Argan Oil Hair Mask Shea Butter & Biotin","225 ml",250,'Hair care','af-hair-mask-225ml-v3.webp'],
-  ['af-leave-in-conditioner',"Nourishing Leave-In Conditioner Shea Butter & Argan Oil","225 ml",141.25,'Hair care','af-leave-in-225ml-v3.webp'],
-  ['af-hair-wax-styling',"Hair Wax Styling 24h Strong Hold","",198.75,'Hair care','af-hair-wax.webp'],
+  ['af-aloe-vera-gel',"Aloe Vera Gel For Skin","125 ml",73.75,'Body care','af-aloe-vera-gel-v2.webp'],
+  ['af-shampoo',"Rich Conditioning Shampoo with Argan Oil & Biotin","225 ml",136.25,'Hair care','af-shampoo-v2.webp'],
+  ['af-lotion-good-girl',"Smooth Good Girl Lotion","250 ml",170,'Body care','af-lotion-good-girl-v2.webp'],
+  ['af-lotion-night-moon',"Smooth Night Moon Lotion","250 ml",170,'Body care','af-lotion-night-moon-v2.webp'],
+  ['af-lotion-cheesecake',"Smooth Cheesecake Lotion","250 ml",170,'Body care','af-lotion-cheesecake.webp'],
+  ['af-soap-blue-indigo',"Moroccan Bath Soap Blue Nila","300 g",177.5,'Cleansers','af-soap-blue-indigo-v2.webp'],
+  ['af-soap-olive-oil',"Moroccan Bath Soap with Olive Oil","300 g",177.5,'Cleansers','af-soap-olive-oil-v2.webp'],
+  ['af-shea-butter-ivory',"Shea Butter Ivory Unrefined 100%","75 g",155,'Body care','af-shea-ivory-75g.webp'],
+  ['af-shea-butter-yellow',"Shea Butter Yellow Unrefined 100%","75 g",155,'Body care','af-shea-yellow-75g.webp'],
+  ['af-hair-mask-argan',"Argan Oil Hair Mask Shea Butter & Biotin","225 ml",255,'Hair care','af-hair-mask-225ml-v3.webp'],
+  ['af-leave-in-conditioner',"Nourishing Leave-In Conditioner Shea Butter & Argan Oil","225 ml",146.25,'Hair care','af-leave-in-225ml-v3.webp'],
+  ['af-hair-wax-styling',"Hair Wax Styling 24h Strong Hold","",203.75,'Hair care','af-hair-wax.webp'],
 ].map(([id,name,size,price,category,image])=>({id,name:'Africana '+name,brand:'Africana',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/africana/'+image}));
 
 export { africana };

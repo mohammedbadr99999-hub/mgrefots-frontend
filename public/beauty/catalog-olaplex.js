@@ -4,9 +4,9 @@
 // No.3 is 850: the newer channel post and the 3 Nov workbook row beat the older 720 post.
 // Images: /beauty/assets/olaplex/ — transparent 700x900 single-pack shots.
 const olaplex = [
-  ['olaplex-no-3-hair-perfector-100ml',"No.3 Hair Perfector","100 ml",1063,'Hair care','olaplex-no-3-hair-perfector-100ml.png'],
-  ['olaplex-no-4-bond-maintenance-shampoo-100ml',"No.4 Bond Maintenance Shampoo","100 ml",913,'Hair care','olaplex-no-4-bond-maintenance-shampoo-100ml.png'],
-  ['olaplex-no-5-bond-maintenance-conditioner-100ml',"No.5 Bond Maintenance Conditioner","100 ml",925,'Hair care','olaplex-no-5-bond-maintenance-conditioner-100ml.png'],
+  ['olaplex-no-3-hair-perfector-100ml',"No.3 Hair Perfector","100 ml",1068,'Hair care','olaplex-no-3-hair-perfector-100ml.png'],
+  ['olaplex-no-4-bond-maintenance-shampoo-100ml',"No.4 Bond Maintenance Shampoo","100 ml",918,'Hair care','olaplex-no-4-bond-maintenance-shampoo-100ml.png'],
+  ['olaplex-no-5-bond-maintenance-conditioner-100ml',"No.5 Bond Maintenance Conditioner","100 ml",930,'Hair care','olaplex-no-5-bond-maintenance-conditioner-100ml.png'],
 ].map(([id,name,size,price,category,image])=>({id,name:'Olaplex '+name,brand:'Olaplex',brandGroup:'Imported',size,price,category,image:'/beauty/assets/olaplex/'+image}));
 
 export { olaplex };

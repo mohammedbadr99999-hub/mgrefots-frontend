@@ -8,16 +8,16 @@
 // shadow so the edge reads on the pale card. Category from the sheet: عناية بالجسم -> Body care, سيروم وأمبول -> Serums,
 // مرطب وكريم -> Moisturizers, غسول -> Cleansers, اليدين والقدمين (hand cream) -> Body care.
 const moist1 = [
-  ['m1-body-milk-300',"Body Milk","300 ml",252.5,'Body care','m1-body-milk-300.webp'],
-  ['m1-centella-serum-30',"Centella Serum Face & Neck","30 ml",210,'Serums','m1-centella-serum-30-v2.webp'],
-  ['m1-cica-cream-50',"Cica Cream","50 g",138.75,'Moisturizers','m1-cica-cream-50.webp'],
-  ['m1-cream-gel-100',"Cream Gel","100 g",185,'Moisturizers','m1-cream-gel-100.webp'],
-  ['m1-cream-urea-100',"Cream With Urea","100 g",153.13,'Moisturizers','m1-cream-urea-100.webp'],
-  ['m1-hand-cream-60',"Hand Cream","60 g",101.25,'Body care','m1-hand-cream-60-v2.webp'],
-  ['m1-hyaluronic-serum-30',"Hyaluronic Acid Serum Face & Neck","30 ml",210,'Serums','m1-hyaluronic-serum-30.webp'],
-  ['m1-hydrating-foam-150',"Hydrating Foam Cleanser","150 ml",189.38,'Cleansers','m1-hydrating-foam-150.webp'],
-  ['m1-milky-cleanser-200',"Milky Cleanser","200 ml",275,'Cleansers','m1-milky-cleanser-200.webp'],
-  ['m1-moisturizing-cream-100',"Moisturizing Cream","100 g",161.88,'Moisturizers','m1-moisturizing-cream-100.webp']
+  ['m1-body-milk-300',"Body Milk","300 ml",257.5,'Body care','m1-body-milk-300.webp'],
+  ['m1-centella-serum-30',"Centella Serum Face & Neck","30 ml",215,'Serums','m1-centella-serum-30-v2.webp'],
+  ['m1-cica-cream-50',"Cica Cream","50 g",143.75,'Moisturizers','m1-cica-cream-50.webp'],
+  ['m1-cream-gel-100',"Cream Gel","100 g",190,'Moisturizers','m1-cream-gel-100.webp'],
+  ['m1-cream-urea-100',"Cream With Urea","100 g",158.13,'Moisturizers','m1-cream-urea-100.webp'],
+  ['m1-hand-cream-60',"Hand Cream","60 g",106.25,'Body care','m1-hand-cream-60-v2.webp'],
+  ['m1-hyaluronic-serum-30',"Hyaluronic Acid Serum Face & Neck","30 ml",215,'Serums','m1-hyaluronic-serum-30.webp'],
+  ['m1-hydrating-foam-150',"Hydrating Foam Cleanser","150 ml",194.38,'Cleansers','m1-hydrating-foam-150.webp'],
+  ['m1-milky-cleanser-200',"Milky Cleanser","200 ml",280,'Cleansers','m1-milky-cleanser-200.webp'],
+  ['m1-moisturizing-cream-100',"Moisturizing Cream","100 g",166.88,'Moisturizers','m1-moisturizing-cream-100.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'MOIST-1 '+name,brand:'MOIST-1',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/moist-1/'+image}));
 
 export { moist1 };

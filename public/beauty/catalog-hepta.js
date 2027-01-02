@@ -15,11 +15,11 @@
 // Images: /beauty/assets/hepta/ — 1400x1800 transparent webp, box renders for the two newest.
 // Details blocks are Hepta-only: the template renders them only when a product carries `details`.
 const hepta = [
-  ['hepta-carbamide-10-urea-cream-50g',"Carbamide 10% Urea Cream","50 g",80,'Moisturizers','hepta-carbamide-10-urea-cream-50g.webp'],
-  ['hepta-panthenol-max-cream-50g',"Panthenol Max Cream","50 g",120,'Moisturizers','hepta-panthenol-max-cream-50g.webp'],
-  ['hepta-panthenol-plus-carbamide-cream-50g',"Panthenol Plus Carbamide 2-in-1 Cream","50 g",110,'Moisturizers','hepta-panthenol-plus-carbamide-cream-50g-v2.webp'],
-  ['hepta-carbamide-twenty-20-urea-cream-50g',"Carbamide Twenty 20% Urea Cream","50 g",100,'Moisturizers','hepta-carbamide-twenty-20-urea-cream-50g-v4.webp'],
-  ['hepta-panthenol-pink-cream-50g',"Panthenol Pink Cream","50 g",120,'Moisturizers','hepta-panthenol-pink-cream-50g-v5.webp'],
+  ['hepta-carbamide-10-urea-cream-50g',"Carbamide 10% Urea Cream","50 g",85,'Moisturizers','hepta-carbamide-10-urea-cream-50g.webp'],
+  ['hepta-panthenol-max-cream-50g',"Panthenol Max Cream","50 g",125,'Moisturizers','hepta-panthenol-max-cream-50g.webp'],
+  ['hepta-panthenol-plus-carbamide-cream-50g',"Panthenol Plus Carbamide 2-in-1 Cream","50 g",115,'Moisturizers','hepta-panthenol-plus-carbamide-cream-50g-v2.webp'],
+  ['hepta-carbamide-twenty-20-urea-cream-50g',"Carbamide Twenty 20% Urea Cream","50 g",105,'Moisturizers','hepta-carbamide-twenty-20-urea-cream-50g-v4.webp'],
+  ['hepta-panthenol-pink-cream-50g',"Panthenol Pink Cream","50 g",125,'Moisturizers','hepta-panthenol-pink-cream-50g-v5.webp'],
 ].map(([id,name,size,price,category,image])=>({id,name:'Hepta '+name,brand:'Hepta',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/hepta/'+image}));
 
 const heptaDetails = {

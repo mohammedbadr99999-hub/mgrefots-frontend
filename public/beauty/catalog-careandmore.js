@@ -6,9 +6,9 @@
 // under one price, so it cannot be listed without knowing which one he stocks. Held rather than guessed.
 // Categories: عناية بالجسم -> Body care.
 const careandmore = [
-  ['careandmore-body-lotion-coconut-150ml',"Body Lotion Intensive Hydration Coconut","150 ml",66.25,'Body care','careandmore-body-lotion-coconut-150ml.webp'],
-  ['careandmore-body-lotion-strawberry-150ml',"Body Lotion Intensive Hydration Strawberry","150 ml",66.25,'Body care','careandmore-body-lotion-strawberry-150ml.webp'],
-  ['careandmore-body-lotion-tropical-150ml',"Body Lotion Intensive Hydration Tropical","150 ml",66.25,'Body care','careandmore-body-lotion-tropical-150ml.webp']
+  ['careandmore-body-lotion-coconut-150ml',"Body Lotion Intensive Hydration Coconut","150 ml",71.25,'Body care','careandmore-body-lotion-coconut-150ml.webp'],
+  ['careandmore-body-lotion-strawberry-150ml',"Body Lotion Intensive Hydration Strawberry","150 ml",71.25,'Body care','careandmore-body-lotion-strawberry-150ml.webp'],
+  ['careandmore-body-lotion-tropical-150ml',"Body Lotion Intensive Hydration Tropical","150 ml",71.25,'Body care','careandmore-body-lotion-tropical-150ml.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Care & More '+name,brand:'Care & More',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/careandmore/'+image}));
 
 export { careandmore };

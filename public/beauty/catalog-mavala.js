@@ -6,9 +6,9 @@
 // Categories: the sheet's أخرى for Double-Lash is Eye care (lash serum), أخرى for Stop and اليدين والقدمين for Mavaderma are Nail care.
 // Images: Mavala's own pack shots, cut from the studio background; the mirror reflection under each bottle/box is cropped out.
 const mavala = [
-  ['mavala-double-lash-10ml',"Double-Lash Lash Serum","10 ml",218.75,'Eye care','mavala-double-lash-10ml.webp'],
-  ['mavala-stop-10ml',"Stop Nail Biting Treatment","10 ml",218.75,'Nail care','mavala-stop-10ml.webp'],
-  ['mavala-mavaderma-10ml',"Mavaderma Nourishing Massage Oil for Nails","10 ml",187.5,'Nail care','mavala-mavaderma-10ml.webp']
+  ['mavala-double-lash-10ml',"Double-Lash Lash Serum","10 ml",223.75,'Eye care','mavala-double-lash-10ml.webp'],
+  ['mavala-stop-10ml',"Stop Nail Biting Treatment","10 ml",223.75,'Nail care','mavala-stop-10ml.webp'],
+  ['mavala-mavaderma-10ml',"Mavaderma Nourishing Massage Oil for Nails","10 ml",192.5,'Nail care','mavala-mavaderma-10ml.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Mavala '+name,brand:'Mavala',brandGroup:'Imported',size,price,category,image:'/beauty/assets/mavala/'+image}));
 
 export { mavala };

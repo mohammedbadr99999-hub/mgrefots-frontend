@@ -7,8 +7,8 @@
 //   Both replace 700x900 cuts that were soft on the card.
 // Images: /beauty/assets/vt-cosmetics/ — 1400x1800 transparent webp.
 const vtCosmetics = [
-  ['vt-cica-collagen-mask-30-sheets-320g',"Cica Collagen Mask 30 Sheets","320 g",1025,'Masks','vt-cica-collagen-mask-30-sheets-320g-v2.webp'],
-  ['vt-reedle-shot-100-50ml',"Reedle Shot 100","50 ml",1125,'Serums','vt-reedle-shot-100-50ml-v2.webp'],
+  ['vt-cica-collagen-mask-30-sheets-320g',"Cica Collagen Mask 30 Sheets","320 g",1030,'Masks','vt-cica-collagen-mask-30-sheets-320g-v2.webp'],
+  ['vt-reedle-shot-100-50ml',"Reedle Shot 100","50 ml",1130,'Serums','vt-reedle-shot-100-50ml-v2.webp'],
 ].map(([id,name,size,price,category,image])=>({id,name:'VT Cosmetics '+name,brand:'VT Cosmetics',brandGroup:'Imported',size,price,category,image:'/beauty/assets/vt-cosmetics/'+image}));
 
 export { vtCosmetics };

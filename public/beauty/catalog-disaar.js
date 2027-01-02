@@ -5,11 +5,11 @@
 // Held: Rose Ceramide Facial Serum — the sheet says 50 ml, but only the 30 ml pack is proven (pack label + listings), so no size was guessed.
 // Images: white-background pack shots (cosmeticscourt for the gels, jumia native for the serum), cut to 1400x1800.
 const disaar = [
-  ['disaar-coconut-scrub-shower-gel-550g',"Coconut Super Whitening Scrub Shower Gel","550 g",400,'Scrubs','disaar-coconut-scrub-shower-gel-550g.webp'],
-  ['disaar-papaya-scrub-shower-gel-550g',"Papaya Super Whitening Scrub Shower Gel","550 g",400,'Scrubs','disaar-papaya-scrub-shower-gel-550g.webp'],
-  ['disaar-rose-scrub-shower-gel-550g',"Rose Super Whitening Scrub Shower Gel","550 g",400,'Scrubs','disaar-rose-scrub-shower-gel-550g.webp'],
-  ['disaar-pomegranate-scrub-shower-gel-550g',"Pomegranate Super Whitening Scrub Shower Gel","550 g",400,'Scrubs','disaar-pomegranate-scrub-shower-gel-550g.webp'],
-  ['disaar-pomegranate-vitamin-e-facial-serum-30ml',"Pomegranate Vitamin E Facial Serum","30 ml",175,'Serums','disaar-pomegranate-vitamin-e-facial-serum-30ml.webp']
+  ['disaar-coconut-scrub-shower-gel-550g',"Coconut Super Whitening Scrub Shower Gel","550 g",405,'Scrubs','disaar-coconut-scrub-shower-gel-550g.webp'],
+  ['disaar-papaya-scrub-shower-gel-550g',"Papaya Super Whitening Scrub Shower Gel","550 g",405,'Scrubs','disaar-papaya-scrub-shower-gel-550g.webp'],
+  ['disaar-rose-scrub-shower-gel-550g',"Rose Super Whitening Scrub Shower Gel","550 g",405,'Scrubs','disaar-rose-scrub-shower-gel-550g.webp'],
+  ['disaar-pomegranate-scrub-shower-gel-550g',"Pomegranate Super Whitening Scrub Shower Gel","550 g",405,'Scrubs','disaar-pomegranate-scrub-shower-gel-550g.webp'],
+  ['disaar-pomegranate-vitamin-e-facial-serum-30ml',"Pomegranate Vitamin E Facial Serum","30 ml",180,'Serums','disaar-pomegranate-vitamin-e-facial-serum-30ml.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Disaar '+name,brand:'Disaar',brandGroup:'Imported',size,price,category,image:'/beauty/assets/disaar/'+image}));
 
 export { disaar };

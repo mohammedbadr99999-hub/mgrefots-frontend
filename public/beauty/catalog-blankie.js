@@ -14,15 +14,15 @@
 // small gradient-background shot, too low resolution), and the 150 ml Daily Moisturizer (the only photo of
 // that size is the brand's small gradient shot; the 40 ml is the clean one).
 const blankie = [
-  ['bl-3in1-200',"3-in-1 Shampoo, Conditioner & Body Wash","200 ml",85,'Hair care','bl-3in1-200.webp'],
-  ['bl-baby-oil-100',"Baby Oil Body & Hair","100 ml",60,'Body care','bl-baby-oil-100.webp'],
-  ['bl-daily-moisturizer-40',"Daily Moisturizer Face & Body","40 ml",46.25,'Body care','bl-daily-moisturizer-40.webp'],
-  ['bl-daily-moisturizer-150',"Daily Moisturizer Face & Body","150 ml",75,'Body care','bl-daily-moisturizer-150.webp'],
-  ['bl-roll-on-cotton-candy-30',"Roll-On Deodorant Cotton Candy 6+","30 ml",76.25,'Deodorants','bl-roll-on-cotton-candy-30.webp'],
-  ['bl-sunscreen-roll-on-50',"Kids Roll-On Sunscreen SPF 50+","50 ml",75,'Sun care','bl-sunscreen-roll-on-50.webp'],
-  ['bl-diaper-rash-cream-75',"Diaper Rash Cream","75 ml",56.88,'Moisturizers','bl-diaper-rash-cream-75.webp'],
-  ['bl-hair-cream-120',"Kids Hair Cream Anti-Frizz","120 ml",85,'Hair care','bl-hair-cream-120.webp'],
-  ['bl-sunscreen-120',"Kids Moisturizing Sunscreen SPF 50+","120 ml",95,'Sun care','bl-sunscreen-120.webp']
+  ['bl-3in1-200',"3-in-1 Shampoo, Conditioner & Body Wash","200 ml",90,'Hair care','bl-3in1-200.webp'],
+  ['bl-baby-oil-100',"Baby Oil Body & Hair","100 ml",65,'Body care','bl-baby-oil-100.webp'],
+  ['bl-daily-moisturizer-40',"Daily Moisturizer Face & Body","40 ml",51.25,'Body care','bl-daily-moisturizer-40.webp'],
+  ['bl-daily-moisturizer-150',"Daily Moisturizer Face & Body","150 ml",80,'Body care','bl-daily-moisturizer-150.webp'],
+  ['bl-roll-on-cotton-candy-30',"Roll-On Deodorant Cotton Candy 6+","30 ml",81.25,'Deodorants','bl-roll-on-cotton-candy-30.webp'],
+  ['bl-sunscreen-roll-on-50',"Kids Roll-On Sunscreen SPF 50+","50 ml",80,'Sun care','bl-sunscreen-roll-on-50.webp'],
+  ['bl-diaper-rash-cream-75',"Diaper Rash Cream","75 ml",61.88,'Moisturizers','bl-diaper-rash-cream-75.webp'],
+  ['bl-hair-cream-120',"Kids Hair Cream Anti-Frizz","120 ml",90,'Hair care','bl-hair-cream-120.webp'],
+  ['bl-sunscreen-120',"Kids Moisturizing Sunscreen SPF 50+","120 ml",100,'Sun care','bl-sunscreen-120.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Blankie '+name,brand:'Blankie',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/blankie/'+image}));
 
 export { blankie };

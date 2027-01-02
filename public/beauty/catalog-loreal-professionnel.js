@@ -8,14 +8,14 @@
 // Images: brand/lorealpartnershop and retailer pack shots, 1500-2000 px. The white bottles on off-white studio backgrounds
 // need u2net; the rest cut clean with flood_white.
 const lorealProfessionnel = [
-  ['loreal-professionnel-absolut-repair-10-in-1-oil-90ml',"Serie Expert Absolut Repair 10-in-1 Professional Oil","90 ml",1575,'Hair care','loreal-professionnel-absolut-repair-10-in-1-oil-90ml.webp'],
-  ['loreal-professionnel-absolut-repair-shampoo-500ml',"Serie Expert Absolut Repair Shampoo","500 ml",1387.5,'Hair care','loreal-professionnel-absolut-repair-shampoo-500ml.webp'],
-  ['loreal-professionnel-liss-unlimited-shampoo-300ml',"Serie Expert Liss Unlimited Shampoo","300 ml",1012.5,'Hair care','loreal-professionnel-liss-unlimited-shampoo-300ml.webp'],
-  ['loreal-professionnel-metal-detox-oil-50ml',"Serie Expert Metal Detox Professional Concentrated Oil","50 ml",1775,'Hair care','loreal-professionnel-metal-detox-oil-50ml.webp'],
-  ['loreal-professionnel-metal-detox-mask-250ml',"Serie Expert Metal Detox Professional Mask","250 ml",1875,'Masks','loreal-professionnel-metal-detox-mask-250ml.webp'],
-  ['loreal-professionnel-metal-detox-shampoo-300ml',"Serie Expert Metal Detox Professional Shampoo","300 ml",1400,'Hair care','loreal-professionnel-metal-detox-shampoo-300ml.webp'],
-  ['loreal-professionnel-silver-shampoo-300ml',"Serie Expert Silver Shampoo","300 ml",1025,'Hair care','loreal-professionnel-silver-shampoo-300ml.webp'],
-  ['loreal-professionnel-vitamino-color-shampoo-300ml',"Serie Expert Vitamino Color Shampoo","300 ml",1012.5,'Hair care','loreal-professionnel-vitamino-color-shampoo-300ml.webp']
+  ['loreal-professionnel-absolut-repair-10-in-1-oil-90ml',"Serie Expert Absolut Repair 10-in-1 Professional Oil","90 ml",1580,'Hair care','loreal-professionnel-absolut-repair-10-in-1-oil-90ml.webp'],
+  ['loreal-professionnel-absolut-repair-shampoo-500ml',"Serie Expert Absolut Repair Shampoo","500 ml",1392.5,'Hair care','loreal-professionnel-absolut-repair-shampoo-500ml.webp'],
+  ['loreal-professionnel-liss-unlimited-shampoo-300ml',"Serie Expert Liss Unlimited Shampoo","300 ml",1017.5,'Hair care','loreal-professionnel-liss-unlimited-shampoo-300ml.webp'],
+  ['loreal-professionnel-metal-detox-oil-50ml',"Serie Expert Metal Detox Professional Concentrated Oil","50 ml",1780,'Hair care','loreal-professionnel-metal-detox-oil-50ml.webp'],
+  ['loreal-professionnel-metal-detox-mask-250ml',"Serie Expert Metal Detox Professional Mask","250 ml",1880,'Masks','loreal-professionnel-metal-detox-mask-250ml.webp'],
+  ['loreal-professionnel-metal-detox-shampoo-300ml',"Serie Expert Metal Detox Professional Shampoo","300 ml",1405,'Hair care','loreal-professionnel-metal-detox-shampoo-300ml.webp'],
+  ['loreal-professionnel-silver-shampoo-300ml',"Serie Expert Silver Shampoo","300 ml",1030,'Hair care','loreal-professionnel-silver-shampoo-300ml.webp'],
+  ['loreal-professionnel-vitamino-color-shampoo-300ml',"Serie Expert Vitamino Color Shampoo","300 ml",1017.5,'Hair care','loreal-professionnel-vitamino-color-shampoo-300ml.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:"L'Oréal Professionnel "+name,brand:"L'Oréal Professionnel",brandGroup:'Imported',size,price,category,image:'/beauty/assets/loreal-professionnel/'+image}));
 
 export { lorealProfessionnel };

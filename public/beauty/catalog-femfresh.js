@@ -8,13 +8,13 @@
 // Categories: the sheet's غسول is Cleansers, عناية بالجسم for the deodorants is Deodorants.
 // Images: white-background pack shots from UK/Egyptian retailers; the pale bottles need u2net (flood_white eats the white caps).
 const femfresh = [
-  ['femfresh-0-sensitive-wash-250ml',"0% Sensitive Intimate Wash","250 ml",312.5,'Cleansers','femfresh-0-sensitive-wash-250ml.webp'],
-  ['femfresh-active-wash-250ml',"Active Intimate Wash","250 ml",312.5,'Cleansers','femfresh-active-wash-250ml.webp'],
-  ['femfresh-pure-fresh-wash-250ml',"Pure & Fresh Gentle Intimate Wash","250 ml",312.5,'Cleansers','femfresh-pure-fresh-wash-250ml.webp'],
-  ['femfresh-daily-wash-250ml',"Daily Intimate Wash with Aloe Vera & Calendula","250 ml",287.5,'Cleansers','femfresh-daily-wash-250ml.webp'],
-  ['femfresh-soothing-wash-250ml',"Soothing Intimate Wash","250 ml",356.25,'Cleansers','femfresh-soothing-wash-250ml.webp'],
-  ['femfresh-active-deodorant-spray-125ml',"Active Deodorant Spray","125 ml",356.25,'Deodorants','femfresh-active-deodorant-spray-125ml.webp'],
-  ['femfresh-daily-deodorant-125ml',"Daily Intimate Deodorant","125 ml",312.5,'Deodorants','femfresh-daily-deodorant-125ml.webp']
+  ['femfresh-0-sensitive-wash-250ml',"0% Sensitive Intimate Wash","250 ml",317.5,'Cleansers','femfresh-0-sensitive-wash-250ml.webp'],
+  ['femfresh-active-wash-250ml',"Active Intimate Wash","250 ml",317.5,'Cleansers','femfresh-active-wash-250ml.webp'],
+  ['femfresh-pure-fresh-wash-250ml',"Pure & Fresh Gentle Intimate Wash","250 ml",317.5,'Cleansers','femfresh-pure-fresh-wash-250ml.webp'],
+  ['femfresh-daily-wash-250ml',"Daily Intimate Wash with Aloe Vera & Calendula","250 ml",292.5,'Cleansers','femfresh-daily-wash-250ml.webp'],
+  ['femfresh-soothing-wash-250ml',"Soothing Intimate Wash","250 ml",361.25,'Cleansers','femfresh-soothing-wash-250ml.webp'],
+  ['femfresh-active-deodorant-spray-125ml',"Active Deodorant Spray","125 ml",361.25,'Deodorants','femfresh-active-deodorant-spray-125ml.webp'],
+  ['femfresh-daily-deodorant-125ml',"Daily Intimate Deodorant","125 ml",317.5,'Deodorants','femfresh-daily-deodorant-125ml.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Femfresh '+name,brand:'Femfresh',brandGroup:'Imported',size,price,category,image:'/beauty/assets/femfresh/'+image}));
 
 export { femfresh };

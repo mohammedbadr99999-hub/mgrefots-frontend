@@ -5,17 +5,17 @@
 // Images: official packshots from the brand's own store bubblzzeg.com, cut out on transparency, 1000x1200 webp,
 // product filling ~84% of the canvas height (the same standard as the rest of the site).
 const bubblzz = [
-  ['bubblzz-body-lotion-white-musk',"Ultra Rich Body Lotion – White Musk","150 ml",265,'Body care','bubblzz-body-lotion-white-musk.webp'],
-  ['bubblzz-body-lotion-berrylicious',"Ultra Rich Body Lotion – Berrylicious","150 ml",265,'Body care','bubblzz-body-lotion-berrylicious.webp'],
-  ['bubblzz-body-lotion-coconut',"Ultra Rich Body Lotion – Coconut","150 ml",265,'Body care','bubblzz-body-lotion-coconut.webp'],
-  ['bubblzz-body-lotion-bubblegum',"Ultra Rich Body Lotion – Bubblegum","150 ml",265,'Body care','bubblzz-body-lotion-bubblegum.webp'],
-  ['bubblzz-body-lotion-vanilla',"Ultra Rich Body Lotion – Vanilla","150 ml",265,'Body care','bubblzz-body-lotion-vanilla.webp'],
-  ['bubblzz-body-lotion-strawberries-cream',"Ultra Rich Body Lotion – Strawberries & Cream","150 ml",265,'Body care','bubblzz-body-lotion-strawberries-cream.webp'],
-  ['bubblzz-sugarwhip-shea-body-scrub-berrylicious',"Sugarwhip & Shea Body Scrub – Berrylicious","250 g",302.5,'Body care','bubblzz-sugarwhip-shea-body-scrub-berrylicious.webp'],
-  ['bubblzz-sugarwhip-shea-body-scrub-bubblegum',"Sugarwhip & Shea Body Scrub – Bubblegum","250 g",302.5,'Body care','bubblzz-sugarwhip-shea-body-scrub-bubblegum.webp'],
-  ['bubblzz-sugarwhip-shea-body-scrub-cupcake',"Sugarwhip & Shea Body Scrub – Cupcake","250 g",302.5,'Body care','bubblzz-sugarwhip-shea-body-scrub-cupcake.webp'],
-  ['bubblzz-sugarwhip-shea-body-scrub-vanilla-frosting',"Sugarwhip & Shea Body Scrub – Vanilla Frosting","250 g",302.5,'Body care','bubblzz-sugarwhip-shea-body-scrub-vanilla-frosting.webp'],
-  ['bubblzz-leave-in-cream-shea-avocado',"Leave-In Cream with Shea Butter & Avocado Oil","350 ml",275,'Hair care','bubblzz-leave-in-cream-shea-avocado.webp']
+  ['bubblzz-body-lotion-white-musk',"Ultra Rich Body Lotion – White Musk","150 ml",270,'Body care','bubblzz-body-lotion-white-musk.webp'],
+  ['bubblzz-body-lotion-berrylicious',"Ultra Rich Body Lotion – Berrylicious","150 ml",270,'Body care','bubblzz-body-lotion-berrylicious.webp'],
+  ['bubblzz-body-lotion-coconut',"Ultra Rich Body Lotion – Coconut","150 ml",270,'Body care','bubblzz-body-lotion-coconut.webp'],
+  ['bubblzz-body-lotion-bubblegum',"Ultra Rich Body Lotion – Bubblegum","150 ml",270,'Body care','bubblzz-body-lotion-bubblegum.webp'],
+  ['bubblzz-body-lotion-vanilla',"Ultra Rich Body Lotion – Vanilla","150 ml",270,'Body care','bubblzz-body-lotion-vanilla.webp'],
+  ['bubblzz-body-lotion-strawberries-cream',"Ultra Rich Body Lotion – Strawberries & Cream","150 ml",270,'Body care','bubblzz-body-lotion-strawberries-cream.webp'],
+  ['bubblzz-sugarwhip-shea-body-scrub-berrylicious',"Sugarwhip & Shea Body Scrub – Berrylicious","250 g",307.5,'Body care','bubblzz-sugarwhip-shea-body-scrub-berrylicious.webp'],
+  ['bubblzz-sugarwhip-shea-body-scrub-bubblegum',"Sugarwhip & Shea Body Scrub – Bubblegum","250 g",307.5,'Body care','bubblzz-sugarwhip-shea-body-scrub-bubblegum.webp'],
+  ['bubblzz-sugarwhip-shea-body-scrub-cupcake',"Sugarwhip & Shea Body Scrub – Cupcake","250 g",307.5,'Body care','bubblzz-sugarwhip-shea-body-scrub-cupcake.webp'],
+  ['bubblzz-sugarwhip-shea-body-scrub-vanilla-frosting',"Sugarwhip & Shea Body Scrub – Vanilla Frosting","250 g",307.5,'Body care','bubblzz-sugarwhip-shea-body-scrub-vanilla-frosting.webp'],
+  ['bubblzz-leave-in-cream-shea-avocado',"Leave-In Cream with Shea Butter & Avocado Oil","350 ml",280,'Hair care','bubblzz-leave-in-cream-shea-avocado.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Bubblzz '+name,brand:'Bubblzz',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/bubblzz/'+image}));
 
 export { bubblzz };

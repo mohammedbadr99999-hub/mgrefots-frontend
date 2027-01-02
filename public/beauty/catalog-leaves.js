@@ -9,14 +9,14 @@
 // Images: white-background pack shots (noon / jumia native / tdawi), cut to 1400x1800. The brand's own store only has
 // lifestyle scenes (beach, log slice), which do not match the site's clean cards.
 const leaves = [
-  ['leaves-anti-hair-loss-hair-spray-100ml',"Anti Hair Loss Hair Spray","100 ml",425,'Hair care','leaves-anti-hair-loss-hair-spray-100ml.webp'],
-  ['leaves-anti-hair-loss-shampoo-conditioner-200ml',"Anti Hair Loss Shampoo & Conditioner","200 ml",246.88,'Hair care','leaves-anti-hair-loss-shampoo-conditioner-200ml.webp'],
-  ['leaves-cooling-hydrating-after-sun-cream-100ml',"Cooling & Hydrating After Sun Cream","100 ml",126.88,'Sun care','leaves-cooling-hydrating-after-sun-cream-100ml.webp'],
-  ['leaves-hydro-gel-sunscreen-spf50-50ml',"Hydro Gel Sunscreen SPF 50+","50 ml",200,'Sun care','leaves-hydro-gel-sunscreen-spf50-50ml.webp'],
-  ['leaves-instant-hydrating-body-wash-300ml',"Instant Hydrating Body Wash","300 ml",191.25,'Body care','leaves-instant-hydrating-body-wash-300ml.webp'],
-  ['leaves-instant-hydrating-creamy-gel-75ml',"Instant Hydrating Creamy Gel","75 ml",148.75,'Moisturizers','leaves-instant-hydrating-creamy-gel-75ml.webp'],
-  ['leaves-nourishing-hair-cream-200ml',"Nourishing Hair Cream Anti Hair Loss","200 ml",312.5,'Hair care','leaves-nourishing-hair-cream-200ml.webp'],
-  ['leaves-repairing-hair-mask-200ml',"Repairing Hair Mask Anti Hair Loss","200 ml",256.88,'Hair care','leaves-repairing-hair-mask-200ml.webp']
+  ['leaves-anti-hair-loss-hair-spray-100ml',"Anti Hair Loss Hair Spray","100 ml",430,'Hair care','leaves-anti-hair-loss-hair-spray-100ml.webp'],
+  ['leaves-anti-hair-loss-shampoo-conditioner-200ml',"Anti Hair Loss Shampoo & Conditioner","200 ml",251.88,'Hair care','leaves-anti-hair-loss-shampoo-conditioner-200ml.webp'],
+  ['leaves-cooling-hydrating-after-sun-cream-100ml',"Cooling & Hydrating After Sun Cream","100 ml",131.88,'Sun care','leaves-cooling-hydrating-after-sun-cream-100ml.webp'],
+  ['leaves-hydro-gel-sunscreen-spf50-50ml',"Hydro Gel Sunscreen SPF 50+","50 ml",205,'Sun care','leaves-hydro-gel-sunscreen-spf50-50ml.webp'],
+  ['leaves-instant-hydrating-body-wash-300ml',"Instant Hydrating Body Wash","300 ml",196.25,'Body care','leaves-instant-hydrating-body-wash-300ml.webp'],
+  ['leaves-instant-hydrating-creamy-gel-75ml',"Instant Hydrating Creamy Gel","75 ml",153.75,'Moisturizers','leaves-instant-hydrating-creamy-gel-75ml.webp'],
+  ['leaves-nourishing-hair-cream-200ml',"Nourishing Hair Cream Anti Hair Loss","200 ml",317.5,'Hair care','leaves-nourishing-hair-cream-200ml.webp'],
+  ['leaves-repairing-hair-mask-200ml',"Repairing Hair Mask Anti Hair Loss","200 ml",261.88,'Hair care','leaves-repairing-hair-mask-200ml.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Leaves '+name,brand:'Leaves',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/leaves/'+image}));
 
 export { leaves };

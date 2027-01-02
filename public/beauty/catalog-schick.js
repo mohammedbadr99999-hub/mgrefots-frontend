@@ -5,10 +5,10 @@
 // The site has no shaving / hair-removal key, so all four sit in Body care (ALICE precedent).
 // Images: white-background pack shots; the kit boxes and refill cartons are cut with flood_white.
 const schick = [
-  ['schick-intuition-lemon-berry-breeze-razor-kit',"Intuition Lemon Berry Breeze Razor","1 razor + 2 refills",562.5,'Body care','schick-intuition-lemon-berry-breeze-razor-kit.webp'],
-  ['schick-intuition-lemon-berry-breeze-refills-3',"Intuition Lemon Berry Breeze Razor Blades Refills","3 refills",656.25,'Body care','schick-intuition-lemon-berry-breeze-refills-3.webp'],
-  ['schick-intuition-sensitive-care-razor-kit',"Intuition Sensitive Care Razor","1 razor + 2 refills",562.5,'Body care','schick-intuition-sensitive-care-razor-kit.webp'],
-  ['schick-intuition-sensitive-care-refills-3',"Intuition Sensitive Care Razor Blades Refills","3 refills",656.25,'Body care','schick-intuition-sensitive-care-refills-3.webp']
+  ['schick-intuition-lemon-berry-breeze-razor-kit',"Intuition Lemon Berry Breeze Razor","1 razor + 2 refills",567.5,'Body care','schick-intuition-lemon-berry-breeze-razor-kit.webp'],
+  ['schick-intuition-lemon-berry-breeze-refills-3',"Intuition Lemon Berry Breeze Razor Blades Refills","3 refills",661.25,'Body care','schick-intuition-lemon-berry-breeze-refills-3.webp'],
+  ['schick-intuition-sensitive-care-razor-kit',"Intuition Sensitive Care Razor","1 razor + 2 refills",567.5,'Body care','schick-intuition-sensitive-care-razor-kit.webp'],
+  ['schick-intuition-sensitive-care-refills-3',"Intuition Sensitive Care Razor Blades Refills","3 refills",661.25,'Body care','schick-intuition-sensitive-care-refills-3.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Schick '+name,brand:'Schick',brandGroup:'Imported',size,price,category,image:'/beauty/assets/schick/'+image}));
 
 export { schick };

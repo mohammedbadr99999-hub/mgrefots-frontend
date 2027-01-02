@@ -4,10 +4,10 @@
 // Parked: the Arabic bundle rows (زيت كارسيل 800, ماسك كارسيل 700, حمام كريم 480 بدل 550) name no size and are older than the dated rows.
 // Images: /beauty/assets/karseell/ — transparent 700x900 single-pack shots from the brand's own store and a retail listing.
 const karseell = [
-  ['karseell-maca-power-collagen-hair-mask-500ml',"Maca Power Collagen Hair Mask","500 ml",813,'Hair care','karseell-maca-power-collagen-hair-mask-500ml.png'],
-  ['karseell-maca-power-essence-repair-conditioner-500ml',"Maca Power Essence Repair Conditioner","500 ml",675,'Hair care','karseell-maca-power-essence-repair-conditioner-500ml.png'],
-  ['karseell-maca-power-essence-anti-hair-loss-shampoo-500ml',"Maca Power Essence Anti-Hair Loss Shampoo","500 ml",688,'Hair care','karseell-maca-power-essence-anti-hair-loss-shampoo-500ml.png'],
-  ['karseell-maca-power-essence-oil-50ml',"Maca Power Essence Oil","50 ml",738,'Hair care','karseell-maca-power-essence-oil-50ml.png'],
+  ['karseell-maca-power-collagen-hair-mask-500ml',"Maca Power Collagen Hair Mask","500 ml",818,'Hair care','karseell-maca-power-collagen-hair-mask-500ml.png'],
+  ['karseell-maca-power-essence-repair-conditioner-500ml',"Maca Power Essence Repair Conditioner","500 ml",680,'Hair care','karseell-maca-power-essence-repair-conditioner-500ml.png'],
+  ['karseell-maca-power-essence-anti-hair-loss-shampoo-500ml',"Maca Power Essence Anti-Hair Loss Shampoo","500 ml",693,'Hair care','karseell-maca-power-essence-anti-hair-loss-shampoo-500ml.png'],
+  ['karseell-maca-power-essence-oil-50ml',"Maca Power Essence Oil","50 ml",743,'Hair care','karseell-maca-power-essence-oil-50ml.png'],
 ].map(([id,name,size,price,category,image])=>({id,name:'Karseell '+name,brand:'Karseell',brandGroup:'Imported',size,price,category,image:'/beauty/assets/karseell/'+image}));
 
 export { karseell };

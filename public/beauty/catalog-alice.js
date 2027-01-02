@@ -7,13 +7,13 @@
 // Images: the brand's own store (kozamtik) pack shots for the four Exception packs and the facial box; a retailer pack+contents
 // shot for the triple-blade sensitive box (its white side panel survives the cut); the jumia listing shot for Roll Play Pro.
 const alice = [
-  ['al-aloevera-exception-2',"Aloe Vera Exception Razor","2 razors",155.63,'Body care','al-aloevera-exception-2.webp'],
-  ['al-mint-exception-2',"Mint Exception Razor","2 razors",155.63,'Body care','al-mint-exception-2.webp'],
-  ['al-rose-oil-exception-2',"Rose Oil Exception Razor","2 razors",155.63,'Body care','al-rose-oil-exception-2.webp'],
-  ['al-vitamin-c-exception-2',"Vitamin C Exception Razor","2 razors",156.25,'Body care','al-vitamin-c-exception-2.webp'],
-  ['al-triple-blade-sensitive-2',"Triple Blade Silky Smooth Razor for Sensitive Skin","2 razors",116.25,'Body care','al-triple-blade-sensitive-2.webp'],
-  ['al-comfortglide-breeze-facial-3',"Comfortglide Breeze Facial Razors","3 razors",40.63,'Body care','al-comfortglide-breeze-facial-3.webp'],
-  ['al-roll-play-pro-body-6',"Pearlmax Roll Play Pro Body Razor","6 blades",137.5,'Body care','al-roll-play-pro-body-6.webp']
+  ['al-aloevera-exception-2',"Aloe Vera Exception Razor","2 razors",160.63,'Body care','al-aloevera-exception-2.webp'],
+  ['al-mint-exception-2',"Mint Exception Razor","2 razors",160.63,'Body care','al-mint-exception-2.webp'],
+  ['al-rose-oil-exception-2',"Rose Oil Exception Razor","2 razors",160.63,'Body care','al-rose-oil-exception-2.webp'],
+  ['al-vitamin-c-exception-2',"Vitamin C Exception Razor","2 razors",161.25,'Body care','al-vitamin-c-exception-2.webp'],
+  ['al-triple-blade-sensitive-2',"Triple Blade Silky Smooth Razor for Sensitive Skin","2 razors",121.25,'Body care','al-triple-blade-sensitive-2.webp'],
+  ['al-comfortglide-breeze-facial-3',"Comfortglide Breeze Facial Razors","3 razors",45.63,'Body care','al-comfortglide-breeze-facial-3.webp'],
+  ['al-roll-play-pro-body-6',"Pearlmax Roll Play Pro Body Razor","6 blades",142.5,'Body care','al-roll-play-pro-body-6.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'ALICE '+name,brand:'ALICE',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/alice/'+image}));
 
 export { alice };

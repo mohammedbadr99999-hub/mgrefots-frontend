@@ -5,13 +5,13 @@
 // Images: official packshots from the brand's own store zakmen.com, cut on transparency at 1000x1200,
 // product ~84% of the height. Category uses the site's "Fragrance" key (العطور), the same one Lattafa uses.
 const zak = [
-  ['zak-black',"Black for Men","175 ml",242.5,'Fragrance','zak-black.webp'],
-  ['zak-bold',"Bold","175 ml",242.5,'Fragrance','zak-bold.webp'],
-  ['zak-carbon-black',"Carbon Black","175 ml",242.5,'Fragrance','zak-carbon-black.webp'],
-  ['zak-falcon',"Falcon","175 ml",242.5,'Fragrance','zak-falcon.webp'],
-  ['zak-fierce',"Fierce","175 ml",242.5,'Fragrance','zak-fierce.webp'],
-  ['zak-rebel',"Rebel","175 ml",242.5,'Fragrance','zak-rebel.webp'],
-  ['zak-titanium',"Titanium for Men","175 ml",242.5,'Fragrance','zak-titanium.webp']
+  ['zak-black',"Black for Men","175 ml",247.5,'Fragrance','zak-black.webp'],
+  ['zak-bold',"Bold","175 ml",247.5,'Fragrance','zak-bold.webp'],
+  ['zak-carbon-black',"Carbon Black","175 ml",247.5,'Fragrance','zak-carbon-black.webp'],
+  ['zak-falcon',"Falcon","175 ml",247.5,'Fragrance','zak-falcon.webp'],
+  ['zak-fierce',"Fierce","175 ml",247.5,'Fragrance','zak-fierce.webp'],
+  ['zak-rebel',"Rebel","175 ml",247.5,'Fragrance','zak-rebel.webp'],
+  ['zak-titanium',"Titanium for Men","175 ml",247.5,'Fragrance','zak-titanium.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'ZAK '+name,brand:'ZAK',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/zak/'+image}));
 
 export { zak };

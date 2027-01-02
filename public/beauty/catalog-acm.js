@@ -7,10 +7,10 @@
 // Categories: the anti-brown-spot cream and the Sébionex repair cream are Moisturizers, the two Novophane lotions are Hair care.
 // Images: the brand's own store (labo-acm.com) pack shots sit on a light grey studio background, so all four are cut with u2net.
 const acm = [
-  ['acm-depiwhite-advanced-cream-40ml',"Dépiwhite Advanced Intensive Anti-Brown Spot Cream","40 ml",700,'Moisturizers','acm-depiwhite-advanced-cream-40ml.webp'],
-  ['acm-novophane-chronic-anti-hair-loss-lotion-100ml',"Novophane Chronic Anti-Hair Loss Lotion","100 ml",656.25,'Hair care','acm-novophane-chronic-anti-hair-loss-lotion-100ml.webp'],
-  ['acm-novophane-reactional-anti-hair-loss-lotion-100ml',"Novophane Reactional Anti-Hair Loss Lotion","100 ml",806.25,'Hair care','acm-novophane-reactional-anti-hair-loss-lotion-100ml.webp'],
-  ['acm-sebionex-hydra-repairing-cream-40ml',"Sébionex Hydra Moisturising Repairing Cream","40 ml",693.75,'Moisturizers','acm-sebionex-hydra-repairing-cream-40ml.webp']
+  ['acm-depiwhite-advanced-cream-40ml',"Dépiwhite Advanced Intensive Anti-Brown Spot Cream","40 ml",705,'Moisturizers','acm-depiwhite-advanced-cream-40ml.webp'],
+  ['acm-novophane-chronic-anti-hair-loss-lotion-100ml',"Novophane Chronic Anti-Hair Loss Lotion","100 ml",661.25,'Hair care','acm-novophane-chronic-anti-hair-loss-lotion-100ml.webp'],
+  ['acm-novophane-reactional-anti-hair-loss-lotion-100ml',"Novophane Reactional Anti-Hair Loss Lotion","100 ml",811.25,'Hair care','acm-novophane-reactional-anti-hair-loss-lotion-100ml.webp'],
+  ['acm-sebionex-hydra-repairing-cream-40ml',"Sébionex Hydra Moisturising Repairing Cream","40 ml",698.75,'Moisturizers','acm-sebionex-hydra-repairing-cream-40ml.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'ACM '+name,brand:'ACM',brandGroup:'Imported',size,price,category,image:'/beauty/assets/acm/'+image}));
 
 export { acm };

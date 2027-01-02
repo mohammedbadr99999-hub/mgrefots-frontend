@@ -6,8 +6,8 @@
 // Categories: the sheet's غسول and أخرى both map to Cleansers (intimate wash).
 // Images: retailer pack shots of the two 215 ml bottles (blue cap = Moroccan Formula, red cap = Aker Fassi), cut and composed.
 const cool = [
-  ['cool-intimate-wash-moroccan-215ml',"Cool Intimate Wash Everyday Care Moroccan Formula","215 ml",562.5,'Cleansers','cool-intimate-wash-moroccan-215ml.webp'],
-  ['cool-intimate-wash-aker-fassi-215ml',"Cool Intimate Wash Everyday Care Aker Fassi","215 ml",487.5,'Cleansers','cool-intimate-wash-aker-fassi-215ml.webp']
+  ['cool-intimate-wash-moroccan-215ml',"Cool Intimate Wash Everyday Care Moroccan Formula","215 ml",567.5,'Cleansers','cool-intimate-wash-moroccan-215ml.webp'],
+  ['cool-intimate-wash-aker-fassi-215ml',"Cool Intimate Wash Everyday Care Aker Fassi","215 ml",492.5,'Cleansers','cool-intimate-wash-aker-fassi-215ml.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Cool '+name,brand:'Cool',brandGroup:'Imported',size,price,category,image:'/beauty/assets/cool/'+image}));
 
 export { cool };

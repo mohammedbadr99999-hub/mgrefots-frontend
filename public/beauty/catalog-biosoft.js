@@ -5,10 +5,10 @@
 // noon, amazon), so 500 ml is proven for all four.
 // Categories: عناية بالشعر -> Hair care.
 const biosoft = [
-  ['biosoft-avocado-deep-conditioner-500ml',"Avocado Natural Moisturising Deep Conditioner","500 ml",103.75,'Hair care','biosoft-avocado-deep-conditioner-500ml.webp'],
-  ['biosoft-coconut-deep-conditioner-500ml',"Coconut Natural Moisturising Deep Conditioner","500 ml",103.75,'Hair care','biosoft-coconut-deep-conditioner-500ml.webp'],
-  ['biosoft-shea-deep-conditioner-500ml',"Shea Natural Moisturising Deep Conditioner","500 ml",103.75,'Hair care','biosoft-shea-deep-conditioner-500ml.webp'],
-  ['biosoft-hyaluronic-acid-hair-treatment-500ml',"Hyaluronic Acid Hair Treatment Deep Conditioner","500 ml",103.75,'Hair care','biosoft-hyaluronic-acid-hair-treatment-500ml.webp']
+  ['biosoft-avocado-deep-conditioner-500ml',"Avocado Natural Moisturising Deep Conditioner","500 ml",108.75,'Hair care','biosoft-avocado-deep-conditioner-500ml.webp'],
+  ['biosoft-coconut-deep-conditioner-500ml',"Coconut Natural Moisturising Deep Conditioner","500 ml",108.75,'Hair care','biosoft-coconut-deep-conditioner-500ml.webp'],
+  ['biosoft-shea-deep-conditioner-500ml',"Shea Natural Moisturising Deep Conditioner","500 ml",108.75,'Hair care','biosoft-shea-deep-conditioner-500ml.webp'],
+  ['biosoft-hyaluronic-acid-hair-treatment-500ml',"Hyaluronic Acid Hair Treatment Deep Conditioner","500 ml",108.75,'Hair care','biosoft-hyaluronic-acid-hair-treatment-500ml.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'Bio Soft '+name,brand:'Bio Soft',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/biosoft/'+image}));
 
 export { biosoft };

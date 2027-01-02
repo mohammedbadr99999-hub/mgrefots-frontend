@@ -6,11 +6,11 @@
 // Categories: سيروم -> Serums, غسول -> Cleansers, عناية بالشعر/فروة الرأس -> Hair care, أخرى -> Toners (the Purify Spray is a skincare spray).
 // Held: Glowify Deodorant Roll-On 60 ml (280 -> 350) — no clean pack shot found yet, so it is not published rather than shown with a wrong image.
 const batna = [
-  ['batna-bakuchiol-purify-serum-30ml',"Bakuchiol Purify Serum","30 ml",418.75,'Serums','batna-bakuchiol-purify-serum-30ml.webp'],
-  ['batna-bakuchiol-purify-spray-100ml',"Bakuchiol Purify Spray","100 ml",350,'Toners','batna-bakuchiol-purify-spray-100ml.webp'],
-  ['batna-fortify-shampoo-250ml',"Fortify Shampoo","250 ml",393.75,'Hair care','batna-fortify-shampoo-250ml.webp'],
-  ['batna-glowify-facial-wash-150ml',"Glowify Facial Wash","150 ml",518.75,'Cleansers','batna-glowify-facial-wash-150ml.webp'],
-  ['batna-scalp-fix-shampoo-150ml',"Scalp Fix Anti-Dandruff Shampoo","150 ml",331.25,'Hair care','batna-scalp-fix-shampoo-150ml.webp']
+  ['batna-bakuchiol-purify-serum-30ml',"Bakuchiol Purify Serum","30 ml",423.75,'Serums','batna-bakuchiol-purify-serum-30ml.webp'],
+  ['batna-bakuchiol-purify-spray-100ml',"Bakuchiol Purify Spray","100 ml",355,'Toners','batna-bakuchiol-purify-spray-100ml.webp'],
+  ['batna-fortify-shampoo-250ml',"Fortify Shampoo","250 ml",398.75,'Hair care','batna-fortify-shampoo-250ml.webp'],
+  ['batna-glowify-facial-wash-150ml',"Glowify Facial Wash","150 ml",523.75,'Cleansers','batna-glowify-facial-wash-150ml.webp'],
+  ['batna-scalp-fix-shampoo-150ml',"Scalp Fix Anti-Dandruff Shampoo","150 ml",336.25,'Hair care','batna-scalp-fix-shampoo-150ml.webp']
 ].map(([id,name,size,price,category,image])=>({id,name:'BATNA '+name,brand:'BATNA',brandGroup:'Egyptian',size,price,category,image:'/beauty/assets/batna/'+image}));
 
 export { batna };
