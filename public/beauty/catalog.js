@@ -455,4 +455,7 @@ export const products = [...anua, ...arencia, ...cosrx, ...skin1004, ...beautyOf
   product.brand === 'Vaseline'
     ? {...product, image: frontPngVaseline.has(product.id) ? product.image : product.image.replace(/\.png$/, '.webp')}
     : product
-);
+).map(p => (typeof p.price === 'number' ? { ...p, price: Math.ceil(p.price / 5) * 5 } : p));
+// 2 Jan 2027 (owner): every selling price on the site rounds UP to the next multiple of 5.
+// Done here, once, on the whole catalog instead of editing 90 brand files, so no product can be missed.
+// Prices already on a multiple of 5 stay as they are; a price never goes down.
