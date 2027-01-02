@@ -386,7 +386,7 @@ export const vaseline = [
     "name": "Vaseline Intensive Care Kiss of Petals Body Oil",
     "brand": "Vaseline",
     "size": "200 ml",
-    "price": 555,
+    "price": 545,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/intensive-care-kiss-of-petals-body-oil.png"
   },
@@ -458,7 +458,7 @@ export const vaseline = [
     "name": "Vaseline Kiss of Petals Body Oil 200ml",
     "brand": "Vaseline",
     "size": "200 ml",
-    "price": 555,
+    "price": 545,
     "category": "Body care",
     "image": "/beauty/assets/vaseline/kiss-of-petals-body-oil-200ml.png"
   }
