@@ -3,7 +3,7 @@
 // Images: /beauty/assets/eqqualberry/ — transparent 700x900 pack shots.
 const eqqualberry = [
   ['eqqualberry-blue-blow-hyaltoin-flooding-serum-30ml',"Blue Blow Hyaltoin Flooding Serum","30 ml",1055,'Serums','eqqualberry-blue-blow-hyaltoin-flooding-serum-30ml.png'],
-  ['eqqualberry-deep-cera-bakuchiol-plumping-serum-30ml',"Deep Cera Bakuchiol Plumping Serum","30 ml",1055,'Serums','eqqualberry-deep-cera-bakuchiol-plumping-serum-30ml.png'],
+  ['eqqualberry-deep-cera-bakuchiol-plumping-serum-30ml',"Deep Cera Bakuchiol Plumping Serum","30 ml",1075,'Serums','eqqualberry-deep-cera-bakuchiol-plumping-serum-30ml.png'],
   ['eqqualberry-glow-filter-vitamin-illuminating-serum-30ml',"Glow Filter Vitamin Illuminating Serum","30 ml",1055,'Serums','eqqualberry-vitamin-illuminating-serum-30ml.png'],
   ['eqqualberry-green-aid-aloe-pdrn-calming-serum-30ml',"Green Aid Aloe PDRN Calming Serum","30 ml",1055,'Serums','eqqualberry-green-aid-aloe-pdrn-calming-serum-30ml.png'],
   ['eqqualberry-lush-blush-nad-peptide-boosting-serum-30ml',"Lush Blush NAD+ Peptide Boosting Serum","30 ml",1055,'Serums','eqqualberry-lush-blush-nad-peptide-boosting-serum-30ml.png'],
