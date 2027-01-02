@@ -6,6 +6,9 @@
 // 2 Jan: the 95% Water Wipes 72 is added at 87.5 = 70 x 1.25 (the user asked for it explicitly) and
 //   filed under Body care, because the site has no wipes category. Packshot cut out to a transparent
 //   background from the brand's own store image.
+// 2 Jan (later): the Hair Cream card showed a white rectangle behind the jar and the jar itself was
+//   cropped at the lid. Re-cut from the brand store's own 2048 px shot (white field + pale blue disc
+//   removed to real transparency, whole jar inside the frame) -> sk-hair-cream-200-v3.webp.
 // Still held, not guessed: the Sweet Scent roll-on 50 ml. The brand's store lists only a lollipop 30 ml,
 //   a pineapple 30 ml and a fragrance-free 30 ml, and the one 50 ml photo found is a phone snap taken on
 //   a pharmacy shelf, which is not a clean packshot.
@@ -16,7 +19,7 @@ const superKids = [
   ['sk-curly-gel-250',"Curly Hair Gel Defining & Holding","250 ml",143.13,'Hair care','sk-curly-gel-250-v2.webp'],
   ['sk-curly-spray-250',"Curly Refreshing Spray Booster & Energizer","250 ml",111.25,'Hair care','sk-curly-spray-250-v2.webp'],
   ['sk-curly-shampoo-300',"Curly Shampoo Hydrating & Moisturizing","300 ml",165,'Hair care','sk-curly-shampoo-300-v2.webp'],
-  ['sk-hair-cream-200',"Hair Cream Easy Styling","200 ml",131.25,'Hair care','sk-hair-cream-200-v2.webp'],
+  ['sk-hair-cream-200',"Hair Cream Easy Styling","200 ml",131.25,'Hair care','sk-hair-cream-200-v3.webp'],
   ['sk-shampoo-green-apple-300',"Shampoo Green Apple","300 ml",140,'Hair care','sk-shampoo-green-apple-300.webp'],
   ['sk-shampoo-strawberry-300',"Shampoo Strawberry Milkshake","300 ml",135,'Hair care','sk-shampoo-strawberry-300-v2.webp'],
   ['sk-leave-in-250',"Leave-In Conditioner Curls Activator","250 ml",151.88,'Hair care','sk-leave-in-250-v2.webp'],
