@@ -70,7 +70,7 @@ import { numbuzin } from './catalog-numbuzin.js';
 import { beesline } from './catalog-beesline.js';
 import { loreal as lorealProducts } from './catalog-loreal.js';
 import { axisY } from './catalog-axis-y.js';
-import { bioderma } from './catalog-bioderma.js';
+import { bioderma } from './catalog-bioderma.js?v=bioderma-20270102';
 import { lattafa } from './catalog-lattafa.js';
 import { eqqualberry } from './catalog-eqqualberry.js';
 import { celimax } from './catalog-celimax.js';
