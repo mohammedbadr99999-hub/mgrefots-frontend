@@ -5,7 +5,7 @@ import { garnier } from './catalog-garnier.js';
 import { starville } from './catalog-starville.js';
 import { dermaelle } from './catalog-dermaelle.js';
 import { shaan } from './catalog-shaan.js';
-import { dove } from './catalog-dove.js';
+import { dove } from './catalog-dove.js?v=dove-20270102';
 import { dermactive } from './catalog-dermactive.js';
 import { laRochePosay } from './catalog-la-roche-posay.js';
 import { cerave } from './catalog-cerave.js';
@@ -23,7 +23,7 @@ import { twist } from './catalog-twist.js';
 import { seelit } from './catalog-seelit.js';
 import { zak } from './catalog-zak.js';
 import { africana } from './catalog-africana.js?v=africana-20261231b';
-import { superKids } from './catalog-super-kids.js?v=held-20261231';
+import { superKids } from './catalog-super-kids.js?v=superkids-20270102';
 import { fluffy } from './catalog-fluffy.js';
 import { blankie } from './catalog-blankie.js?v=held-20261231b';
 import { alejon } from './catalog-alejon.js?v=alejon-20270101';
@@ -422,7 +422,7 @@ const skin1004 = [
     "size": "4-piece kit",
     "price": 1187.5,
     "category": "Sets",
-    "image": "/beauty/assets/skin1004/skin1004-hyalu-cica-travel-kit-v2.png"
+    "image": "/beauty/assets/skin1004/skin1004-hyalu-cica-travel-kit-v3.png"
   },
   {
     "id": "skin1004-centella-travel-kit",
@@ -431,7 +431,7 @@ const skin1004 = [
     "size": "5-piece kit",
     "price": 1187.5,
     "category": "Sets",
-    "image": "/beauty/assets/skin1004/skin1004-centella-travel-kit-v2.png"
+    "image": "/beauty/assets/skin1004/skin1004-centella-travel-kit-v3.png"
   },
   {
     "id": "skin1004-poremizing-light-gel-cream-75ml",
