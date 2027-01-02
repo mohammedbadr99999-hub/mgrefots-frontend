@@ -488,7 +488,7 @@ export const vaseline = [
     "size": "600 ml",
     "price": 512.5,
     "category": "Body care",
-    "image": "/beauty/assets/vaseline/intensive-care-cocoa-radiant-body-lotion-600ml.webp"
+    "image": "/beauty/assets/vaseline/intensive-care-cocoa-radiant-body-lotion-600ml-v2.webp"
   },
   {
     "id": "vaseline-men-fast-absorbing-body-lotion-600ml",
